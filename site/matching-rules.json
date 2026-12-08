@@ -1,0 +1,1276 @@
+[
+ {
+  "id": "BLOCK-GYM-hf-professionsfagpakke",
+  "program": "hf-professionsfagpakke",
+  "effect": "block",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "gymnasial_eksamen"
+  },
+  "msg_da": "Du har allerede en gymnasial eksamen (STX, HHX, HTX, HF eller EUX). Så kan du ikke optages på en fagpakke – du kan bruge din eksamen til at søge direkte. Tjek adgangskrav på ug.dk.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "COND-AFBRUDT-hf-professionsfagpakke",
+  "program": "hf-professionsfagpakke",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "afbrudt_gymnasial"
+  },
+  "msg_da": "Du har afbrudt en gymnasial uddannelse. Tal med en studievejleder – fag du har haft kan have betydning for, om du kan tage en fagpakke.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "COND-GAP-hf-professionsfagpakke",
+  "program": "hf-professionsfagpakke",
+  "effect": "condition",
+  "when": {
+   "field": "left_school_over_1yr",
+   "op": "eq",
+   "value": "under_1_aar"
+  },
+  "msg_da": "Du skal normalt have været ude af grundskolen i mindst ét år. Spørg vejledningen om dispensation.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "BLOCK-GYM-forkursus-eux-faengsel",
+  "program": "forkursus-eux-faengsel",
+  "effect": "block",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "gymnasial_eksamen"
+  },
+  "msg_da": "Du har allerede en gymnasial eksamen (STX, HHX, HTX, HF eller EUX). Så kan du ikke optages på en fagpakke – du kan bruge din eksamen til at søge direkte. Tjek adgangskrav på ug.dk.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "COND-AFBRUDT-forkursus-eux-faengsel",
+  "program": "forkursus-eux-faengsel",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "afbrudt_gymnasial"
+  },
+  "msg_da": "Du har afbrudt en gymnasial uddannelse. Tal med en studievejleder – fag du har haft kan have betydning for, om du kan tage en fagpakke.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "COND-GAP-forkursus-eux-faengsel",
+  "program": "forkursus-eux-faengsel",
+  "effect": "condition",
+  "when": {
+   "field": "left_school_over_1yr",
+   "op": "eq",
+   "value": "under_1_aar"
+  },
+  "msg_da": "Du skal normalt have været ude af grundskolen i mindst ét år. Spørg vejledningen om dispensation.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "BLOCK-GYM-erhvervsakademi-pakker",
+  "program": "erhvervsakademi-pakker",
+  "effect": "block",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "gymnasial_eksamen"
+  },
+  "msg_da": "Du har allerede en gymnasial eksamen (STX, HHX, HTX, HF eller EUX). Så kan du ikke optages på en fagpakke – du kan bruge din eksamen til at søge direkte. Tjek adgangskrav på ug.dk.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "COND-AFBRUDT-erhvervsakademi-pakker",
+  "program": "erhvervsakademi-pakker",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "afbrudt_gymnasial"
+  },
+  "msg_da": "Du har afbrudt en gymnasial uddannelse. Tal med en studievejleder – fag du har haft kan have betydning for, om du kan tage en fagpakke.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "COND-GAP-erhvervsakademi-pakker",
+  "program": "erhvervsakademi-pakker",
+  "effect": "condition",
+  "when": {
+   "field": "left_school_over_1yr",
+   "op": "eq",
+   "value": "under_1_aar"
+  },
+  "msg_da": "Du skal normalt have været ude af grundskolen i mindst ét år. Spørg vejledningen om dispensation.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+ },
+ {
+  "id": "BLOCK-EA-NOEUD",
+  "program": "erhvervsakademi-pakker",
+  "effect": "block",
+  "when": {
+   "all": [
+    {
+     "field": "has_eud",
+     "op": "isFalse"
+    },
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "erhvervsakademi"
+    }
+   ]
+  },
+  "msg_da": "Pakkerne til erhvervsakademi er for dig med en relevant erhvervsuddannelse. Har du ikke en, så kig på HF-enkeltfag eller en professionsfagpakke i stedet.",
+  "source": "https://vucv.dk/uddannelse/erhvervsakademiuddannelser/"
+ },
+ {
+  "id": "COND-EA-EUDUNKNOWN",
+  "program": "erhvervsakademi-pakker",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "has_eud",
+     "op": "isFalse"
+    },
+    {
+     "not": {
+      "field": "goal",
+      "op": "in",
+      "value": [
+       "erhvervsakademi",
+       "faengselsbetjent"
+      ]
+     }
+    }
+   ]
+  },
+  "msg_da": "Pakkerne til erhvervsakademi forudsætter en relevant erhvervsuddannelse. Tjek med vejledningen.",
+  "source": "https://vucv.dk/uddannelse/erhvervsakademiuddannelser/",
+  "changed": "Tilføjet undtagelse for goal=faengselsbetjent (fængselsbetjent-pakken kræver ikke erhvervsuddannelse, jf. profession_packages). Se docs/ANTAGELSER.md."
+ },
+ {
+  "id": "COND-GAP-hf-enkeltfag",
+  "program": "hf-enkeltfag",
+  "effect": "condition",
+  "when": {
+   "field": "left_school_over_1yr",
+   "op": "eq",
+   "value": "under_1_aar"
+  },
+  "msg_da": "Du skal normalt have været ude af grundskolen i mindst ét år (9., 10. klasse eller efterskole). Spørg vejledningen om dispensation.",
+  "source": "https://vucv.dk/uddannelse/hf/"
+ },
+ {
+  "id": "INFO-NOSU-GYM-hf-enkeltfag",
+  "program": "hf-enkeltfag",
+  "effect": "info",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "gymnasial_eksamen"
+  },
+  "msg_da": "Har du en afsluttet gymnasial eksamen, kan du normalt ikke få SU til HF-enkeltfag (kun til gymnasial supplering).",
+  "source": "https://vucv.dk/su-betaling-og-it/su/"
+ },
+ {
+  "id": "COND-GAP-fuld-hf-enkeltfag",
+  "program": "fuld-hf-enkeltfag",
+  "effect": "condition",
+  "when": {
+   "field": "left_school_over_1yr",
+   "op": "eq",
+   "value": "under_1_aar"
+  },
+  "msg_da": "Du skal normalt have været ude af grundskolen i mindst ét år (9., 10. klasse eller efterskole). Spørg vejledningen om dispensation.",
+  "source": "https://vucv.dk/uddannelse/hf/"
+ },
+ {
+  "id": "INFO-NOSU-GYM-fuld-hf-enkeltfag",
+  "program": "fuld-hf-enkeltfag",
+  "effect": "info",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "gymnasial_eksamen"
+  },
+  "msg_da": "Har du en afsluttet gymnasial eksamen, kan du normalt ikke få SU til HF-enkeltfag (kun til gymnasial supplering).",
+  "source": "https://vucv.dk/su-betaling-og-it/su/"
+ },
+ {
+  "id": "COND-HIGHERED-hf-enkeltfag",
+  "program": "hf-enkeltfag",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "videregaaende"
+  },
+  "msg_da": "Har du en videregående uddannelse, betaler du fuld pris (AVU ca. 6.000–30.000 kr, HF ca. 8.000–30.000 kr pr. forløb). Spørg ved tilmelding.",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "INFO-60PLUS-hf-enkeltfag",
+  "program": "hf-enkeltfag",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "25_plus"
+    },
+    {
+     "field": "pensioner_60plus",
+     "op": "isTrue"
+    }
+   ]
+  },
+  "msg_da": "Er du fyldt 60 og på alderspension/efterløn, kan der komme et ekstra gebyr på 750 kr (medmindre du arbejder mere end 8 timer om ugen).",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "COND-HIGHERED-fuld-hf-enkeltfag",
+  "program": "fuld-hf-enkeltfag",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "videregaaende"
+  },
+  "msg_da": "Har du en videregående uddannelse, betaler du fuld pris (AVU ca. 6.000–30.000 kr, HF ca. 8.000–30.000 kr pr. forløb). Spørg ved tilmelding.",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "INFO-60PLUS-fuld-hf-enkeltfag",
+  "program": "fuld-hf-enkeltfag",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "25_plus"
+    },
+    {
+     "field": "pensioner_60plus",
+     "op": "isTrue"
+    }
+   ]
+  },
+  "msg_da": "Er du fyldt 60 og på alderspension/efterløn, kan der komme et ekstra gebyr på 750 kr (medmindre du arbejder mere end 8 timer om ugen).",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "COND-HIGHERED-hf-professionsfagpakke",
+  "program": "hf-professionsfagpakke",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "videregaaende"
+  },
+  "msg_da": "Har du en videregående uddannelse, betaler du fuld pris (AVU ca. 6.000–30.000 kr, HF ca. 8.000–30.000 kr pr. forløb). Spørg ved tilmelding.",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "INFO-60PLUS-hf-professionsfagpakke",
+  "program": "hf-professionsfagpakke",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "25_plus"
+    },
+    {
+     "field": "pensioner_60plus",
+     "op": "isTrue"
+    }
+   ]
+  },
+  "msg_da": "Er du fyldt 60 og på alderspension/efterløn, kan der komme et ekstra gebyr på 750 kr (medmindre du arbejder mere end 8 timer om ugen).",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "COND-HIGHERED-avu",
+  "program": "avu",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "videregaaende"
+  },
+  "msg_da": "Har du en videregående uddannelse, betaler du fuld pris (AVU ca. 6.000–30.000 kr, HF ca. 8.000–30.000 kr pr. forløb). Spørg ved tilmelding.",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "INFO-60PLUS-avu",
+  "program": "avu",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "25_plus"
+    },
+    {
+     "field": "pensioner_60plus",
+     "op": "isTrue"
+    }
+   ]
+  },
+  "msg_da": "Er du fyldt 60 og på alderspension/efterløn, kan der komme et ekstra gebyr på 750 kr (medmindre du arbejder mere end 8 timer om ugen).",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "COND-HIGHERED-basispakken",
+  "program": "basispakken",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "videregaaende"
+  },
+  "msg_da": "Har du en videregående uddannelse, betaler du fuld pris (AVU ca. 6.000–30.000 kr, HF ca. 8.000–30.000 kr pr. forløb). Spørg ved tilmelding.",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "INFO-60PLUS-basispakken",
+  "program": "basispakken",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "25_plus"
+    },
+    {
+     "field": "pensioner_60plus",
+     "op": "isTrue"
+    }
+   ]
+  },
+  "msg_da": "Er du fyldt 60 og på alderspension/efterløn, kan der komme et ekstra gebyr på 750 kr (medmindre du arbejder mere end 8 timer om ugen).",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "COND-HIGHERED-erhvervsakademi-pakker",
+  "program": "erhvervsakademi-pakker",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "videregaaende"
+  },
+  "msg_da": "Har du en videregående uddannelse, betaler du fuld pris (AVU ca. 6.000–30.000 kr, HF ca. 8.000–30.000 kr pr. forløb). Spørg ved tilmelding.",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "INFO-60PLUS-erhvervsakademi-pakker",
+  "program": "erhvervsakademi-pakker",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "25_plus"
+    },
+    {
+     "field": "pensioner_60plus",
+     "op": "isTrue"
+    }
+   ]
+  },
+  "msg_da": "Er du fyldt 60 og på alderspension/efterløn, kan der komme et ekstra gebyr på 750 kr (medmindre du arbejder mere end 8 timer om ugen).",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "COND-HIGHERED-forkursus-eux-faengsel",
+  "program": "forkursus-eux-faengsel",
+  "effect": "condition",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "videregaaende"
+  },
+  "msg_da": "Har du en videregående uddannelse, betaler du fuld pris (AVU ca. 6.000–30.000 kr, HF ca. 8.000–30.000 kr pr. forløb). Spørg ved tilmelding.",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "INFO-60PLUS-forkursus-eux-faengsel",
+  "program": "forkursus-eux-faengsel",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "25_plus"
+    },
+    {
+     "field": "pensioner_60plus",
+     "op": "isTrue"
+    }
+   ]
+  },
+  "msg_da": "Er du fyldt 60 og på alderspension/efterløn, kan der komme et ekstra gebyr på 750 kr (medmindre du arbejder mere end 8 timer om ugen).",
+  "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+ },
+ {
+  "id": "COND-AGE-U18-avu",
+  "program": "avu",
+  "effect": "condition",
+  "when": {
+   "field": "age_band",
+   "op": "eq",
+   "value": "under18"
+  },
+  "msg_da": "Dette tilbud er for voksne. Er du under 18, så tal med studievejledningen eller UU om dine muligheder.",
+  "source": "https://vucv.dk/uddannelse/"
+ },
+ {
+  "id": "COND-AGE-1824-avu",
+  "program": "avu",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "18_24"
+    },
+    {
+     "field": "avu_age_ok",
+     "op": "isFalse"
+    }
+   ]
+  },
+  "msg_da": "Som hovedregel skal du være fyldt 25. Der er undtagelser (fx hvis du arbejder mindst 20 timer om ugen, er selvforsørgende eller på barsel). Tal med en vejleder om dig kan få en undtagelse.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/"
+ },
+ {
+  "id": "INFO-NOSU-EXC-avu",
+  "program": "avu",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "18_24"
+    },
+    {
+     "any": [
+      {
+       "field": "employed20",
+       "op": "isTrue"
+      },
+      {
+       "field": "self_supporting",
+       "op": "isTrue"
+      }
+     ]
+    }
+   ]
+  },
+  "msg_da": "Når du optages på AVU/Basis-pakken ud fra beskæftigelse eller selvforsørgelse, kan du ikke få SU.",
+  "source": "https://vucv.dk/su-betaling-og-it/su/"
+ },
+ {
+  "id": "COND-RESIDENCE-avu",
+  "program": "avu",
+  "effect": "condition",
+  "when": {
+   "field": "residence_permit",
+   "op": "eq",
+   "value": "nej"
+  },
+  "msg_da": "Du skal have en gyldig opholdstilladelse for at blive optaget. Tal med vejledningen.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/"
+ },
+ {
+  "id": "COND-AGE-U18-fvu",
+  "program": "fvu",
+  "effect": "condition",
+  "when": {
+   "field": "age_band",
+   "op": "eq",
+   "value": "under18"
+  },
+  "msg_da": "Dette tilbud er for voksne. Er du under 18, så tal med studievejledningen eller UU om dine muligheder.",
+  "source": "https://vucv.dk/uddannelse/"
+ },
+ {
+  "id": "COND-AGE-1824-fvu",
+  "program": "fvu",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "18_24"
+    },
+    {
+     "field": "avu_age_ok",
+     "op": "isFalse"
+    }
+   ]
+  },
+  "msg_da": "Som hovedregel skal du være fyldt 25. Der er undtagelser (fx hvis du arbejder mindst 20 timer om ugen, er selvforsørgende eller på barsel). Tal med en vejleder om dig kan få en undtagelse.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/"
+ },
+ {
+  "id": "INFO-NOSU-EXC-fvu",
+  "program": "fvu",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "18_24"
+    },
+    {
+     "any": [
+      {
+       "field": "employed20",
+       "op": "isTrue"
+      },
+      {
+       "field": "self_supporting",
+       "op": "isTrue"
+      }
+     ]
+    }
+   ]
+  },
+  "msg_da": "Når du optages på AVU/Basis-pakken ud fra beskæftigelse eller selvforsørgelse, kan du ikke få SU.",
+  "source": "https://vucv.dk/su-betaling-og-it/su/"
+ },
+ {
+  "id": "COND-RESIDENCE-fvu",
+  "program": "fvu",
+  "effect": "condition",
+  "when": {
+   "field": "residence_permit",
+   "op": "eq",
+   "value": "nej"
+  },
+  "msg_da": "Du skal have en gyldig opholdstilladelse for at blive optaget. Tal med vejledningen.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/"
+ },
+ {
+  "id": "COND-AGE-U18-basispakken",
+  "program": "basispakken",
+  "effect": "condition",
+  "when": {
+   "field": "age_band",
+   "op": "eq",
+   "value": "under18"
+  },
+  "msg_da": "Dette tilbud er for voksne. Er du under 18, så tal med studievejledningen eller UU om dine muligheder.",
+  "source": "https://vucv.dk/uddannelse/"
+ },
+ {
+  "id": "COND-AGE-1824-basispakken",
+  "program": "basispakken",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "18_24"
+    },
+    {
+     "field": "avu_age_ok",
+     "op": "isFalse"
+    }
+   ]
+  },
+  "msg_da": "Som hovedregel skal du være fyldt 25. Der er undtagelser (fx hvis du arbejder mindst 20 timer om ugen, er selvforsørgende eller på barsel). Tal med en vejleder om dig kan få en undtagelse.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/"
+ },
+ {
+  "id": "INFO-NOSU-EXC-basispakken",
+  "program": "basispakken",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "eq",
+     "value": "18_24"
+    },
+    {
+     "any": [
+      {
+       "field": "employed20",
+       "op": "isTrue"
+      },
+      {
+       "field": "self_supporting",
+       "op": "isTrue"
+      }
+     ]
+    }
+   ]
+  },
+  "msg_da": "Når du optages på AVU/Basis-pakken ud fra beskæftigelse eller selvforsørgelse, kan du ikke få SU.",
+  "source": "https://vucv.dk/su-betaling-og-it/su/"
+ },
+ {
+  "id": "COND-RESIDENCE-basispakken",
+  "program": "basispakken",
+  "effect": "condition",
+  "when": {
+   "field": "residence_permit",
+   "op": "eq",
+   "value": "nej"
+  },
+  "msg_da": "Du skal have en gyldig opholdstilladelse for at blive optaget. Tal med vejledningen.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/"
+ },
+ {
+  "id": "BLOCK-BASIS-NATIVE",
+  "program": "basispakken",
+  "effect": "block",
+  "when": {
+   "field": "danish_background",
+   "op": "eq",
+   "value": "modersmaal"
+  },
+  "msg_da": "Basis-pakken er til voksne med dansk som andetsprog. Har du dansk som modersmål, er AVU (dansk og matematik G/FED) eller FVU et bedre match.",
+  "source": "https://vucv.dk/uddannelse/basispakken/"
+ },
+ {
+  "id": "COND-BASIS-LOWDK",
+  "program": "basispakken",
+  "effect": "condition",
+  "when": {
+   "field": "danish_background",
+   "op": "eq",
+   "value": "andetsprog_laverenivau"
+  },
+  "msg_da": "Basis-pakken kræver Danskuddannelse 2 modul 6 eller tilsvarende. Tal med en vejleder om, hvor du bør starte (fx FVU-Start eller dansk som andetsprog).",
+  "source": "https://vucv.dk/uddannelse/basispakken/"
+ },
+ {
+  "id": "PEN-BASIS-ELEARN",
+  "program": "basispakken",
+  "effect": "penalty",
+  "when": {
+   "field": "form_pref",
+   "op": "eq",
+   "value": "online"
+  },
+  "msg_da": "Basis-pakken kan ikke tages som e-learning – kun fremmøde.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "points": 25
+ },
+ {
+  "id": "COND-FVU-LOWDK",
+  "program": "fvu",
+  "effect": "condition",
+  "when": {
+   "field": "danish_background",
+   "op": "eq",
+   "value": "andetsprog_laverenivau"
+  },
+  "msg_da": "FVU kræver Danskuddannelse 2 modul 6 eller tilsvarende. Spørg om FVU-Start.",
+  "source": "https://vucv.dk/uddannelse/fvu/"
+ },
+ {
+  "id": "PEN-HFX-NOSUPPORT",
+  "program": "hfx-3aarig",
+  "effect": "penalty",
+  "when": {
+   "not": {
+    "field": "support",
+    "op": "has",
+    "value": "psykisk_saarbar"
+   }
+  },
+  "msg_da": "HFx er målrettet unge og voksne, der er psykisk sårbare og har brug for ekstra tid og støtte.",
+  "source": "https://vucv.dk/uddannelse/hf/hfx/",
+  "points": 30
+ },
+ {
+  "id": "BOOST-HFX-SUPPORT",
+  "program": "hfx-3aarig",
+  "effect": "boost",
+  "when": {
+   "field": "support",
+   "op": "has",
+   "value": "psykisk_saarbar"
+  },
+  "msg_da": "Du har fortalt, at ekstra støtte og trivsel er vigtigt. HFx har x-tra tid, støtte og fast klasse.",
+  "source": "https://vucv.dk/uddannelse/hf/hfx/",
+  "points": 20
+ },
+ {
+  "id": "PEN-ORDBLIND-HF",
+  "program": "hf-ordblinde-3aarig",
+  "effect": "penalty",
+  "when": {
+   "field": "ordblind_flag",
+   "op": "isFalse"
+  },
+  "msg_da": "3-årig HF for ordblinde er målrettet ordblinde.",
+  "source": "https://vucv.dk/uddannelse/hf/hf-for-ordblinde/",
+  "points": 35
+ },
+ {
+  "id": "BOOST-ORDBLIND-HF",
+  "program": "hf-ordblinde-3aarig",
+  "effect": "boost",
+  "when": {
+   "field": "ordblind_flag",
+   "op": "isTrue"
+  },
+  "msg_da": "Du har fortalt, at du er ordblind (eller tror det). HF for ordblinde giver undervisning med fokus på det.",
+  "source": "https://vucv.dk/uddannelse/hf/hf-for-ordblinde/",
+  "points": 20
+ },
+ {
+  "id": "COND-ORDBLIND-HF-UNKNOWN",
+  "program": "hf-ordblinde-3aarig",
+  "effect": "condition",
+  "when": {
+   "field": "support",
+   "op": "has",
+   "value": "ordblind_tror"
+  },
+  "msg_da": "Du kan få en gratis ordblindetest hos VUCV (se Ordblindeundervisning) – tal med ordblind@vucv.dk.",
+  "source": "https://vucv.dk/uddannelse/ordblindeundervisning/"
+ },
+ {
+  "id": "INFO-ORDBLIND-HF-APPLY",
+  "program": "hf-ordblinde-3aarig",
+  "effect": "info",
+  "when": {
+   "all": []
+  },
+  "msg_da": "Ansøg via optagelse.dk senest 1. marts kl. 12 og skriv «HF for ordblinde» i bemærkningsfeltet. Undervisningen er i Albertslund (fremmøde, dagtimer). Start august 2027.",
+  "source": "https://vucv.dk/uddannelse/hf/hf-for-ordblinde/"
+ },
+ {
+  "id": "PEN-OBU-NOTORDBLIND",
+  "program": "obu",
+  "effect": "penalty",
+  "when": {
+   "field": "ordblind_flag",
+   "op": "isFalse"
+  },
+  "msg_da": "Ordblindeundervisning er for dig, der er ordblind (test og samtale før tilmelding).",
+  "source": "https://vucv.dk/uddannelse/ordblindeundervisning/",
+  "points": 40
+ },
+ {
+  "id": "BOOST-OBU",
+  "program": "obu",
+  "effect": "boost",
+  "when": {
+   "field": "ordblind_flag",
+   "op": "isTrue"
+  },
+  "msg_da": "Gratis ordblindeundervisning og ordblindetest.",
+  "source": "https://vucv.dk/uddannelse/ordblindeundervisning/",
+  "points": 15
+ },
+ {
+  "id": "PEN-FVU-NOBASIC",
+  "program": "fvu",
+  "effect": "penalty",
+  "when": {
+   "not": {
+    "field": "goal",
+    "op": "eq",
+    "value": "forbedre_basis"
+   }
+  },
+  "msg_da": "FVU er for dig, der vil blive bedre til at læse, skrive, regne eller bruge computer – uden eksamen.",
+  "source": "https://vucv.dk/uddannelse/fvu/",
+  "points": 10
+ },
+ {
+  "id": "PEN-AVU-NOTNEEDED",
+  "program": "avu",
+  "effect": "penalty",
+  "when": {
+   "all": [
+    {
+     "field": "needs_9_10",
+     "op": "isFalse"
+    },
+    {
+     "not": {
+      "field": "goal",
+      "op": "in",
+      "value": [
+       "faa_9_10_klasse",
+       "eux_erhvervsuddannelse",
+       "forbedre_basis"
+      ]
+     }
+    }
+   ]
+  },
+  "msg_da": "Du ser ikke ud til at mangle 9./10. klasse.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "points": 25
+ },
+ {
+  "id": "NOTOFFERED-hf-2aarig",
+  "program": "hf-2aarig",
+  "effect": "block",
+  "when": {
+   "all": []
+  },
+  "msg_da": "Dette tilbud udbydes ikke hos VUCV i øjeblikket. Tal med vejledningen om alternativer (fx HF-enkeltfag eller en fagpakke), eller se andre udbydere (fx KVUC) og optagelse.dk.",
+  "source": "https://vucv.dk/uddannelse/hf/"
+ },
+ {
+  "id": "NOTOFFERED-sof-overbygning",
+  "program": "sof-overbygning",
+  "effect": "block",
+  "when": {
+   "all": []
+  },
+  "msg_da": "Dette tilbud udbydes ikke hos VUCV i øjeblikket. Tal med vejledningen om alternativer (fx HF-enkeltfag eller en fagpakke), eller se andre udbydere (fx KVUC) og optagelse.dk.",
+  "source": "https://vucv.dk/uddannelse/hf/"
+ },
+ {
+  "id": "NOTOFFERED-gsk",
+  "program": "gsk",
+  "effect": "block",
+  "when": {
+   "all": []
+  },
+  "msg_da": "Dette tilbud udbydes ikke hos VUCV i øjeblikket. Tal med vejledningen om alternativer (fx HF-enkeltfag eller en fagpakke), eller se andre udbydere (fx KVUC) og optagelse.dk.",
+  "source": "https://vucv.dk/uddannelse/hf/"
+ },
+ {
+  "id": "COND-IKV-INFO",
+  "program": "ikv",
+  "effect": "info",
+  "when": {
+   "all": []
+  },
+  "msg_da": "Individuel kompetencevurdering er gratis og kan vise, hvilke fag og niveauer du kan få merit/forkortning for.",
+  "source": "https://vucv.dk/uddannelse/kompetencevurdering/"
+ },
+ {
+  "id": "INFO-SPS",
+  "program": "sps",
+  "effect": "info",
+  "when": {
+   "any": [
+    {
+     "field": "support",
+     "op": "has",
+     "value": "ordblind"
+    },
+    {
+     "field": "support",
+     "op": "has",
+     "value": "psykisk_saarbar"
+    },
+    {
+     "field": "support",
+     "op": "has",
+     "value": "doev_hoerehaemmet"
+    },
+    {
+     "field": "support",
+     "op": "has",
+     "value": "andet_sps"
+    }
+   ]
+  },
+  "msg_da": "Du kan søge specialpædagogisk støtte (SPS). Kontakt SPS-koordinatoren (se kontakter).",
+  "source": "https://vucv.dk/uddannelse/hf/sps/"
+ },
+ {
+  "id": "INFO-DOEVE",
+  "program": "doeve",
+  "effect": "info",
+  "when": {
+   "field": "support",
+   "op": "has",
+   "value": "doev_hoerehaemmet"
+  },
+  "msg_da": "VUCV har tilbud til døve og hørehæmmede (tegnsprogstolk m.m.). Kontakt vejledningen.",
+  "source": "https://vucv.dk/uddannelse/"
+ },
+ {
+  "id": "COND-ELEARN-NOSELF",
+  "program": "hf-enkeltfag",
+  "effect": "penalty",
+  "when": {
+   "all": [
+    {
+     "field": "form_pref",
+     "op": "eq",
+     "value": "online"
+    },
+    {
+     "any": [
+      {
+       "field": "self_study",
+       "op": "eq",
+       "value": 1
+      },
+      {
+       "field": "computer_ok",
+       "op": "eq",
+       "value": "nej"
+      }
+     ]
+    }
+   ]
+  },
+  "msg_da": "E-learning kræver, at du kan arbejde selvstændigt og er tryg ved computer. Hold med fremmøde kan passe bedre.",
+  "source": "https://vucv.dk/uddannelse/e-learning/",
+  "points": 15
+ },
+ {
+  "id": "INFO-SU-SHORT",
+  "program": "hf-enkeltfag",
+  "effect": "info",
+  "when": {
+   "all": [
+    {
+     "field": "su_important",
+     "op": "eq",
+     "value": "ja"
+    },
+    {
+     "any": [
+      {
+       "field": "hours_per_week",
+       "op": "eq",
+       "value": "lt10"
+      },
+      {
+       "field": "hours_per_week",
+       "op": "eq",
+       "value": "10_20"
+      }
+     ]
+    }
+   ]
+  },
+  "msg_da": "SU kræver mindst 23 SU-timers undervisning om ugen (17 hvis du har barn under 7 år hjemme). Med det antal timer, du kan afsætte, er det usikkert, at du kan få SU. Tjek hos SU-vejledningen.",
+  "source": "https://vucv.dk/su-betaling-og-it/su/"
+ },
+ {
+  "id": "INFO-EXTERNAL-REQ",
+  "program": "hf-professionsfagpakke",
+  "effect": "info",
+  "when": {
+   "any": [
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "sygeplejerske"
+    },
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "paedagog"
+    },
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "laerer"
+    }
+   ]
+  },
+  "msg_da": "Tjek altid de nationale adgangskrav til uddannelsen på ug.dk (fx erhvervserfaring til sygeplejerske).",
+  "source": "https://www.ug.dk/",
+  "changed": "Teknisk henvisning 'Se external_requirements i data.' fjernet fra brugerteksten (vises i stedet som eget felt)."
+ },
+ {
+  "id": "COND-UNKNOWN-BASICS",
+  "program": "*",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "age_band",
+     "op": "unknown"
+    },
+    {
+     "field": "education",
+     "op": "unknown"
+    }
+   ]
+  },
+  "msg_da": "Vi mangler nogle oplysninger om dig (fx alder og uddannelse). Tal med en studievejleder, så I sammen kan finde det rigtige forløb.",
+  "source": "https://vucv.dk/book-studievejleder/",
+  "added": true
+ },
+ {
+  "id": "COND-UNKNOWN-AGE-avu",
+  "program": "avu",
+  "effect": "condition",
+  "when": {
+   "field": "age_band",
+   "op": "unknown"
+  },
+  "msg_da": "Der er aldersregler for dette tilbud (som hovedregel 25 år, men der er undtagelser). Tal med en vejleder.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "added": true
+ },
+ {
+  "id": "COND-RESIDENCE-UNKNOWN-avu",
+  "program": "avu",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "is_dansk_andetsprog",
+     "op": "isTrue"
+    },
+    {
+     "not": {
+      "field": "residence_permit",
+      "op": "eq",
+      "value": "ja"
+     }
+    },
+    {
+     "not": {
+      "field": "residence_permit",
+      "op": "eq",
+      "value": "nej"
+     }
+    }
+   ]
+  },
+  "msg_da": "Du skal have en gyldig opholdstilladelse for at blive optaget. Har du spørgsmål om det, så tal med vejledningen.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "added": true
+ },
+ {
+  "id": "COND-UNKNOWN-AGE-fvu",
+  "program": "fvu",
+  "effect": "condition",
+  "when": {
+   "field": "age_band",
+   "op": "unknown"
+  },
+  "msg_da": "Der er aldersregler for dette tilbud (som hovedregel 25 år, men der er undtagelser). Tal med en vejleder.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "added": true
+ },
+ {
+  "id": "COND-RESIDENCE-UNKNOWN-fvu",
+  "program": "fvu",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "is_dansk_andetsprog",
+     "op": "isTrue"
+    },
+    {
+     "not": {
+      "field": "residence_permit",
+      "op": "eq",
+      "value": "ja"
+     }
+    },
+    {
+     "not": {
+      "field": "residence_permit",
+      "op": "eq",
+      "value": "nej"
+     }
+    }
+   ]
+  },
+  "msg_da": "Du skal have en gyldig opholdstilladelse for at blive optaget. Har du spørgsmål om det, så tal med vejledningen.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "added": true
+ },
+ {
+  "id": "COND-UNKNOWN-AGE-basispakken",
+  "program": "basispakken",
+  "effect": "condition",
+  "when": {
+   "field": "age_band",
+   "op": "unknown"
+  },
+  "msg_da": "Der er aldersregler for dette tilbud (som hovedregel 25 år, men der er undtagelser). Tal med en vejleder.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "added": true
+ },
+ {
+  "id": "COND-RESIDENCE-UNKNOWN-basispakken",
+  "program": "basispakken",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "is_dansk_andetsprog",
+     "op": "isTrue"
+    },
+    {
+     "not": {
+      "field": "residence_permit",
+      "op": "eq",
+      "value": "ja"
+     }
+    },
+    {
+     "not": {
+      "field": "residence_permit",
+      "op": "eq",
+      "value": "nej"
+     }
+    }
+   ]
+  },
+  "msg_da": "Du skal have en gyldig opholdstilladelse for at blive optaget. Har du spørgsmål om det, så tal med vejledningen.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "added": true
+ },
+ {
+  "id": "INFO-FAENGSEL-EXTRA-forkursus-eux-faengsel",
+  "program": "forkursus-eux-faengsel",
+  "effect": "info",
+  "when": {
+   "field": "goal",
+   "op": "eq",
+   "value": "faengselsbetjent"
+  },
+  "msg_da": "Fængselsbetjentuddannelsen har yderligere adgangskrav – se blivfaengselsbetjent.dk.",
+  "source": "https://blivfaengselsbetjent.dk/",
+  "added": true
+ },
+ {
+  "id": "INFO-FAENGSEL-EXTRA-erhvervsakademi-pakker",
+  "program": "erhvervsakademi-pakker",
+  "effect": "info",
+  "when": {
+   "field": "goal",
+   "op": "eq",
+   "value": "faengselsbetjent"
+  },
+  "msg_da": "Fængselsbetjentuddannelsen har yderligere adgangskrav – se blivfaengselsbetjent.dk.",
+  "source": "https://blivfaengselsbetjent.dk/",
+  "added": true
+ },
+ {
+  "id": "COND-EA-NOPAGE",
+  "program": "erhvervsakademi-pakker",
+  "effect": "condition",
+  "when": {
+   "all": [
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "erhvervsakademi"
+    },
+    {
+     "field": "ea_has_own_page",
+     "op": "isFalse"
+    }
+   ]
+  },
+  "msg_da": "Pakken til den uddannelse, du har valgt, har ikke sin egen side hos VUCV. Kontakt en vejleder for at få fag og tilmelding på plads – fagene kan også tages som HF-enkeltfag.",
+  "source": "https://vucv.dk/uddannelse/erhvervsakademiuddannelser/",
+  "added": true
+ },
+ {
+  "id": "PEN-GYM-fuld-hf-enkeltfag",
+  "program": "fuld-hf-enkeltfag",
+  "effect": "penalty",
+  "points": 30,
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "gymnasial_eksamen"
+  },
+  "msg_da": "Du har allerede en gymnasial eksamen – du behøver ikke en hel HF. Mangler du et bestemt fag, kan du tage det som HF-enkeltfag.",
+  "source": "https://vucv.dk/uddannelse/hf/en-fuld-hf-som-enkeltfag/",
+  "added": true
+ },
+ {
+  "id": "PEN-SELVSTUD",
+  "program": "selvstuderende",
+  "effect": "penalty",
+  "points": 30,
+  "when": {
+   "all": []
+  },
+  "msg_da": "Som selvstuderende går du til eksamen uden undervisning. Det passer kun, hvis du selv vil forberede dig.",
+  "source": "https://vucv.dk/uddannelse/selvstuderende/",
+  "added": true
+ },
+ {
+  "id": "INFO-NOSU-GYM-hf-professionsfagpakke",
+  "program": "hf-professionsfagpakke",
+  "effect": "info",
+  "when": {
+   "field": "education",
+   "op": "has",
+   "value": "afbrudt_gymnasial"
+  },
+  "msg_da": "Du kan kun få SU til fag, du ikke tidligere har haft.",
+  "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/",
+  "added": true
+ },
+ {
+  "id": "INFO-EXTERNAL-REQ-fuld-hf-enkeltfag",
+  "program": "fuld-hf-enkeltfag",
+  "effect": "info",
+  "when": {
+   "any": [
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "universitet"
+    },
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "laerer"
+    },
+    {
+     "field": "goal",
+     "op": "eq",
+     "value": "politi"
+    }
+   ]
+  },
+  "msg_da": "Tjek altid de nationale adgangskrav til uddannelsen på ug.dk – fx har mange universitetsuddannelser krav om bestemte fag og niveauer.",
+  "source": "https://www.ug.dk/",
+  "added": true
+ },
+ {
+  "id": "INFO-EUX-AVU",
+  "program": "avu",
+  "effect": "info",
+  "when": {
+   "field": "goal",
+   "op": "eq",
+   "value": "eux_erhvervsuddannelse"
+  },
+  "msg_da": "Alle erhvervsuddannelser kræver dansk og matematik på 9. klasses niveau.",
+  "source": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+  "added": true
+ }
+]

@@ -13,7 +13,8 @@
     "test:a11y": "npm run build && npm run build:ai && playwright test --trace off",
     "validate": "node scripts/validate.mjs",
     "lint": "tsc --noEmit",
-    "format": "prettier --write \"src/**/*.{ts,css,json}\" \"tests/**/*.ts\" \"scripts/**/*.mjs\" \"docs/**/*.md\" README.md"
+    "format": "prettier --write \"src/**/*.{ts,css,json}\" \"tests/**/*.ts\" \"scripts/**/*.mjs\" \"docs/**/*.md\" README.md",
+    "build:site": "npm run build && node scripts/build-site.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",

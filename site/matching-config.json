@@ -1,0 +1,659 @@
+{
+ "weights": {
+  "goal_fit": 35,
+  "readiness": 10,
+  "form_fit": 15,
+  "location_fit": 10,
+  "tempo_time_fit": 12,
+  "start_fit": 5,
+  "su_fit": 5,
+  "interest_support_fit": 8
+ },
+ "labels": {
+  "passer_rigtig_godt": 70,
+  "passer_godt": 50,
+  "maaske": 30
+ },
+ "max_main_results": 3,
+ "goal_fit_points": {
+  "primary": 35,
+  "secondary": 18,
+  "unknown_goal_generic": {
+   "programs": [
+    "hf-enkeltfag",
+    "ikv",
+    "fuld-hf-enkeltfag"
+   ],
+   "points": 20
+  }
+ },
+ "program_roles": {
+  "candidates": [
+   "hf-enkeltfag",
+   "fuld-hf-enkeltfag",
+   "hf-professionsfagpakke",
+   "hf-ordblinde-3aarig",
+   "hfx-3aarig",
+   "avu",
+   "basispakken",
+   "fvu",
+   "obu",
+   "forkursus-eux-faengsel",
+   "erhvervsakademi-pakker",
+   "selvstuderende"
+  ],
+  "supplements_always_shown_as_info": [
+   "ikv"
+  ],
+  "supplements_when_relevant": [
+   "sps",
+   "doeve"
+  ],
+  "not_offered": [
+   "hf-2aarig",
+   "sof-overbygning",
+   "gsk"
+  ],
+  "never_recommend": [
+   "brobygning",
+   "akt-erhverv"
+  ],
+  "notes": {
+   "brobygning": "Datoen på siden er forældet (nov. 2025) – kun som info til HF for ordblinde.",
+   "akt-erhverv": "Kræver jobcenter/virksomhed – vis kun som info til arbejdsgivere/jobcenter.",
+   "selvstuderende": "Anbefales kun hvis bruger selv ønsker eksamen uden undervisning."
+  }
+ },
+ "interest_to_subject_families": {
+  "mennesker_og_paedagogik": [
+   "psykologi",
+   "filosofi",
+   "religion"
+  ],
+  "sundhed_og_krop": [
+   "biologi",
+   "idraet",
+   "psykologi"
+  ],
+  "samfund_og_raadgivning": [
+   "samfundsfag",
+   "psykologi"
+  ],
+  "natur_og_teknologi": [
+   "fysik",
+   "kemi",
+   "matematik",
+   "biologi"
+  ],
+  "sprog_og_kultur": [
+   "spansk",
+   "fransk",
+   "tysk",
+   "italiensk",
+   "arabisk",
+   "tyrkisk"
+  ],
+  "medier_og_kreativt": [
+   "mediefag",
+   "musik",
+   "musik-og-lydproduktion",
+   "billedkunst"
+  ],
+  "oekonomi_og_virksomhed": [
+   "afsaetning",
+   "erhvervsoekonomi"
+  ],
+  "idraet": [
+   "idraet"
+  ],
+  "filosofi_og_religion": [
+   "filosofi",
+   "religion",
+   "klimafilosofi"
+  ]
+ },
+ "interest_to_programs": {
+  "mennesker_og_paedagogik": [
+   "hf-professionsfagpakke"
+  ],
+  "sundhed_og_krop": [
+   "hf-professionsfagpakke"
+  ],
+  "samfund_og_raadgivning": [
+   "hf-professionsfagpakke"
+  ]
+ },
+ "interest_to_goals": {
+  "_note": "Tilføjet: idéer til mål ud fra interesser. Bruges kun til «Måske noget for dig?» – påvirker ikke scoren. Skal godkendes af vejlederne.",
+  "mennesker_og_paedagogik": [
+   "paedagog",
+   "laerer",
+   "socialraadgiver"
+  ],
+  "sundhed_og_krop": [
+   "sygeplejerske",
+   "ergoterapeut",
+   "bioanalytiker",
+   "radiograf"
+  ],
+  "samfund_og_raadgivning": [
+   "socialraadgiver",
+   "politi",
+   "faengselsbetjent"
+  ],
+  "natur_og_teknologi": [
+   "bioanalytiker",
+   "radiograf",
+   "universitet"
+  ],
+  "sprog_og_kultur": [
+   "laerer",
+   "universitet"
+  ],
+  "medier_og_kreativt": [
+   "hf_eksamen",
+   "universitet"
+  ],
+  "oekonomi_og_virksomhed": [
+   "eux_erhvervsuddannelse",
+   "universitet"
+  ],
+  "idraet": [
+   "paedagog",
+   "ergoterapeut",
+   "politi"
+  ],
+  "filosofi_og_religion": [
+   "laerer",
+   "universitet"
+  ]
+ },
+ "su_hours_guess": {
+  "lt10": "sandsynligvis_ikke",
+  "10_20": "sandsynligvis_ikke",
+  "20_30": "maaske",
+  "30_plus": "ja",
+  "child_under7_threshold_hours": 17,
+  "standard_threshold_hours": 23
+ },
+ "staleness_warning_days": 180,
+ "ai": {
+  "enabled": false,
+  "endpoint": "",
+  "timeout_ms": 8000,
+  "max_freetext_chars": 500
+ },
+ "level_order": [
+  "ingen",
+  "G",
+  "FED",
+  "D",
+  "C",
+  "B",
+  "A"
+ ],
+ "_comment": "Vægte, tærskler og koblinger for matchmakeren. Felter markeret 'tilføjet' er antagelser dokumenteret i docs/ANTAGELSER.md.",
+ "goal_id_to_goal_map": {
+  "paedagog": "Pædagog",
+  "sygeplejerske": "Sygeplejerske",
+  "socialraadgiver": "Socialrådgiver",
+  "bioanalytiker": "Bioanalytiker",
+  "radiograf": "Radiograf",
+  "ergoterapeut": "Ergoterapeut",
+  "laerer": "Lærer (folkeskole)",
+  "faengselsbetjent": "Fængselsbetjent",
+  "politi": "Politi",
+  "erhvervsakademi": "Erhvervsakademi (har erhvervsuddannelse)",
+  "universitet": "Universitet",
+  "eux_erhvervsuddannelse": "EUX / erhvervsuddannelse",
+  "forbedre_basis": "Forbedre dansk/regning/engelsk uden eksamen",
+  "faa_9_10_klasse": "Mangler 9./10. klasse",
+  "ved_ikke": "Kom i gang efter pause / usikker"
+ },
+ "extra_goal_routes": {
+  "_comment": "tilføjet: mål fra spørgeflowet, som ikke findes i goal_map. Første rute = primær, resten = sekundær.",
+  "hf_eksamen": [
+   [
+    "fuld-hf-enkeltfag",
+    null
+   ],
+   [
+    "hf-enkeltfag",
+    null
+   ],
+   [
+    "hf-2aarig",
+    null
+   ]
+  ],
+  "et_fag": [
+   [
+    "hf-enkeltfag",
+    null
+   ],
+   [
+    "avu",
+    "hvis faget er på 9./10. klasses niveau"
+   ]
+  ]
+ },
+ "profile_goal_routes": {
+  "_comment": "tilføjet: goal_map-indgange der bruges ud fra brugerens profil. Primær hvis målet er generelt (general_goals), ellers sekundær.",
+  "ordblind_flag": "Ordblind",
+  "psykisk_saarbar": "Psykisk sårbar",
+  "dansk_andetsprog_basis": "Dansk som andetsprog / nyt i Danmark",
+  "general_goals": [
+   "hf_eksamen",
+   "ved_ikke",
+   "faa_9_10_klasse",
+   "forbedre_basis",
+   "et_fag",
+   null
+  ]
+ },
+ "ea_educations": {
+  "_comment": "tilføjet: uddannelser nævnt på https://vucv.dk/uddannelse/erhvervsakademiuddannelser/. package = id i profession_packages hvis pakken har egen fagside, ellers null.",
+  "list": [
+   [
+    "Ernæring og sundhed",
+    "ernaering-og-sundhed"
+   ],
+   [
+    "Ernæringsteknolog",
+    "ernaeringsteknolog"
+   ],
+   [
+    "Fødevareteknolog",
+    "foedevareteknolog"
+   ],
+   [
+    "Procesteknolog",
+    "procesteknolog"
+   ],
+   [
+    "Finansøkonom",
+    null
+   ],
+   [
+    "Markedsføringsøkonom",
+    null
+   ],
+   [
+    "Handelsøkonom",
+    null
+   ],
+   [
+    "Financial controller",
+    null
+   ],
+   [
+    "Logistikøkonom",
+    null
+   ],
+   [
+    "Serviceøkonom",
+    null
+   ],
+   [
+    "Administrationsøkonom",
+    null
+   ],
+   [
+    "Sundhedsadministrativ koordinator",
+    null
+   ],
+   [
+    "Designteknolog",
+    null
+   ],
+   [
+    "IT-teknolog",
+    null
+   ],
+   [
+    "Multimediedesigner",
+    null
+   ],
+   [
+    "Automationsteknolog",
+    null
+   ],
+   [
+    "Byggetekniker",
+    null
+   ],
+   [
+    "Energiteknolog",
+    null
+   ],
+   [
+    "Kort- og landmålingstekniker",
+    null
+   ],
+   [
+    "Produktionsteknolog",
+    null
+   ],
+   [
+    "Jordbrugsteknolog",
+    null
+   ],
+   [
+    "Laborant",
+    null
+   ],
+   [
+    "Miljøteknolog",
+    null
+   ]
+  ]
+ },
+ "program_attributes": {
+  "_comment": "tilføjet: afledt manuelt af programs[] i vestegnen.json (former, steder, varighed, start). Ret her hvis data ændres. tempo: flex|1aar|halvaar|3aar. load: hoej = fuldtid/dagtimer, lav = få timer, flex = afhænger af antal fag.",
+  "hf-enkeltfag": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "flex",
+   "start": [
+    "hurtigst",
+    "jan_2027",
+    "aug_2027"
+   ],
+   "load": "flex",
+   "price_order": 550
+  },
+  "fuld-hf-enkeltfag": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "flex",
+   "start": [
+    "hurtigst",
+    "jan_2027",
+    "aug_2027"
+   ],
+   "load": "flex",
+   "price_order": 550
+  },
+  "hf-professionsfagpakke": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund"
+   ],
+   "tempo": "1aar",
+   "start": [
+    "hurtigst",
+    "aug_2027"
+   ],
+   "load": "hoej",
+   "price_order": null
+  },
+  "hf-ordblinde-3aarig": {
+   "elearning": false,
+   "hold": true,
+   "locations": [
+    "albertslund"
+   ],
+   "tempo": "3aar",
+   "start": [
+    "aug_2027"
+   ],
+   "load": "hoej",
+   "price_order": 0
+  },
+  "hfx-3aarig": {
+   "elearning": false,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "3aar",
+   "start": [
+    "aug_2027"
+   ],
+   "load": "hoej",
+   "price_order": 550
+  },
+  "avu": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "flex",
+   "start": [
+    "hurtigst",
+    "jan_2027",
+    "aug_2027"
+   ],
+   "load": "flex",
+   "price_order": 150
+  },
+  "basispakken": {
+   "elearning": false,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "halvaar",
+   "start": [
+    "jan_2027",
+    "aug_2027"
+   ],
+   "load": "hoej",
+   "price_order": 600
+  },
+  "fvu": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "flex",
+   "start": [
+    "hurtigst",
+    "jan_2027",
+    "aug_2027"
+   ],
+   "load": "lav",
+   "price_order": 0
+  },
+  "obu": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "flex",
+   "start": [],
+   "load": "lav",
+   "price_order": 0
+  },
+  "forkursus-eux-faengsel": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "1aar",
+   "start": [
+    "hurtigst",
+    "aug_2027"
+   ],
+   "load": "flex",
+   "price_order": null
+  },
+  "erhvervsakademi-pakker": {
+   "elearning": true,
+   "hold": true,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "1aar",
+   "start": [
+    "hurtigst",
+    "aug_2027"
+   ],
+   "load": "flex",
+   "price_order": 2200
+  },
+  "selvstuderende": {
+   "elearning": false,
+   "hold": false,
+   "locations": [
+    "albertslund",
+    "roedovre"
+   ],
+   "tempo": "flex",
+   "start": [],
+   "load": "lav",
+   "price_order": 550
+  }
+ },
+ "full_hf_mandatory_parsed": {
+  "_comment": "tilføjet: full_hf_rules.mandatory_10 i maskinlæsbar form.",
+  "items": [
+   {
+    "familie": "dansk",
+    "niveau": "A"
+   },
+   {
+    "familie": "engelsk",
+    "niveau": "B"
+   },
+   {
+    "familie": "matematik",
+    "niveau": "C"
+   },
+   {
+    "familie": "historie",
+    "niveau": "B"
+   },
+   {
+    "familie": "religion",
+    "niveau": "C"
+   },
+   {
+    "familie": "samfundsfag",
+    "niveau": "C"
+   },
+   {
+    "familie": "biologi",
+    "niveau": "C"
+   },
+   {
+    "familie": "geografi",
+    "niveau": "C"
+   },
+   {
+    "familie": "kemi",
+    "niveau": "C"
+   },
+   {
+    "any_of": [
+     {
+      "familie": "idraet",
+      "niveau": "C"
+     },
+     {
+      "familie": "musik",
+      "niveau": "C"
+     },
+     {
+      "familie": "billedkunst",
+      "niveau": "C"
+     },
+     {
+      "familie": "mediefag",
+      "niveau": "C"
+     }
+    ]
+   }
+  ]
+ },
+ "subject_family_names": {
+  "_comment": "tilføjet: navne på fagfamilier (bruges til at læse pakkernes fagtekster og vise fag).",
+  "dansk": "Dansk",
+  "engelsk": "Engelsk",
+  "matematik": "Matematik",
+  "samfundsfag": "Samfundsfag",
+  "psykologi": "Psykologi",
+  "biologi": "Biologi",
+  "kemi": "Kemi",
+  "fysik": "Fysik",
+  "historie": "Historie",
+  "religion": "Religion",
+  "geografi": "Geografi",
+  "tysk": "Tysk",
+  "idraet": "Idræt",
+  "musik": "Musik",
+  "billedkunst": "Billedkunst",
+  "mediefag": "Mediefag",
+  "filosofi": "Filosofi",
+  "klimafilosofi": "Klimafilosofi",
+  "afsaetning": "Afsætning",
+  "erhvervsoekonomi": "Erhvervsøkonomi",
+  "spansk": "Spansk",
+  "fransk": "Fransk",
+  "italiensk": "Italiensk",
+  "arabisk": "Arabisk",
+  "tyrkisk": "Tyrkisk",
+  "musik-og-lydproduktion": "Musik og lydproduktion",
+  "dansk-som-andetsprog": "Dansk som andetsprog",
+  "dansk-avu": "Dansk (AVU)",
+  "matematik-avu": "Matematik (AVU)",
+  "engelsk-avu": "Engelsk (AVU)",
+  "dansk-som-andetsprog-avu": "Dansk som andetsprog (AVU)",
+  "naturvidenskab-avu": "Naturvidenskab (AVU)",
+  "samfundsfag-avu": "Samfundsfag (AVU)"
+ },
+ "passed_key_for_family": {
+  "_comment": "tilføjet: hvilket 'Fag du allerede har bestået'-felt en fagfamilie hører til.",
+  "dansk-avu": "dansk",
+  "matematik-avu": "matematik",
+  "engelsk-avu": "engelsk",
+  "samfundsfag-avu": "samfundsfag"
+ },
+ "passed_subject_keys": [
+  "dansk",
+  "engelsk",
+  "matematik",
+  "samfundsfag",
+  "biologi",
+  "kemi",
+  "psykologi",
+  "historie",
+  "religion",
+  "geografi",
+  "fysik",
+  "tysk"
+ ],
+ "core_avu_families": {
+  "modersmaal": [
+   "dansk-avu",
+   "matematik-avu",
+   "engelsk-avu"
+  ],
+  "andetsprog": [
+   "dansk-som-andetsprog-avu",
+   "matematik-avu",
+   "engelsk-avu"
+  ]
+ },
+ "advisor_query_param": "advisor"
+}

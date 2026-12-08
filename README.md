@@ -67,6 +67,18 @@ Widgetten ligger i Shadow DOM. Skolens tema-CSS påvirker den derfor ikke, og wi
 </script>
 ```
 
+### 3. GitHub Pages (prøveside)
+
+`index.html` i roden er en ren side med kun widgetten. Den henter filerne i `site/`.
+
+1. Byg siden med `npm run build:site`, og commit `site/`.
+2. Gå til **Settings → Pages** på GitHub.
+3. Under **Source** vælger du **Deploy from a branch**.
+4. Vælg grenen og mappen **/ (root)**, og tryk **Save**.
+5. Efter et par minutter ligger siden på `https://<bruger>.github.io/<repo>/`.
+
+Når du ændrer kode eller data, kører du `npm run build:site` igen og committer. Så opdaterer Pages siden. Filen `.nojekyll` sørger for, at GitHub viser `index.html` og ikke README.
+
 ### WordPress
 
 Tilføj en blok af typen **«Brugerdefineret HTML»** og indsæt de to linjer fra metode 1 (eller iframe-koden fra metode 2). Filerne skal ligge et sted, hvor WordPress må hente dem fra, fx `/wp-content/uploads/vucv/`. Ret så stierne i de to linjer til.
