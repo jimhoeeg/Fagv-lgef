@@ -151,3 +151,13 @@ details.more, details.glossary, details.section-details { border-top: 1px solid 
   .card { break-inside: avoid; border-color: #000; }
   a::after { content: ' (' attr(href) ')'; font-size: 0.8rem; }
 }
+
+/* data-theme="kontrast": ekstra høj kontrast (sort tekst og kanter) */
+:host([data-theme='kontrast']) {
+  --vucv-text: #000000;
+  --vucv-primary: #000000;
+  --vucv-link: #1d3a8a;
+  --vucv-border: #000000;
+  --vucv-border-strong: #000000;
+  --vucv-focus: #1d3a8a;
+}

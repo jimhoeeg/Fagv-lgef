@@ -10,7 +10,7 @@
     "build": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
     "build:ai": "VUCV_AI=1 vite build && node scripts/postbuild.mjs ai",
     "test": "vitest run",
-    "test:a11y": "playwright test --trace off",
+    "test:a11y": "npm run build && npm run build:ai && playwright test --trace off",
     "validate": "node scripts/validate.mjs",
     "lint": "tsc --noEmit",
     "format": "prettier --write \"src/**/*.{ts,css,json}\" \"tests/**/*.ts\" \"scripts/**/*.mjs\" \"docs/**/*.md\" README.md"

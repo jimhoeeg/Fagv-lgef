@@ -229,4 +229,11 @@ describe('AI-sikkerhed (persona 11)', () => {
     );
     expect(json).not.toMatch(/psykisk|ordblind|support|residence|saarbar|hfx|BOOST-/);
   });
+
+  it('AI bruges ikke, når det øverste forslag i sig selv afslører helbred (fx HF for ordblinde)', async () => {
+    const { aiAllowed } = await import('../../src/ai/payload');
+    expect(aiAllowed(run(personas.nadia))).toBe(false);
+    expect(aiAllowed(run(personas.oliver))).toBe(false);
+    expect(aiAllowed(run(personas.mette))).toBe(true);
+  });
 });
