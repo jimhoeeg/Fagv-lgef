@@ -13,7 +13,7 @@ import type {
   VucvData,
 } from './types';
 import { attrs, type GoalFitKind } from './score';
-import da from '../i18n/da.json';
+import * as da from '../i18n/da.json';
 
 const T = da.engine;
 

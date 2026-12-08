@@ -15,7 +15,7 @@ import type {
 } from './types';
 import { covers, levelRank, normLevel, slug } from './levels';
 import { passedLevel } from './profile';
-import da from '../i18n/da.json';
+import * as da from '../i18n/da.json';
 
 const T = da.engine;
 

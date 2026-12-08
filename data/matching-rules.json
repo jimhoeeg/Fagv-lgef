@@ -997,8 +997,9 @@
     }
    ]
   },
-  "msg_da": "Tjek altid de nationale adgangskrav til uddannelsen på ug.dk (fx erhvervserfaring til sygeplejerske). Se external_requirements i data.",
-  "source": "https://www.ug.dk/"
+  "msg_da": "Tjek altid de nationale adgangskrav til uddannelsen på ug.dk (fx erhvervserfaring til sygeplejerske).",
+  "source": "https://www.ug.dk/",
+  "changed": "Teknisk henvisning 'Se external_requirements i data.' fjernet fra brugerteksten (vises i stedet som eget felt)."
  },
  {
   "id": "COND-UNKNOWN-BASICS",

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Find dit forløb – demo</title>
+    <style>
+      /* Bevidst "grim" værtsside-CSS: widgetten må ikke påvirkes af den (Shadow DOM) */
+      body { margin: 0; font-family: Georgia, serif; background: #f6f6f3; color: #222; }
+      header { background: #143f4d; color: #fff; padding: 1rem; }
+      header a { color: #e7ea73; }
+      main { padding: 1rem; }
+      button, label, legend, p { font-size: 22px !important; color: hotpink; }
+      fieldset { border: 4px dotted red; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p><strong>Demo-side</strong> – sådan ser «Find dit forløb» ud indlejret på en hjemmeside. Vejledertilstand: <a href="?advisor=1">?advisor=1</a></p>
+    </header>
+    <main>
+      <p>Denne tekst bruger værtssidens CSS. Widgetten nedenfor er isoleret i Shadow DOM.</p>
+      <!-- Indlejring: to linjer -->
+      <script type="module" src="../src/main.ts"></script>
+      <vucv-matchmaker data-src="../data/vestegnen.json"></vucv-matchmaker>
+    </main>
+  </body>
+</html>

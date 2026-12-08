@@ -23,7 +23,7 @@ import {
   programLinks,
   signupUrl,
 } from './explain';
-import da from '../i18n/da.json';
+import * as da from '../i18n/da.json';
 
 const T = da.engine;
 const DAY = 24 * 60 * 60 * 1000;

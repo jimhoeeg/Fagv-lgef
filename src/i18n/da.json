@@ -24,15 +24,42 @@
   "glossary": {
     "title": "Hvad betyder det?",
     "items": [
-      ["Enkeltfag", "Du tager ét fag ad gangen – eller flere – i stedet for en hel uddannelse."],
-      ["Niveau (G, FED, D, C, B, A)", "G svarer til 9. klasse. FED (eller D) svarer til 10. klasse. C, B og A er gymnasiale niveauer. A er det højeste."],
-      ["SU", "Statens Uddannelsesstøtte. Penge, du kan få, mens du går i skole, hvis du opfylder reglerne."],
-      ["E-learning", "Du lærer online i dit eget tempo. Cirka 80 % online og 20 % fremmøde. Eksamen er altid med fremmøde."],
-      ["Fagpakke", "En samlet pakke af fag, der giver adgang til en bestemt uddannelse, fx pædagog eller sygeplejerske."],
-      ["AVU", "Almen voksenuddannelse. Fag på 9. og 10. klasses niveau for voksne."],
-      ["FVU", "Forberedende voksenundervisning. Gratis kurser, hvor du bliver bedre til at læse, skrive, regne eller tale dansk – uden eksamen som krav."],
-      ["HF", "Højere forberedelseseksamen. En gymnasial uddannelse, der giver adgang til videregående uddannelse."],
-      ["IKV", "Individuel kompetencevurdering. Gratis vurdering af, hvad du allerede kan."]
+      [
+        "Enkeltfag",
+        "Du tager ét fag ad gangen – eller flere – i stedet for en hel uddannelse."
+      ],
+      [
+        "Niveau (G, FED, D, C, B, A)",
+        "G svarer til 9. klasse. FED (eller D) svarer til 10. klasse. C, B og A er gymnasiale niveauer. A er det højeste."
+      ],
+      [
+        "SU",
+        "Statens Uddannelsesstøtte. Penge, du kan få, mens du går i skole, hvis du opfylder reglerne."
+      ],
+      [
+        "E-learning",
+        "Du lærer online i dit eget tempo. Cirka 80 % online og 20 % fremmøde. Eksamen er altid med fremmøde."
+      ],
+      [
+        "Fagpakke",
+        "En samlet pakke af fag, der giver adgang til en bestemt uddannelse, fx pædagog eller sygeplejerske."
+      ],
+      [
+        "AVU",
+        "Almen voksenuddannelse. Fag på 9. og 10. klasses niveau for voksne."
+      ],
+      [
+        "FVU",
+        "Forberedende voksenundervisning. Gratis kurser, hvor du bliver bedre til at læse, skrive, regne eller tale dansk – uden eksamen som krav."
+      ],
+      [
+        "HF",
+        "Højere forberedelseseksamen. En gymnasial uddannelse, der giver adgang til videregående uddannelse."
+      ],
+      [
+        "IKV",
+        "Individuel kompetencevurdering. Gratis vurdering af, hvad du allerede kan."
+      ]
     ]
   },
   "steps": {
@@ -93,15 +120,6 @@
       "interests_legend": "Hvad interesserer dig? (valgfrit – vælg alt, der passer)",
       "support_legend": "Har du brug for særlig støtte? (valgfrit)",
       "support_help": "Det bruger vi kun til at vise dig de rigtige tilbud. Det gemmes ikke."
-    },
-    "freetext": {
-      "title": "Fortæl med dine egne ord",
-      "help": "Du kan skrive lidt om dig selv. Det er helt frivilligt.",
-      "label": "Din tekst (højst {max} tegn)",
-      "consent": "Din tekst sendes til en AI-tjeneste for at skrive forklaringen. Skriv ikke navn, CPR-nummer, helbred eller andre personoplysninger. Teksten gemmes ikke.",
-      "consent_check": "Jeg forstår og vil gerne have en AI-forklaring",
-      "pii_error": "Teksten ser ud til at indeholde personoplysninger (fx CPR-nummer, e-mail eller telefonnummer). Fjern dem, før du går videre.",
-      "too_long": "Teksten er for lang."
     }
   },
   "answers": {
@@ -149,30 +167,81 @@
       "andetsprog_dk2m6": "Dansk er mit andet sprog – jeg har bestået Danskuddannelse 2 modul 6 el. 3 modul 5 eller tilsvarende",
       "andetsprog_laverenivau": "Dansk er mit andet sprog – men jeg har ikke nået så langt"
     },
-    "left_school_over_1yr": { "under_1_aar": "For under 1 år siden", "over_1_aar": "For mere end 1 år siden" },
-    "age_band": { "under18": "Under 18 år", "18_24": "18–24 år", "25_plus": "25 år eller ældre" },
+    "left_school_over_1yr": {
+      "under_1_aar": "For under 1 år siden",
+      "over_1_aar": "For mere end 1 år siden"
+    },
+    "age_band": {
+      "under18": "Under 18 år",
+      "18_24": "18–24 år",
+      "25_plus": "25 år eller ældre"
+    },
     "age_extra": {
       "employed20": "Jeg arbejder mindst 20 timer om ugen",
       "self_supporting": "Jeg er selvforsørgende",
       "on_maternity_leave": "Jeg er på barsel",
       "in_youth_education": "Jeg går på en ungdomsuddannelse nu, fx HF"
     },
-    "yes_no_private": { "ja": "Ja", "nej": "Nej", "vil_ikke_sige": "Jeg vil helst ikke sige det" },
-    "yes_no_unknown": { "ja": "Ja", "nej": "Nej", "ved_ikke": "Ved ikke" },
-    "yes_no": { "ja": "Ja", "nej": "Nej" },
-    "hours_per_week": { "lt10": "Under 10 timer", "10_20": "10–20 timer", "20_30": "20–30 timer", "30_plus": "30 timer eller mere" },
-    "work": { "fuldtid": "Arbejder fuldtid", "deltid": "Arbejder deltid", "ledig": "Ledig", "studerende": "Studerende", "andet": "Andet" },
-    "tempo": { "hurtigt": "Hurtigt – færdig på ca. 1 år", "eget_tempo": "I mit eget tempo", "ved_ikke": "Ved ikke" },
-    "start_wish": { "hurtigst": "Så hurtigt som muligt", "jan_2027": "Januar 2027", "aug_2027": "August 2027", "ved_ikke": "Ved ikke" },
+    "yes_no_private": {
+      "ja": "Ja",
+      "nej": "Nej",
+      "vil_ikke_sige": "Jeg vil helst ikke sige det"
+    },
+    "yes_no_unknown": {
+      "ja": "Ja",
+      "nej": "Nej",
+      "ved_ikke": "Ved ikke"
+    },
+    "yes_no": {
+      "ja": "Ja",
+      "nej": "Nej"
+    },
+    "hours_per_week": {
+      "lt10": "Under 10 timer",
+      "10_20": "10–20 timer",
+      "20_30": "20–30 timer",
+      "30_plus": "30 timer eller mere"
+    },
+    "work": {
+      "fuldtid": "Arbejder fuldtid",
+      "deltid": "Arbejder deltid",
+      "ledig": "Ledig",
+      "studerende": "Studerende",
+      "andet": "Andet"
+    },
+    "tempo": {
+      "hurtigt": "Hurtigt – færdig på ca. 1 år",
+      "eget_tempo": "I mit eget tempo",
+      "ved_ikke": "Ved ikke"
+    },
+    "start_wish": {
+      "hurtigst": "Så hurtigt som muligt",
+      "jan_2027": "Januar 2027",
+      "aug_2027": "August 2027",
+      "ved_ikke": "Ved ikke"
+    },
     "form_pref": {
       "online": "Online (e-learning i eget tempo)",
       "hold_dag": "På hold med fremmøde i dagtimerne",
       "blanding": "En blanding",
       "ved_ikke": "Ved ikke"
     },
-    "self_study": { "1": "Svært – jeg har brug for en lærer", "2": "Nogenlunde", "3": "Godt – jeg kan godt selv" },
-    "computer_ok": { "ja": "Ja", "lidt": "Lidt", "nej": "Nej" },
-    "location": { "albertslund": "Albertslund", "roedovre": "Rødovre", "begge": "Begge steder", "kun_online": "Kun online" },
+    "self_study": {
+      "1": "Svært – jeg har brug for en lærer",
+      "2": "Nogenlunde",
+      "3": "Godt – jeg kan godt selv"
+    },
+    "computer_ok": {
+      "ja": "Ja",
+      "lidt": "Lidt",
+      "nej": "Nej"
+    },
+    "location": {
+      "albertslund": "Albertslund",
+      "roedovre": "Rødovre",
+      "begge": "Begge steder",
+      "kun_online": "Kun online"
+    },
     "interests": {
       "mennesker_og_paedagogik": "Mennesker og pædagogik",
       "sundhed_og_krop": "Sundhed og krop",
@@ -193,8 +262,21 @@
       "ingen": "Nej, ingen",
       "vil_ikke_sige": "Jeg vil helst ikke sige det"
     },
-    "passed_levels": { "ingen": "Ingen", "G": "G (9. kl.)", "FED": "FED/D (10. kl.)", "C": "C", "B": "B", "A": "A" },
-    "wanted_levels": { "G": "G (9. klasse)", "FED": "FED/D (10. klasse)", "C": "C", "B": "B", "A": "A" }
+    "passed_levels": {
+      "ingen": "Ingen",
+      "G": "G (9. kl.)",
+      "FED": "FED/D (10. kl.)",
+      "C": "C",
+      "B": "B",
+      "A": "A"
+    },
+    "wanted_levels": {
+      "G": "G (9. klasse)",
+      "FED": "FED/D (10. klasse)",
+      "C": "C",
+      "B": "B",
+      "A": "A"
+    }
   },
   "result": {
     "title": "Det her ser ud til at passe til dig",
@@ -238,7 +320,7 @@
     "status_mangler": "mangler",
     "status_ukendt": "vi ved ikke, om du har det",
     "course": "Kursus",
-    "hours": "vejledende timer",
+    "hours": "Vejledende timer",
     "forms": "Former",
     "where": "Sted",
     "start": "Start",
@@ -252,13 +334,13 @@
     "curriculum": "Fag i forløbet",
     "unknown": "Det ved vi ikke endnu – spørg en studievejleder.",
     "check_ug": "Nogle uddannelser har særlige adgangskrav ud over fagene – tjek ug.dk.",
-    "ai_label": "Forklaring skrevet af AI – kan indeholde fejl. Tjek med en vejleder.",
     "advisor_title": "Vejlederlag",
     "advisor_rules": "Regler",
     "advisor_score": "Point",
     "advisor_unverified": "Mangler verificering",
     "advisor_gaps": "Kendte huller i data",
-    "advisor_sources": "Kilder"
+    "advisor_sources": "Kilder",
+    "more_about": "Mere om"
   },
   "engine": {
     "or": "eller",
@@ -338,5 +420,17 @@
     "c_studievalg": "Studievalg (videregående uddannelse)",
     "phone": "tlf.",
     "dropin": "drop-in"
+  },
+  "ai": {
+    "freetext": {
+      "title": "Fortæl med dine egne ord",
+      "help": "Du kan skrive lidt om dig selv. Det er helt frivilligt.",
+      "label": "Din tekst (højst {max} tegn)",
+      "consent": "Din tekst sendes til en AI-tjeneste for at skrive forklaringen. Skriv ikke navn, CPR-nummer, helbred eller andre personoplysninger. Teksten gemmes ikke.",
+      "consent_check": "Jeg forstår og vil gerne have en AI-forklaring",
+      "pii_error": "Teksten ser ud til at indeholde personoplysninger (fx CPR-nummer, e-mail eller telefonnummer). Fjern dem, før du går videre.",
+      "too_long": "Teksten er for lang."
+    },
+    "label": "Forklaring skrevet af AI – kan indeholde fejl. Tjek med en vejleder."
   }
 }

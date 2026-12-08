@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Find dit forløb</title>
+    <style>html, body { margin: 0; padding: 0; background: #fff; }</style>
+  </head>
+  <body>
+    <script type="module" src="../src/main.ts"></script>
+    <vucv-matchmaker data-src="../data/vestegnen.json"></vucv-matchmaker>
+    <script>
+      // Sender KUN sidens højde til forældresiden (ingen persondata).
+      (function () {
+        var last = 0;
+        function send() {
+          var height = document.documentElement.scrollHeight;
+          if (height !== last && window.parent !== window) {
+            last = height;
+            window.parent.postMessage({ type: 'vucv-matchmaker:height', height: height }, '*');
+          }
+        }
+        if ('ResizeObserver' in window) new ResizeObserver(send).observe(document.body);
+        document.addEventListener('vucv-resize', function () { setTimeout(send, 0); });
+        window.addEventListener('load', send);
+      })();
+    </script>
+  </body>
+</html>
