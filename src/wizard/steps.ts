@@ -50,7 +50,7 @@ function wantedPicker(ctx: StepCtx): HTMLElement {
   const levelOptions = optionsFrom(A.wanted_levels);
   const rows = h('div', { class: 'wanted-rows' });
   const fs = h('fieldset', { class: 'group', 'data-name': 'wanted_subjects' },
-    h('legend', {}, S.goal.wanted_legend),
+    h('legend', { class: 'sr-only' }, S.goal.wanted_legend),
     h('p', { class: 'help' }, S.goal.wanted_help),
     rows);
   const list: Partial<WantedSubject>[] = ctx.answers.wanted_subjects?.length ? [...ctx.answers.wanted_subjects] : [{}];

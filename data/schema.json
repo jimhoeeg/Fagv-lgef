@@ -1,0 +1,172 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://vucv.dk/matchmaker/schema.json",
+  "title": "Datafiler til «Find dit forløb» (Vestegnen HF & VUC)",
+  "description": "Ét schema med tre dele: vestegnen (data/vestegnen.json), rules (data/matching-rules.json) og config (data/matching-config.json).",
+  "$defs": {
+    "url": { "type": "string", "pattern": "^https?://[^\\s]+$" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "level": { "type": "string", "enum": ["ingen", "basis/ingen", "G", "FED", "D", "C", "B", "A"] },
+    "verified": {
+      "properties": { "verified": { "type": "boolean" }, "last_verified": { "$ref": "#/$defs/date" } }
+    },
+    "program": {
+      "type": "object",
+      "allOf": [{ "$ref": "#/$defs/verified" }],
+      "required": ["id", "name", "offered"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "type": "string", "minLength": 2 },
+        "offered": { "type": ["boolean", "null"] },
+        "summary": { "type": "string" },
+        "url": { "$ref": "#/$defs/url" },
+        "urls": { "type": "object", "additionalProperties": { "type": "string" } },
+        "forms": { "type": "array", "items": { "type": "string" } },
+        "locations": { "type": "array", "items": { "type": "string" } },
+        "su": {
+          "type": "object",
+          "required": ["eligible"],
+          "properties": { "eligible": { "type": "boolean" }, "conditions": { "type": "string" } }
+        }
+      }
+    },
+    "subject": {
+      "type": "object",
+      "allOf": [{ "$ref": "#/$defs/verified" }],
+      "required": ["id", "titel", "familie", "gruppe", "fra_niveau", "til_niveau", "former", "adgang", "url", "tilmeld"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "titel": { "type": "string", "minLength": 2 },
+        "familie": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "gruppe": { "type": "string", "enum": ["HF-enkeltfag", "AVU (9./10. klasse)"] },
+        "fra_niveau": { "$ref": "#/$defs/level" },
+        "til_niveau": { "$ref": "#/$defs/level" },
+        "former": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "enum": ["holdundervisning", "e-learning", "aftenhold"] }
+        },
+        "hold_sted": { "type": "array", "items": { "type": "string" } },
+        "hold_start": { "type": "string" },
+        "kun": { "type": "array", "items": { "type": "string" } },
+        "kursusdage": { "type": "boolean" },
+        "adgang": { "type": "string" },
+        "timer_vejledende": { "type": "array", "items": { "type": "number" }, "minItems": 1, "maxItems": 2 },
+        "url": { "$ref": "#/$defs/url" },
+        "tilmeld": { "$ref": "#/$defs/url" }
+      }
+    },
+    "package": {
+      "type": "object",
+      "required": ["id", "title", "url", "signup_url", "subjects", "forms", "locations"],
+      "properties": {
+        "id": { "type": "string" },
+        "url": { "$ref": "#/$defs/url" },
+        "signup_url": { "$ref": "#/$defs/url" },
+        "subjects": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "weekly_hours": { "type": ["number", "null"] },
+        "fee_dkk": { "type": ["number", "null"] }
+      }
+    },
+    "vestegnen": {
+      "type": "object",
+      "required": [
+        "meta",
+        "institution",
+        "programs",
+        "subjects",
+        "profession_packages",
+        "full_hf_rules",
+        "economy",
+        "goal_map",
+        "external_requirements",
+        "gaps_and_unverified",
+        "kursusdage_e_learning"
+      ],
+      "properties": {
+        "meta": {
+          "type": "object",
+          "required": ["retrieved", "site"],
+          "properties": { "retrieved": { "$ref": "#/$defs/date" } }
+        },
+        "institution": {
+          "type": "object",
+          "required": ["name", "campuses", "counselling", "catchment_municipalities"],
+          "properties": {
+            "counselling": {
+              "type": "object",
+              "required": ["booking", "study_counselling", "su_counselling", "dyslexia", "elearning", "fvu", "sps", "studievalg"]
+            }
+          }
+        },
+        "programs": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/program" } },
+        "subjects": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/subject" } },
+        "profession_packages": { "type": "array", "items": { "$ref": "#/$defs/package" } },
+        "goal_map": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["goal", "routes"],
+            "properties": {
+              "goal": { "type": "string" },
+              "routes": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": [{ "type": "string" }, { "type": ["string", "null"] }] }
+              }
+            }
+          }
+        },
+        "kursusdage_e_learning": { "type": "array", "items": { "type": "array", "minItems": 7, "maxItems": 7, "items": { "type": "string" } } },
+        "gaps_and_unverified": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "oneOf": [
+        { "required": ["all"], "properties": { "all": { "type": "array", "items": { "$ref": "#/$defs/condition" } } } },
+        { "required": ["any"], "properties": { "any": { "type": "array", "items": { "$ref": "#/$defs/condition" } } } },
+        { "required": ["not"], "properties": { "not": { "$ref": "#/$defs/condition" } } },
+        {
+          "required": ["field", "op"],
+          "properties": {
+            "field": { "type": "string" },
+            "op": { "type": "string", "enum": ["eq", "in", "has", "isTrue", "isFalse", "unknown", "gte"] }
+          }
+        }
+      ]
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "program", "effect", "when", "msg_da", "source"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" },
+          "program": { "type": "string" },
+          "effect": { "type": "string", "enum": ["block", "condition", "info", "penalty", "boost"] },
+          "when": { "$ref": "#/$defs/condition" },
+          "msg_da": { "type": "string", "minLength": 5 },
+          "source": { "$ref": "#/$defs/url" },
+          "points": { "type": "number", "minimum": 0, "maximum": 100 }
+        },
+        "if": { "properties": { "effect": { "enum": ["penalty", "boost"] } } },
+        "then": { "required": ["points"] }
+      }
+    },
+    "config": {
+      "type": "object",
+      "required": ["weights", "labels", "max_main_results", "goal_fit_points", "program_roles", "staleness_warning_days", "ai", "program_attributes", "goal_id_to_goal_map"],
+      "properties": {
+        "weights": {
+          "type": "object",
+          "required": ["goal_fit", "readiness", "form_fit", "location_fit", "tempo_time_fit", "start_fit", "su_fit", "interest_support_fit"],
+          "additionalProperties": { "type": "number", "minimum": 0 }
+        },
+        "max_main_results": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "staleness_warning_days": { "type": "integer", "minimum": 1 },
+        "ai": { "type": "object", "required": ["enabled"], "properties": { "enabled": { "type": "boolean" } } }
+      }
+    }
+  }
+}
