@@ -1,0 +1,3512 @@
+{
+ "meta": {
+  "title": "Vestegnen HF & VUC (VUCV) – uddannelsesdata til matchmaker",
+  "retrieved": "2026-12-08",
+  "retrieved_note": "Data hentet fra vucv.dk den 8. december 2026 via sitemap (218 URL'er: 132 sider, 75 fag/kursus-sider, 3 grupper, 7 niveauer, 1 længde) + udvalgte PDF'er. Alt er gengivet fra sitet; hvor sitet ikke oplyser noget står null eller 'IKKE FUNDET'.",
+  "site": "https://vucv.dk/",
+  "sitemap": "https://vucv.dk/sitemap_index.xml",
+  "signup_system": "https://tilmeld.vucv.dk/?list=2 (dynamisk system, kunne ikke læses maskinelt: priser pr. fag, hold og startdatoer pr. fag står her)",
+  "language": "da",
+  "disclaimers": [
+   "Matchmakeren er vejledende og erstatter ikke studievejledning. Endelig optagelse vurderes individuelt af skolens studievejledere.",
+   "Nationale adgangskrav til videregående uddannelser skal altid tjekkes på ug.dk (se 'external_requirements')."
+  ]
+ },
+ "institution": {
+  "name": "Vestegnen HF & VUC",
+  "short": "VUCV",
+  "tagline": "Uddannelse for alle",
+  "cvr": "29586055",
+  "catchment_municipalities": [
+   "Brøndby",
+   "Rødovre",
+   "Glostrup",
+   "Albertslund",
+   "Høje-Taastrup",
+   "Vallensbæk",
+   "Ishøj"
+  ],
+  "campuses": [
+   {
+    "id": "albertslund",
+    "name": "Albertslund",
+    "address": "Gymnasievej 10, 2620 Albertslund",
+    "phone_reception": "4511 4250",
+    "reception_hours": "Man–tors 07.30–15.00, fre 07.30–13.00 (fra tilmeld.vucv.dk)",
+    "walking": "Gåafstand fra Albertslund Station (fra brobygningssiden)",
+    "map": "https://www.google.com/maps?q=Gymnasievej+10,+2620,+Albertslund,+Danmark",
+    "virtual_tour": "https://vucv.dk/om-os/rundtur/virtuelle-rundtur-albertslund/"
+   },
+   {
+    "id": "roedovre",
+    "name": "Rødovre",
+    "address": "Kirstine Pedersens Vej 2, 2610 Rødovre",
+    "phone_reception": "4511 4251",
+    "reception_hours": "Man–tors 07.30–14.00, fre 07.30–13.00 (fra tilmeld.vucv.dk)",
+    "map": "https://www.google.dk/maps/place/Egeg%C3%A5rdsvej+79,+2610+R%C3%B8dovre/@55.6827995,12.4507661,17z",
+    "virtual_tour": "https://vucv.dk/om-os/rundtur/virtuel-rundtur-roedovre/"
+   },
+   {
+    "id": "online",
+    "name": "Online (e-learning)",
+    "address": null,
+    "notes": "E-learning-kontor: Gymnasievej 10, Albertslund, hverdage kl. 9–14. Eksamen kræver altid fysisk fremmøde."
+   }
+  ],
+  "other_locations": [
+   {
+    "name": "Brøndby Strand",
+    "address": "Albjergparken 55, 2660 Brøndby Strand",
+    "used_for": "Basis-pakken (iflg. basispakken-siden)"
+   },
+   {
+    "name": "Taastrup",
+    "address": "Taastrupgårdsvej 151, 2630 Taastrup",
+    "used_for": "Basis-pakken (iflg. basispakken-siden)"
+   },
+   {
+    "name": "Klydebo og Taastrupgård (boligsociale indsatser)",
+    "address": null,
+    "used_for": "Basis-pakken og 9. klasse i boligområder – 'Næste mulige tilmelding' via tilmeld.vucv.dk; adresser IKKE FUNDET"
+   }
+  ],
+  "partner_fvu_ordblinde_providers": [
+   "VVC – Skolen for voksen (Kanaltorvet 1, 2620 Albertslund) – FVU Dansk/Matematik/Start + ordblindeundervisning",
+   "Voksenskolen (Taastrup Hovedgade 82, 2630 Taastrup) – FVU Dansk/Matematik + ordblindeundervisning",
+   "Vestegnens Sprog og Kompetencecenter (Skolevej 6, 2600 Glostrup) – FVU Dansk/Matematik/Start/Engelsk/Digital + ordblindeundervisning",
+   "Høje Taastrup Sprogcenter (Parkvej 76a, 2630 Høje-Taastrup) – FVU Dansk/Matematik",
+   "AOF Center Storkøbenhavn (Svend Aukens Plads 11, 2300 København S) – FVU Dansk/Start"
+  ],
+  "partner_source": "https://vucv.dk/om-os/samarbejde-og-udvikling/",
+  "counselling": {
+   "page": "https://vucv.dk/kontakt/vejledning/",
+   "booking": "https://vucv.dk/book-studievejleder/",
+   "study_counselling": {
+    "phone": "2090 3882",
+    "phone_hours": "Man–tors 09.30–11.00",
+    "drop_in": "Man–fre 11.30–12.15 uden tidsbestilling (lukket i Rødovre torsdage til og med 10. dec.)",
+    "email": "vejledning@vucv.dk",
+    "email_sla": "svar inden for 5 hverdage",
+    "booking_options": [
+     "Telefonmøde Albertslund",
+     "Telefonmøde Rødovre",
+     "Personligt fremmøde HF – Albertslund",
+     "Personligt fremmøde AVU/9./10. kl. – Albertslund",
+     "Personligt fremmøde Rødovre",
+     "Videomøde"
+    ],
+    "advisers": [
+     "Mette Jacobsen (teamkoordinator, mja@vucv.dk)",
+     "Helene Fiberg Ernst (hfe@vucv.dk)",
+     "Lise Grønnehøj Eriksen (ler@vucv.dk)",
+     "Simon Veber Weishaupt (sw@vucv.dk)",
+     "Trine Suhr Andersen (tsa@vucv.dk)",
+     "Toke Thymann (tty@vucv.dk)"
+    ]
+   },
+   "su_counselling": {
+    "phone": "4330 3110",
+    "phone_hours": "Onsdag 09.30–11.30",
+    "email": "suvejledning@vucv.dk",
+    "self_help": "https://vucv.instructure.com/courses/519/pages/hyppige-sporgsmal-om-su"
+   },
+   "dyslexia": {
+    "email": "ordblind@vucv.dk",
+    "phone": "2090 3882",
+    "phone_hours": "Man–tors 09.30–11.00",
+    "note": "Skriv navn og telefonnummer i mailen, hvis du vil ringes op."
+   },
+   "elearning": {
+    "phone": "4330 3100",
+    "phone_hours": "Man–fre 09–11",
+    "email": "e-learning@vucv.dk"
+   },
+   "fvu": {
+    "name": "Annette Christiansen, FVU- og erhvervskoordinator",
+    "phone": "4511 4258",
+    "email": "anc@vucv.dk",
+    "screening_booking": "https://vucv.dk/fvu-screening/"
+   },
+   "sps": {
+    "name": "Sevgi Aksoy, SPS-koordinator",
+    "phone": "2579 4731",
+    "email": "sa@vucv.dk",
+    "page": "https://vucv.dk/uddannelse/hf/sps/"
+   },
+   "hf_profession_pack_adviser": {
+    "name": "Simon Veber Weishaupt (vejleder og engelsklærer på holdet)",
+    "email": "sw@vucv.dk"
+   },
+   "hfx": {
+    "albertslund": "Helene Langer-Ernst, tlf. 9355 7616, hfe@vucv.dk",
+    "roedovre": "Lise Eriksen, tlf. 2076 9013, ler@vucv.dk"
+   },
+   "hf_ordblinde": {
+    "adviser": "Helene Langer-Ernst, tlf. 9355 7616, hfe@vucv.dk",
+    "email": "ordblind@vucv.dk",
+    "phone": "2090 3882"
+   },
+   "studievalg": {
+    "name": "Thomas Brok, Studievalg",
+    "email": "thhb@studievalg.dk",
+    "phone": "3333 2093",
+    "note": "Til vejledning om videregående uddannelse"
+   },
+   "study_service": {
+    "phone_albertslund": "4511 4250",
+    "phone_roedovre": "4511 4251",
+    "email": "kontakt@vucv.dk",
+    "does": "Eksamensplanlægning, merit, udstedelse af HF-beviser m.m."
+   },
+   "exam_office": {
+    "email": "eksamen@vucv.dk",
+    "albertslund": "2053 7455",
+    "roedovre": "4511 4253"
+   },
+   "tilmelding_email": "tilmelding@vucv.dk",
+   "tour": {
+    "page": "https://vucv.dk/rundvisning/",
+    "note": "Gratis personlig rundvisning (max 1 time) med studievejleder i Albertslund eller Rødovre"
+   }
+  },
+  "brand": {
+   "source": "https://vucv.dk/wp-content/themes/vuc/assets/css/main.css (mest brugte farver) – bekræft med skolens kommunikationsafdeling",
+   "colors": {
+    "dark_teal": "#143f4d",
+    "blue": "#4663ac",
+    "lime": "#e7ea73",
+    "coral": "#ef6479",
+    "light_grey": "#edeeec",
+    "border_grey": "#d1d5cf",
+    "white": "#ffffff"
+   },
+   "contrast_notes": "Beregnet WCAG-kontrast: #143f4d på hvid 11.4:1; hvid på #143f4d 11.4:1; #4663ac på hvid 5.8:1; #143f4d på #e7ea73 8.9:1; #143f4d på #edeeec 9.8:1; #ef6479 på hvid kun 3.1:1 (brug IKKE til brødtekst/knaptekst; kun dekoration/store elementer).",
+   "font": "Inter (Google Fonts, vægt 300/500/700), fallback sans-serif",
+   "logo_svg": "https://vucv.dk/wp-content/themes/vuc/assets/images/logo.svg (hvid logo-tekst, bruges på mørk baggrund)",
+   "button_style": "Knapper bruger Inter 1rem, vægt 500."
+  },
+  "quick_facts": {
+   "founded_dyslexia_hf": "'Mere end 20 års erfaring' med HF for ordblinde og var 'de første i Danmark' (iflg. sitet)",
+   "completion_hf2_2023_24": "87,2 %; HFE ordinær 77,5 %; HFE e-learning 62,8 % (nøgletal-siden)",
+   "grade_avg_2023_24": "HF2 5,8; HF-enkeltfag 6,1 (nøgletal-siden)",
+   "ai_page": "https://vucv.dk/ai/ (event fra 30. april 2024 – afholdt)"
+  }
+ },
+ "programs": [
+  {
+   "id": "hf-enkeltfag",
+   "name": "HF enkeltfag (HFE)",
+   "category": "HF",
+   "offered": true,
+   "summary": "Fleksibelt: vælg ét eller flere HF-fag og sammensæt selv forløbet (evt. op til en fuld HF). Hver fag kan tages som holdundervisning eller e-learning.",
+   "for_whom": [
+    "vil forbedre kvalifikationer i udvalgte fag",
+    "mangler de sidste fag for at komme ind på en videregående uddannelse",
+    "vil tage fuld HF i eget tempo",
+    "vil i gang efter en periode uden uddannelse",
+    "vil selv vælge undervisningsform",
+    "vil have de fag der kræves til fx pædagog, socialrådgiver, sygeplejerske"
+   ],
+   "forms": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "locations": [
+    "Albertslund",
+    "Rødovre",
+    "Online"
+   ],
+   "start": {
+    "hold": "Januar og august (hold-start)",
+    "elearning": "Kan starte med det samme (typisk i gang inden for en uge efter tilmelding)",
+    "next_2027": "Undervisningen starter 11. januar 2027 (forside: Albertslund eller Rødovre)",
+    "deadline": "Tilmeldingsfrist til fag for fuld HF angivet som 10. januar; fag med hold-start august kan typisk tilmeldes fra februar (jf. fagsider)"
+   },
+   "duration": "Pr. fag: halvårligt eller helårligt hold (se fagets 'hold_start_info'); e-learning i eget tempo",
+   "admission": {
+    "age_min": null,
+    "level": "Fagligt niveau svarende til en god 9. klasse, 10. klasse, 1.g, afsluttet grundforløb eller lignende",
+    "gap_year": "Ikke optaget før man har været ude af grundskolen (9., 10. kl. eller efterskole) i mindst ét år",
+    "max_attempts": "Højst to gange pr. fag; tredje gang kun med dispensation fra ledelsen",
+    "individual_assessment": true,
+    "blockers": [],
+    "notes": "Hvert fag har eget optagelseskrav på fagsiden (fx 'C-B' kræver forudsætninger svarende til C-niveau)."
+   },
+   "price": {
+    "per_subject_dkk": "550 (de fleste) eller 1.400 (enkelte – hvilke fag er IKKE angivet på fagsiderne)",
+    "with_gymnasial_exam_no_higher_ed": "Normal pris 550–1.400 pr. fag, men ingen SU",
+    "with_higher_education": "Fuld pris pr. fag ca. 8.000–30.000 kr (HF-forløb)",
+    "refund": "Deltagergebyr kan søges refunderet ved afsluttet fuld HF eller visse professionsfagpakker",
+    "over_60_pension": "Alderspension/efterløn og fyldt 60 + under 8 timers arbejde/uge: ekstra gebyr 750 kr (HF 550→1.200; 1.400→2.150)"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Mindst 23 SU-timer/uge (17 hvis hjemmeboende barn under 7 år); ikke SU for fag man har bestået på samme/højere niveau; kun hvis man ikke har lukket et fuldt gymnasialt bevis (undtagen GSK)"
+   },
+   "url": "https://vucv.dk/uddannelse/hf/hf-enkeltfag/",
+   "elearning_url": "https://vucv.dk/uddannelse/hf/hf-enkeltfag-elearning/",
+   "subject_list_url": "https://vucv.dk/gruppe/hf-enkeltfag/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&SelectedEducationType=Gym",
+   "notes": [
+    "Ved fagene vælger man selv holdundervisning eller e-learning pr. fag (kan kombineres).",
+    "Selvstuderende er også muligt (se programmet 'selvstuderende')."
+   ]
+  },
+  {
+   "id": "fuld-hf-enkeltfag",
+   "name": "Fuld HF som enkeltfag",
+   "category": "HF",
+   "offered": true,
+   "summary": "Tag en hel HF-eksamen i dit eget tempo (2, 3 eller flere år) ved at sammensætte fag sammen med en vejleder. Kan tages som holdundervisning, e-learning eller en kombination.",
+   "forms": [
+    "holdundervisning",
+    "e-learning",
+    "kombination"
+   ],
+   "locations": [
+    "Albertslund",
+    "Rødovre",
+    "Online"
+   ],
+   "structure": "10 obligatoriske fag + 3–5 valgfag efter en af 5 fagkombinationer + Større skriftlig opgave (SSO) + tværfagligt eksamensprojekt (EP) på sidste/næstsidste termin. Se 'full_hf_rules'.",
+   "admission": {
+    "level": "Fagligt niveau svarende til en god 9. klasse, 10. klasse, 1.g, afsluttet grundforløb eller lignende",
+    "gap_year": "Mindst ét år ude af grundskolen",
+    "individual_assessment": true,
+    "blockers": []
+   },
+   "benefits": [
+    "Sammen med en vejleder sammensætter du din egen HF",
+    "Karakterer kan overføres fra fag taget på andre HF-kurser, STX, HHX eller HTX",
+    "Du vælger selv hvornår du tager hvilke fag",
+    "Perioder med mange og få timer",
+    "Mulighed for at indhente matematik og/eller engelsk fra folkeskolen"
+   ],
+   "price": {
+    "per_subject_dkk": "550 (de fleste) / 1.400 (enkelte)",
+    "refund": "Kan søge tilbagebetaling af deltagergebyr efter lukket fuldt HF-bevis (kun for fag der indgår i beviset)",
+    "refund_form": "https://tilmeld.vucv.dk/formular/refusion-af-deltagerbetaling"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Som HF-enkeltfag (23 SU-timer/uge, 17 med barn under 7 år)"
+   },
+   "start": {
+    "deadline": "10. januar (tilmelding til fag)",
+    "note": "Hvis du ikke allerede er kursist: særlige regler for SSO og EP – tilmeld mindst ét fag senest 10. januar og skriv i kommentarfeltet at du vil skrive SSO/EP hos VUCV; vedlæg eksamensprotokol(ler)."
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/hf/en-fuld-hf-som-enkeltfag/",
+    "elearning": "https://vucv.dk/uddannelse/hf/en-fuld-hf-som-enkeltfag-elearning/",
+    "overview_pdf_2022": "https://vucv.dk/wp-content/uploads/2022/04/FULD-HF-OVERSIGT.pdf",
+    "overview_pdf_2021": "https://vucv.dk/wp-content/uploads/2021/03/Fuld-HF-som-enkeltfag-1.pdf",
+    "order_certificate": "https://tilmeld.vucv.dk/bestil-eksamensbevis-fuld-hf-v23",
+    "sso": "https://vucv.dk/uddannelse/hf/2-aarig-hf/stor-skriftlig-opgave-sso/",
+    "ep": "https://vucv.dk/uddannelse/hf/2-aarig-hf/eksamensprojekt/"
+   },
+   "completion_stats": "Fuldførelse HFE: ordinær 77,5 %, e-learning 62,8 % (2023/24)"
+  },
+  {
+   "id": "hf-professionsfagpakke",
+   "name": "1-årig HF professionsfagpakke",
+   "category": "HF",
+   "offered": true,
+   "summary": "1-årig genvej for afklarede voksne til pædagog, sygeplejerske, socialrådgiver (hold + e-learning) samt radiograf, bioanalytiker, ergoterapeut (kun e-learning). Giver direkte adgang (kvote 2) uden at tage fuld HF; fagene kan bruges til fuld HF senere.",
+   "packages": [
+    "hf-fagpakke-paedagog",
+    "hf-fagpakke-sygeplejerske",
+    "hf-fagpakke-socialraadgiver",
+    "radiograf",
+    "bioanalytiker",
+    "ergoterapeut"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)",
+    "e-learning"
+   ],
+   "locations": [
+    "Albertslund (hold; enkelte pakkesider skriver 'Albertslund eller Rødovre' – uklart)",
+    "Online"
+   ],
+   "start": {
+    "hold": "Holdstart august; forløbet slutter juni året efter",
+    "elearning": "Start når det passer dig"
+   },
+   "schedule": "Holdundervisning: 26–32 lektioner/uge kl. 8.15–15.30",
+   "duration": "1 år",
+   "admission": {
+    "level": "Som udgangspunkt afsluttet 9. eller 10. klasse og mindst ét år ude af grundskolen; individuel vurdering af studievejleder",
+    "blockers": [
+     "Har du allerede STX, HHX, HTX, HF eller EUX første del, kan du IKKE optages på en professionsfagpakke"
+    ],
+    "documents": "Vedhæft alle uddannelsespapirer (9./10. kl., grundforløbsbevis, uddannelsesbevis, 1.g/2.g eksamensprotokol m.fl.) ved tilmelding",
+    "target_group": "Voksne der er afklarede med uddannelsesvalg, kan arbejde selvstændigt og har lyst til et voksenpædagogisk miljø"
+   },
+   "price": {
+    "note": "Samlet deltagergebyr ved tilmelding (beløb IKKE angivet på siderne for pædagog/sygeplejerske/socialrådgiver m.fl.), som kan søges tilbage efter gennemført eksamen"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Hvis du ikke tidligere har haft de fag der indgår i pakken"
+   },
+   "after": {
+    "apply_via": "optagelse.dk kvote 2, senest 15. marts kl. 12.00 for start aug/sep samme år (eller jan/feb året efter). Man kan søge selvom pakken først afsluttes maj/juni.",
+    "check": "Tjek særlige adgangskrav på ug.dk; hjælp fra studievalg.dk"
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/",
+    "elearning": "https://vucv.dk/uddannelse/professionsrettet-fagpakker-elearning/",
+    "signup_hold": "https://tilmeld.vucv.dk/?list=2&FreeText=Professionsfagpakken",
+    "signup_elearning": "https://tilmeld.vucv.dk/?list=2&FreeText=profession"
+   },
+   "note_site_error": "Radiograf-siden skriver fejlagtigt 'pædagog' i introteksten (copy/paste-fejl på sitet)."
+  },
+  {
+   "id": "hf-ordblinde-3aarig",
+   "name": "3-årig HF for ordblinde",
+   "category": "HF",
+   "offered": true,
+   "summary": "3-årig gymnasial HF målrettet ordblinde: fast klasse med andre ordblinde, IT-værktøjer, ordblindeundervisning på små hold med specialuddannede lærere, forlænget eksamenstid. Giver adgang til videregående uddannelse.",
+   "forms": [
+    "fremmøde (dagtimer)"
+   ],
+   "locations": [
+    "Albertslund"
+   ],
+   "schedule": "Dagtimer kl. 8.15–15.30",
+   "duration": "3 år",
+   "start": {
+    "next": "August 2027",
+    "open_house": "Åbent hus søndag 24. januar 2027 kl. 13–14.30, Gymnasievej 10, Albertslund (https://vucv.dk/aabenthus/)",
+    "elev_for_en_dag": "https://vucv.dk/uddannelse/hf/hf-for-ordblinde/elevforendag/",
+    "brobygning": "Se programmet 'brobygning' (datoen på siden er fra nov. 2025 – forældet)"
+   },
+   "admission": {
+    "level": "Kan begynde direkte efter 9. klasse hvis optagelseskravene opfyldes (se ug.dk/artikel/adgangskrav-til-gymnasiale-uddannelser)",
+    "apply": "Via optagelse.dk senest 1. marts kl. 12 – skriv 'HF for ordblinde' i bemærkningsfeltet",
+    "blockers": []
+   },
+   "price": {
+    "tuition": "Undervisningen er gratis; bøger og evt. computer lånes (ordblinde-IT-rygsæk kan lånes gratis)"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Over 18 år kan søge SU"
+   },
+   "curriculum": [
+    "Dansk A",
+    "Introducerende engelsk (mindre gebyr)",
+    "Engelsk B",
+    "Matematik C",
+    "Naturvidenskabelig faggruppe: Biologi C, Kemi C, Geografi C",
+    "Kultur- og samfundsfaggruppe: Historie B, Religion C, Samfundsfag C",
+    "Idræt C eller kunstnerisk fag (Musik C, Billedkunst C, Mediefag C)",
+    "Valgfag C",
+    "Fagpakkefag B (2 fag): HF-teknologi og planlægning / HF-sundhed og natur / HF-menneske og pædagogik / HF-samfund og rådgivning",
+    "Større skriftlig opgave (SSO)",
+    "Projekt- og praktikforløb, studietur, faglig fordybelse, ordblindeundervisning"
+   ],
+   "contact": {
+    "phone": "2090 3882 / 9355 7616",
+    "email": "ordblind@vucv.dk / hfe@vucv.dk"
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/hf/hf-for-ordblinde/"
+   }
+  },
+  {
+   "id": "hfx-3aarig",
+   "name": "3-årig HFx for psykisk sårbare",
+   "category": "HF",
+   "offered": true,
+   "summary": "Hel gymnasial eksamen på 3 år hvor alle fag læses som HF-enkeltfag, med x-tra tid, støtte og fokus på social trivsel (Café X 2 timer/uge). Ca. 25 timers undervisning pr. uge.",
+   "forms": [
+    "fremmøde i fast klasse"
+   ],
+   "locations": [
+    "Albertslund",
+    "Rødovre (siden 'Sådan tilmelder du dig' nævner kun Rødovre – uklart)"
+   ],
+   "duration": "3 år",
+   "start": {
+    "next": "August 2027",
+    "deadline": "Optagelse frem til studiestart i august"
+   },
+   "admission": {
+    "level": "Fagligt niveau svarende til en god 9. klasse, 10. klasse, 1.g, afsluttet grundforløb eller lignende; normalt mindst ét år ude af grundskolen (dispensation mulig)",
+    "process": "Udfyld ansøgningsskema (https://tilmeld.vucv.dk/formular/hfx-ansgning) → optagelsessamtale (skolehistorik, fagligt standpunkt, beskæftigelsesgrad, motivation, støttebehov)",
+    "for_whom": [
+     "fagligt parat til uddannelse",
+     "vil have x-tra tid og støtte",
+     "vil gå i klasse med fokus på social trivsel",
+     "evt. afbrudt uddannelse pga. angst, depression eller psykisk sårbarhed"
+    ],
+    "blockers": []
+   },
+   "price": {
+    "per_subject_dkk": "De fleste fag 550 kr; refusion ved afsluttet hel gymnasial eksamen"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Mindst 23 timer om ugen"
+   },
+   "curriculum": [
+    "År 1: Dansk A, Psykologi C, Billedkunst C, Matematik C, Samfundsfag C, Religion C, Kemi C, Biologi C m.fl. (fast klasse)",
+    "År 1–2: dansk, engelsk, matematik, mediefag, kemi, geografi, biologi, historie, religion og samfundsfag i fast klasse",
+    "År 3: valghold med andre kursister (fx Psykologi B, Samfundsfag B, Matematik B/Biologi B)",
+    "Større skriftlig opgave, Eksamensprojekt, Studietur, Café X"
+   ],
+   "contact": {
+    "albertslund": "Helene Langer-Ernst, 9355 7616, hfe@vucv.dk",
+    "roedovre": "Lise Eriksen, 2076 9013, ler@vucv.dk"
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/hf/hfx/",
+    "application": "https://tilmeld.vucv.dk/formular/hfx-ansgning"
+   }
+  },
+  {
+   "id": "hf-2aarig",
+   "name": "2-årig HF (HF2)",
+   "category": "HF",
+   "offered": false,
+   "status": "UDBYDES IKKE I SOMMEREN 2026 (siden: 'udbydes ikke i år'). Status for 2027 er IKKE oplyst.",
+   "summary": "Almen gymnasial ungdomsuddannelse på 2 år (ca. 35 timer/uge, fast klasse). Ansøgning via optagelse.dk. Siden beskriver dog stadig fagpakker og forløb – nyttigt som information, men ikke tilmeldelig hos VUCV.",
+   "admission": {
+    "apply": "optagelse.dk; søg anden skole hvis du vil tage 2-årig HF"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Over 18 år kan søge SU"
+   },
+   "subpackages": [
+    "hf-teknologi-og-planlaegning",
+    "hf-sundhed-og-natur",
+    "hf-menneske-og-paedagogik",
+    "hf-samfund-og-raadgivning"
+   ],
+   "curriculum_year1": "Dansk A, Engelsk B, Kultur- og samfundsfaggruppe (Historie B, Religion C, Samfundsfag C), Naturvidenskabelig faggruppe (Biologi C, Kemi C, Geografi C), SSO",
+   "curriculum_year2": "Fagpakkefag (2 fag), Matematik C, Idræt C eller kunstnerisk fag (Musik/Billedkunst/Mediefag C), Valgfag C (Fysik/Tysk/Psykologi C), studietur, projekt- og praktikforløb, eksamensprojekt",
+   "university_access": "Adgang til universitet kræver udvidet fagpakke (ekstra 250 timer) på 2. år eller en overbygning (SOF/GSK/HF-enkeltfag; overbygning max ½ år)",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/hf/2-aarig-hf/"
+   }
+  },
+  {
+   "id": "sof-overbygning",
+   "name": "2-årig HF overbygning (SOF)",
+   "category": "Videre til universitet",
+   "offered": false,
+   "status": "Udbydes IKKE af VUCV – kan tages hos KVUC (https://kvuc.dk/).",
+   "alternative": {
+    "text": "SOF som HF-enkeltfag hos VUCV i roligere tempo: tag 2–3 'løft' af fag, hvoraf mindst ét til A-niveau; selv valg af fag; ingen krav om færdig inden ½ år; deltagerbetaling og INGEN SU; holdundervisning eller e-learning.",
+    "program": "hf-enkeltfag"
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/hf/2-aarig-hf-overbygning-sof/"
+   }
+  },
+  {
+   "id": "gsk",
+   "name": "Gymnasial supplering (GSK)",
+   "category": "Videre uddannelse",
+   "offered": false,
+   "status": "Udbydes IKKE af VUCV – kontakt KVUC (https://www.kvuc.dk/gsk/).",
+   "summary": "Tilbud til personer med en adgangsgivende eksamen der mangler et bestemt niveau i ét eller flere fag for at opfylde specifikke adgangskrav.",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/gymnasial-supplering-gsk/"
+   }
+  },
+  {
+   "id": "avu",
+   "name": "9./10. klasse for voksne (AVU)",
+   "category": "AVU",
+   "offered": true,
+   "summary": "Fag på 9. eller 10. klasses niveau for voksne der mangler folkeskolens afgangsprøve/fag – vej til erhvervsuddannelse, HF eller job, og til at blive bedre til at læse, skrive og tale dansk.",
+   "levels": [
+    {
+     "id": "basis",
+     "name": "Basis (H-niveau / Basis-pakken)",
+     "equals": "Begynderniveau – gør klar til 9. klasse",
+     "gives_access_to": "9. klasse (G)"
+    },
+    {
+     "id": "g",
+     "name": "G-niveau",
+     "equals": "9. klasse",
+     "gives_access_to": "10. klasse (FED)",
+     "core": [
+      "Dansk G",
+      "Dansk som andetsprog G",
+      "Engelsk G",
+      "Matematik G"
+     ],
+     "electives": [
+      "Naturvidenskab G",
+      "Samfundsfag G"
+     ]
+    },
+    {
+     "id": "fed",
+     "name": "FED-niveau (F/E/D)",
+     "equals": "10. klasse",
+     "gives_access_to": "HF; erhvervsuddannelser kræver dansk+matematik på 9. kl.",
+     "core": [
+      "Dansk FED",
+      "Dansk som andetsprog FED",
+      "Engelsk FED",
+      "Matematik FED"
+     ],
+     "electives": [
+      "Naturvidenskab FED",
+      "Samfundsfag D"
+     ]
+    },
+    {
+     "id": "basis+g",
+     "name": "Basis + G",
+     "equals": "G-fag med ekstra støtte via introducerende basisforløb",
+     "gives_access_to": "10. klasse"
+    }
+   ],
+   "level_page": "https://vucv.dk/uddannelse/fagenesniveauer/",
+   "forms": [
+    "holdundervisning (Albertslund/Rødovre, hold starter januar og august)",
+    "e-learning (80 % online + 20 % fremmøde; obligatorisk opstartsmøde i Albertslund; eksamen i Albertslund; kræver godt fagligt niveau og gode IT-kompetencer; Basis-pakken kan IKKE tages som e-learning)"
+   ],
+   "locations": [
+    "Albertslund",
+    "Rødovre",
+    "Online"
+   ],
+   "start": {
+    "next": "11. januar 2027 (fremmøde, Albertslund eller Rødovre)",
+    "elearning": "Start med det samme"
+   },
+   "admission": {
+    "age_min": 25,
+    "age_exceptions_18_24": [
+     "I beskæftigelse mindst 20 timer/uge (ingen SU)",
+     "Selvforsørgende (ingen SU)",
+     "Har gennemført en ungdomsuddannelse men mangler specifikke fag (FGU tæller ikke som ungdomsuddannelse)",
+     "I gang med ungdomsuddannelse fx HF (også enkeltfag) og har brug for ét AVU-fag pr. halvår (ikke dansk/dansk som andetsprog)",
+     "På barsel og vil følge enkelte fag"
+    ],
+    "residence": "Gyldig opholdstilladelse kræves",
+    "individual_assessment": true,
+    "find_level": "https://vucv.dk/uddannelse/fagenesniveauer/"
+   },
+   "price": {
+    "per_level_dkk": 150,
+    "note": "Som udgangspunkt 150 kr pr. niveau pr. fag; evt. rabat ved flere niveauer i sammenhæng; ved videregående uddannelse fuld pris ca. 6.000–30.000 kr; alderspension/efterløn+60: 900 kr i stedet for 150",
+    "computer_deposit_dkk": 700
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Optaget (betalt) + 18 år + SU-timer; studieaktiv"
+   },
+   "future": {
+    "text": "Alle erhvervsuddannelser kræver dansk og matematik på 9. klasses niveau. Med almen forberedelseseksamen: dansk D, engelsk D, matematik D samt naturvidenskab og samfundsfag på G eller D kan du søge optagelse på HF."
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/9-10-klasse-avu/",
+    "elearning": "https://vucv.dk/uddannelse/9-10-klasse-avu-elearning/",
+    "subjects": "https://vucv.dk/gruppe/avu-fag/",
+    "signup": "https://tilmeld.vucv.dk/?list=2&SelectedEducationType=AVU"
+   }
+  },
+  {
+   "id": "basispakken",
+   "name": "Basis-pakken (AVU H-niveau)",
+   "category": "AVU",
+   "offered": true,
+   "summary": "Halvt års forløb for dig fra Danskuddannelse 2 modul 6 (sprogskole) eller med tilsvarende dansk. Dansk som andetsprog (inkl. FVU-Start), matematik, engelsk og historie på grundlæggende niveau. Gør klar til AVU 9. klasse.",
+   "forms": [
+    "fremmøde (kl. 8.15–15.30)"
+   ],
+   "duration": "Et halvt år",
+   "locations": [
+    "Rødovre (Kirstine Pedersens Vej 2)",
+    "Albertslund (Gymnasievej 10)",
+    "Brøndby Strand (Albjergparken 55)",
+    "Taastrup (Taastrupgårdsvej 151)",
+    "Boligsociale indsatser: Klydebo og Taastrupgård"
+   ],
+   "start": {
+    "next": "11. januar 2027",
+    "pattern": "Januar eller august"
+   },
+   "admission": {
+    "age_min": 25,
+    "age_exceptions_18_24": [
+     "I beskæftigelse mindst 20 timer/uge (ingen SU)",
+     "Selvforsørgende (ingen SU)",
+     "Har gennemført en ungdomsuddannelse (FGU tæller ikke) men mangler specifikke fag"
+    ],
+    "residence": "Gyldig opholdstilladelse kræves",
+    "prerequisite": "Danskuddannelse 2 modul 6 eller tilsvarende kvalifikationer (job/boet i Danmark en årrække)"
+   },
+   "price": {
+    "total_dkk": 600,
+    "computer_deposit_dkk": 700
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Kan søge SU (kontakt SU-vejleder)"
+   },
+   "walk_in": "Tal med studievejleder i Albertslund eller Rødovre hver dag kl. 11.30–12.15",
+   "exit": "Test i dansk som andetsprog, matematik og engelsk vurderet af læreren → bevis (H-niveau) → AVU på 9. klasses niveau",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/basispakken/",
+    "signup": "https://tilmeld.vucv.dk/?list=2&FreeText=%22Basis-pakken%22&SelectedEducationType=AVU"
+   }
+  },
+  {
+   "id": "fvu",
+   "name": "Forberedende voksenundervisning (FVU)",
+   "category": "FVU",
+   "offered": true,
+   "summary": "Gratis kurser for voksne der vil blive bedre til at læse, skrive, regne, tale dansk eller engelsk. Starter på det trin der passer ud fra samtale/screening.",
+   "subprograms": [
+    {
+     "id": "fvu-start",
+     "name": "FVU-Start",
+     "focus": "Mundtligt dansk: ordforråd, udtale, forståelse, læsemetoder",
+     "entry": "Skal til samtale med FVU-vejleder (anc@vucv.dk); kræver bestået Danskuddannelse 2 modul 6 eller tilsvarende",
+     "start": "Hold forventes startet igen januar 2027 – mere info kommer",
+     "url": "https://vucv.dk/uddannelse/fvustart/",
+     "admission_pdf": "https://vucv.dk/wp-content/uploads/2026/03/Adgangskrav-FVU-Start.pdf (kun scannet billede – IKKE læst)"
+    },
+    {
+     "id": "fvu-dansk",
+     "name": "FVU-Dansk",
+     "focus": "Læse, stave, skrive; 4 trin med prøve efter hvert trin",
+     "entry": "Screening ca. 1 time (fvu-screening) før tilmelding",
+     "schedule": [
+      "Rødovre dagundervisning: onsdag og fredag 08.30–11.30",
+      "Rødovre aften: tirsdag 17.00–20.15",
+      "Albertslund aften: mandag 17.00–20.15"
+     ],
+     "start": "Kan begynde når du har brug for det; ingen undervisning i sommerferien",
+     "tests": "Prøvedatoer: 'afventer'",
+     "url": "https://vucv.dk/uddannelse/fvudansk/"
+    },
+    {
+     "id": "fvu-matematik",
+     "name": "FVU-Matematik",
+     "focus": "Tal, regning, mål, overslag, tabeller og diagrammer; 2 trin med prøve efter hvert",
+     "entry": "Screening ca. 1 time",
+     "format": "ONLINE",
+     "start": "Kan begynde når du har brug for det; ingen undervisning i sommerferien",
+     "url": "https://vucv.dk/uddannelse/fvumatematik/"
+    },
+    {
+     "id": "fvu-engelsk",
+     "name": "FVU-Engelsk",
+     "focus": "Mundtlig og skriftlig engelsk, ordforråd, grammatik",
+     "entry": "Screening på første eller anden undervisningsdag",
+     "schedule": [
+      "Albertslund: mandage 17.00–20.15 fra 1. februar 2027"
+     ],
+     "duration": "30–60 timer; løbende optag",
+     "url": "https://vucv.dk/uddannelse/fvuengelsk/"
+    }
+   ],
+   "admission": {
+    "age_min": 25,
+    "prerequisite": "Bestået Danskuddannelse 2 modul 6 eller tilsvarende",
+    "age_exceptions_under_25": [
+     "Selvforsørgende eller deltidsbeskæftiget mindst 20 timer/uge",
+     "På barsel og vil følge enkelte fag",
+     "Har gennemført ungdomsuddannelse eller videregående uddannelse",
+     "I gang med ungdomsuddannelse eller videregående uddannelse",
+     "Tilbydes ikke FGU – fx hvis intensivt FVU-forløb er nødvendigt først"
+    ],
+    "individual_assessment": true
+   },
+   "locations": [
+    "Albertslund",
+    "Rødovre",
+    "Online (FVU-Matematik)",
+    "Partnere (se institution.partner_fvu_ordblinde_providers)"
+   ],
+   "price": {
+    "tuition_dkk": 0
+   },
+   "su": {
+    "eligible": false,
+    "conditions": "Ikke muligt at modtage SU mens man læser FVU"
+   },
+   "contact": {
+    "name": "Annette Christiansen",
+    "phone": "4511 4258",
+    "email": "anc@vucv.dk"
+   },
+   "other_providers": "https://vucv.dk/uddannelse/fvudansk/andre-muligheder/",
+   "business_and_jobcenter": [
+    "https://vucv.dk/for-virksomheder/",
+    "https://vucv.dk/uddannelse/fvudansk/vilkaar-jobcentre/"
+   ],
+   "urls": {
+    "overview": "https://vucv.dk/uddannelse/fvu/",
+    "screening": "https://vucv.dk/fvu-screening/",
+    "signup": "https://tilmeld.vucv.dk/?list=2&SelectedEducationType=FVU"
+   }
+  },
+  {
+   "id": "obu",
+   "name": "Ordblindeundervisning (OBU) og gratis ordblindetest",
+   "category": "Ordblind",
+   "offered": true,
+   "summary": "Gratis, individuelt tilrettelagt undervisning på små hold 1–2 gange om ugen (kan tages online), for unge og voksne – også i job. Adgang til IT-hjælpemidler inkl. AI-værktøjer. Gratis ordblindetest (ca. 30 min, husk MitID).",
+   "forms": [
+    "fremmøde",
+    "online"
+   ],
+   "locations": [
+    "Albertslund",
+    "Rødovre",
+    "Partnere"
+   ],
+   "admission": {
+    "prerequisite": "Gået ni år i folkeskole; samtale og test for ordblindhed før tilmelding",
+    "self_test": "https://www.selvtest.nu/ (anonym)"
+   },
+   "price": {
+    "tuition_dkk": 0
+   },
+   "contact": {
+    "email": "ordblind@vucv.dk",
+    "phone": "2090 3882",
+    "phone_hours": "Man–tors 09.30–11.00",
+    "note": "Skriv navn og telefonnummer"
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/ordblindeundervisning/",
+    "test": "https://vucv.dk/uddannelse/ordblindeundervisning/test/",
+    "signup_albertslund": "https://tilmeld.vucv.dk/?list=2&SelectedEducationType=OBU&SelectedDepartment=Holdundervisning%3A%20Albertslund%20-%20Gymnasievej%2010",
+    "signup_roedovre": "https://tilmeld.vucv.dk/?list=2&SelectedEducationType=OBU&SelectedDepartment=Holdundervisning%3A%20%20R%C3%B8dovre%20-%20Kirstine%20Pedersens%20Vej%202"
+   }
+  },
+  {
+   "id": "forkursus-eux-faengsel",
+   "name": "Forkursus til EUX og fængselsbetjent",
+   "category": "Forkursus",
+   "offered": true,
+   "summary": "Pakke af fag til dig der vil søge EUX eller fængselsbetjent: Dansk 0-C (kun e-learning), Engelsk 0-C (kun e-learning), Samfundsfag 0-C og et valgfrit 0-C-fag (normalt Matematik 0-C eller Psykologi 0-C).",
+   "subjects": [
+    "dansk-0-c",
+    "engelsk-0-c",
+    "samfundsfag-0-c",
+    "matematik-0-c / psykologi-0-c"
+   ],
+   "forms": [
+    "e-learning (start når som helst, vælg eksamenstidspunkt ved tilmelding)",
+    "holdundervisning (Albertslund/Rødovre, holdstart august)"
+   ],
+   "admission": {
+    "level": "Fagligt niveau svarende til en god 9. klasse, 10. klasse, 1.g, grundforløb eller lignende; mindst 1 år ude af grundskolen",
+    "blockers": [
+     "Har du allerede en gymnasial eksamen skal du bruge den – du kan ikke tage en pakke"
+    ],
+    "extra": "Fængselsbetjentuddannelsen har yderligere adgangskrav (https://blivfaengselsbetjent.dk/)"
+   },
+   "price": {
+    "note": "Samlet deltagergebyr – beløb IKKE angivet; refunderes når fagene er gennemført med eksamen"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "Hvis du ikke tidligere har haft fagene"
+   },
+   "after": "EUX grundforløb 2: søg via optagelse.dk/kontakt erhvervsskole; fængselsbetjent: blivfaengselsbetjent.dk",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/forkursus/",
+    "signup": "https://tilmeld.vucv.dk/?list=2&FreeText=eux"
+   }
+  },
+  {
+   "id": "erhvervsakademi-pakker",
+   "name": "Fag til erhvervsakademiuddannelser (for dig med erhvervsuddannelse)",
+   "category": "Videre uddannelse",
+   "offered": true,
+   "summary": "Fagpakker til dig med en erhvervsuddannelse der vil videre på erhvervsakademi. Pakker findes (iflg. siden) til: Ernæring og sundhed, Procesteknolog, Finansøkonom, Markedsføringsøkonom, Handelsøkonom, Financial controller, Logistikøkonom, Serviceøkonom, Administrationsøkonom, Sundhedsadministrativ koordinator, Designteknolog, IT-teknolog, Multimediedesigner, Automationsteknolog, Byggetekniker, Energiteknolog, Kort- og landmålingstekniker, Produktionsteknolog, Jordbrugsteknolog, Laborant, Miljøteknolog. Fagenes indhold pr. uddannelse: se ug.dk. Fire pakker har egne fagsider (Ernæring og sundhed, Ernæringsteknolog, Fødevareteknolog, Procesteknolog) – se 'profession_packages'.",
+   "forms": [
+    "e-learning (start når det passer, vælg eksamenstidspunkt)",
+    "holdundervisning (Albertslund/Rødovre iflg. samlesiden; fagsiderne for Ernæring og sundhed, Ernæringsteknolog, Fødevareteknolog og Fængselsbetjent siger kun Albertslund, Procesteknolog Albertslund eller Rødovre; holdstart august)"
+   ],
+   "admission": {
+    "level": "Relevant erhvervsuddannelse (se ug.dk)",
+    "blockers": [
+     "Har du allerede en gymnasial eksamen skal du bruge den – kan ikke tage pakke"
+    ]
+   },
+   "price": {
+    "note": "Samlet deltagergebyr; 2.200 kr for de 4 pakker med egen fagside (Ernæring og sundhed, Ernæringsteknolog, Fødevareteknolog, Procesteknolog), refunderes ved bestået eksamen"
+   },
+   "su": {
+    "eligible": true,
+    "conditions": "'hvis du timer nok'"
+   },
+   "signup": "Kontakt en vejleder for tilmelding og studieplan",
+   "after": "Søg erhvervsakademi via optagelse.dk senest 15. marts kl. 12.00; nogle kræver erhvervsuddannelse eller erhvervserfaring ud over HF-fag",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/erhvervsakademiuddannelser/",
+    "ug": "https://www.ug.dk/Uddannelser/erhvervsakademiuddannelser"
+   }
+  },
+  {
+   "id": "selvstuderende",
+   "name": "Selvstuderende (eksamen uden undervisning)",
+   "category": "Eksamen",
+   "offered": true,
+   "summary": "Gå til eksamen i et HF- eller AVU-fag uden undervisning, efter fastlagt eksaminationsgrundlag. Kræver bestået underliggende niveau (fx Matematik C for at tage B). ca. 60 min. faglig vejledning for HF-selvstuderende.",
+   "deadlines": {
+    "summer_exam": "1. marts",
+    "winter_exam": "1. oktober"
+   },
+   "price": {
+    "hf_per_subject_dkk": "550–1.400",
+    "avu_per_subject_dkk": 150,
+    "note": "Også med videregående uddannelse betales kun grundtakst"
+   },
+   "su": {
+    "eligible": false,
+    "conditions": "Selvstudie tæller ikke med i SU-timer (iflg. tilmeldingssystemet)"
+   },
+   "restrictions": [
+    "Skolen udlåner ikke bøger/materialer",
+    "Obligatorisk fremmødekursus (Albertslund) i biologi, fysik, kemi, geografi, idræt og mediefag"
+   ],
+   "cooling_off": "Fortrydelsesfrist 2 uger",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/selvstuderende/",
+    "signup_hf": "https://tilmeld.vucv.dk/tilmeld-selvstuderende-HF",
+    "signup_avu": "https://tilmeld.vucv.dk/tilmeld-selvstuderende-AVU"
+   }
+  },
+  {
+   "id": "ikv",
+   "name": "Individuel kompetencevurdering (IKV)",
+   "category": "Anerkendelse",
+   "offered": true,
+   "summary": "Få vurderet kompetencer fra job, fritid, højskole, foreningsliv, udlandsophold m.m. mod et fags mål (AVU og HF/STX-niveau). Gratis. Ved anerkendelse får du kompetencebevis; ellers tilbydes tilpasset forløb.",
+   "price": {
+    "total_dkk": 0
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/kompetencevurdering/",
+    "form": "https://tilmeld.vucv.dk/formular/individuel-kompetencevurdering-ikv",
+    "english_b_form": "https://tilmeld.vucv.dk/formular/assesment-in-english-b-level-rkv/ikv"
+   }
+  },
+  {
+   "id": "brobygning",
+   "name": "Brobygning (HF for ordblinde)",
+   "category": "Prøv-forløb",
+   "offered": null,
+   "summary": "Prøv HF for ordblinde i 2 dage: undervisning, besøg på HF-hold, møde ordblindelærere og elever. Let frokost gives.",
+   "status": "Datoen på siden er 13.–14. november 2025 (forældet) – kommende datoer IKKE fundet",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/brobygning/",
+    "signup": "https://brobygning.unoung.dk/"
+   }
+  },
+  {
+   "id": "doeve",
+   "name": "Muligheder for døve og hørehæmmede",
+   "category": "Støtte",
+   "offered": true,
+   "summary": "Mange års erfaring; deltager på lige fod med døvetolk i timerne.",
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/muligheder-for-doeve/",
+    "booking": "https://vucv.dk/book-studievejleder/"
+   }
+  },
+  {
+   "id": "sps",
+   "name": "Specialpædagogisk støtte (SPS)",
+   "category": "Støtte",
+   "offered": true,
+   "summary": "Støtte til kursister med ordblindhed, talblindhed, psykiske vanskeligheder (fx depression, ADHD), døve/hørehæmmede, blinde/svagsynede, bevægelseshandicap, kronisk/alvorlig sygdom. Hjælp til struktur, notetagning, mundtlig præsentation, eksamensforberedelse; IT-hjælpemidler, specialstole.",
+   "contact": {
+    "name": "Sevgi Aksoy",
+    "phone": "2579 4731",
+    "email": "sa@vucv.dk"
+   },
+   "urls": {
+    "page": "https://vucv.dk/uddannelse/hf/sps/",
+    "spsu": "http://www.spsu.dk"
+   }
+  },
+  {
+   "id": "akt-erhverv",
+   "name": "AKT og erhvervsrettet FVU (jobcenter/virksomhed)",
+   "category": "Erhverv/jobcenter",
+   "offered": true,
+   "summary": "AKT (Adfærd, Kontakt og Trivsel): særligt trygt FVU/AVU-forløb for sårbare borgere, visiteret af jobcenter/ungeenhed. Ikke selvtilmelding. Erhverv: FVU/ordblindeundervisning/fjernundervisning for virksomheder.",
+   "contact": {
+    "name": "Ingolff Serup Lindbo, uddannelses- og erhvervschef",
+    "phone": "2070 9968 / 2070 9969",
+    "email": "cli@vucv.dk"
+   },
+   "urls": {
+    "akt": "https://vucv.dk/for-virksomheder/akt/",
+    "erhverv": "https://vucv.dk/for-virksomheder/"
+   },
+   "note": "Primært for jobcentre og virksomheder – bør i matchmakeren kun være en lille henvisning, ikke et anbefalet forløb for almindelige studerende."
+  }
+ ],
+ "subjects": [
+  {
+   "id": "afsaetning-0-b",
+   "titel": "Afsætning (Marketing) 0-B",
+   "familie": "afsaetning",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Marketingfaget giver dig en bred viden om bl.a. strategi, kommunikation og adfærd, som du kan bruge på en lang række uddannelser og i dit senere arbejdsliv i en hvilken som helst type virksomhed. Faget giver et særligt godt afsæt…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    210,
+    210
+   ],
+   "eksamen": "Der afholdes en mundtlig prøve, der tager udgangspunkt i en ukendt opgave og det projekt, som du har arbejdet med i det sidste forløb. Eksamen varer ca. 30 minutter, og…",
+   "url": "https://vucv.dk/fag/afsaetning-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=afs%C3%A6tning"
+  },
+  {
+   "id": "arabisk-0-b",
+   "titel": "Arabisk 0-B",
+   "familie": "arabisk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kun": [
+    "Vi udbyder kun dette fag på e-learning."
+   ],
+   "bruges_til": "Faget arabisk giver adgang til en ny verden med et nyt sprog, og både inden for Forsvaret og sundhedssektoren er der stor efterspørgsel efter arabisktalende kandidater, som også behersker et godt dansk.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    200,
+    200
+   ],
+   "eksamen": "Der er en mundtlig eksamen på arabisk i kendt materiale. Eksamen varer ca. 30 min., og du har 60 min. forberedelse.",
+   "note": "Vi udbyder kun dette fag på e-learning. Det er en fordel, hvis du allerede kender sproget og kan tale det lidt, da det er meget svært at lære et nyt sprog kun via e-learning. Hvis du ikke kan sproget…",
+   "url": "https://vucv.dk/fag/arabisk-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=arabisk"
+  },
+  {
+   "id": "arabisk-b-a",
+   "titel": "Arabisk B-A",
+   "familie": "arabisk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Arabisk a giver adgang til nogle uddannelser på Københavns Universitet, hvor en god sprogforståelse og interkulturel kompetence er et krav. Du kan også søge ind på Sprogofficeruddannelsen og have lidt sprog med i bagagen.",
+   "adgang": "TB",
+   "timer_vejledende": [
+    135,
+    135
+   ],
+   "eksamen": "Den skriftlige eksamen varer 5 timer og det er ukendt materiale. Den mundtlige eksamen varer 30 min. på arabisk og lidt på dansk med udgangspunkt i kendte tekster.",
+   "url": "https://vucv.dk/fag/arabisk-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=arabisk"
+  },
+  {
+   "id": "billedkunst-0-c",
+   "titel": "Billedkunst 0-C",
+   "familie": "billedkunst",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er helårligt og starter til august. Du kan tilmelde dig fra februar.",
+   "bruges_til": "Du udvikler dine kreative og innovative evner, og du lærer at forholde dig reflekteret og analytisk til den visuelle kultur, der omgiver os. Det er kompetencer, der kan bruges i mange faglige sammenhænge.",
+   "adgang": "T0",
+   "eksamen": "Billedkunst 0-C afsluttes med en mundtlig eksamen. Eksaminationstiden er ca. 30 minutter og du har 60 minutters forberedelse.",
+   "url": "https://vucv.dk/fag/billedkunst-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=billedkunst"
+  },
+  {
+   "id": "biologi-0-c",
+   "titel": "Biologi 0-C",
+   "familie": "biologi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "kursusdage": true,
+   "bruges_til": "Med en eksamen i biologi 0-C har du et grundlæggende kendskab til biologiske processer hos både mennesker, dyr. Kort sagt får du meget mere viden om naturen.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    80,
+    80
+   ],
+   "eksamen": "Biologi 0-C afsluttes med en mundtlig eksamen der varer 24 minutter. Du får 24 minutters forberedelse før den mundtlige eksamen.",
+   "url": "https://vucv.dk/fag/biologi-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=biolog%200-c"
+  },
+  {
+   "id": "biologi-c-b",
+   "titel": "Biologi C-B",
+   "familie": "biologi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "kursusdage": true,
+   "bruges_til": "Du lærer om den naturvidenskabelige metode og hvis du overvejer noget inden for miljø, natur eller sundhedsområdet var det måske noget for dig?",
+   "adgang": "TC",
+   "timer_vejledende": [
+    175,
+    175
+   ],
+   "eksamen": "Biologi C-B afsluttes med en mundtlig eksamen, der varer ca. 30 minutter. Før den mundtlige eksamen har du ca. 60 minutters forberedelse.",
+   "url": "https://vucv.dk/fag/biologi-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=biolog%20c-b"
+  },
+  {
+   "id": "dansk-0-a",
+   "titel": "Dansk 0-A",
+   "familie": "dansk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "A",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Hvad enten du har en fremtid som sygeplejer eller socialrådgiver, iværksætter eller instruktør, pædagog eller paramediciner, arbejdsløs eller aktiespekulant, folketingspolitiker eller fodtøjsfabrikant, vil du bruge den sprog- og…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    365,
+    365
+   ],
+   "eksamen": "Dansk 0-A afsluttes med en mundtlig og en skriftlig eksamen. Mundtlig eksamen varer cirka 30 minutter. Før den mundtlige eksamen har du en times forberedelse. Til den…",
+   "url": "https://vucv.dk/fag/dansk-0-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=dansk%200-a"
+  },
+  {
+   "id": "dansk-0-c",
+   "titel": "Dansk 0-C",
+   "familie": "dansk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "På Dansk 0-C lærer du at gennemskue hvordan mennesker kommunikerer, overbeviser og påvirker hinanden. Du bliver også bedre til at gøre dette selv, såvel skriftligt som mundtligt, og det kan du bruge på dit arbejde, på din næste…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    75,
+    75
+   ],
+   "eksamen": "Du afslutter Dansk 0-C med en mundtlig eksamen på 25-30 minutter med 60 minutters forberedelse.",
+   "url": "https://vucv.dk/fag/dansk-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=dansk%200-c"
+  },
+  {
+   "id": "dansk-andetsprog-c-b",
+   "titel": "Dansk som andetsprog C-B",
+   "familie": "dansk-som-andetsprog",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "bruges_til": "Du kan bruge dansk som andetsprog på C-B-niveau til at gå videre på A-niveau, som giver dig de samme muligheder som det ordinære dansk A.",
+   "adgang": "TC",
+   "eksamen": "Du skal til en mundtlig og en skriftlig eksamen i faget.",
+   "url": "https://vucv.dk/fag/dansk-andetsprog-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=dansk%20som%20andetsprog%20c-b&SelectedSubjects=Gym%23%23%23Dansk%20som%20andetsprog"
+  },
+  {
+   "id": "dansk-andetsprog-f-e-d",
+   "titel": "Dansk som andetsprog F-E-D",
+   "familie": "dansk-som-andetsprog-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "G",
+   "til_niveau": "FED",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Du kan bruge dansk som andetsprog FED-niveau til at komme videre med din uddannelse og f. eks. søge optagelse på HF.",
+   "adgang": "Du skal have bestået Dansk eller Dansk som andetsprog G for at begynde på Dansk som andetsprog FED. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU Måske er Dansk som andetsprog FED det rigtige…",
+   "timer_vejledende": [
+    180,
+    180
+   ],
+   "eksamen": "Dansk som andetsprog FED afsluttes med to prøver; en skriftlig fremstilling og en mundtlig prøve.",
+   "url": "https://vucv.dk/fag/dansk-andetsprog-f-e-d/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=dansk%20som%20andetsprog%20fed"
+  },
+  {
+   "id": "dansk-andetsprog-g",
+   "titel": "Dansk som andetsprog G",
+   "familie": "dansk-som-andetsprog-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "basis/ingen",
+   "til_niveau": "G",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Du kan bruge dansk som andetsprog G-niveau til at komme videre med din uddannelse. De fleste uddannelser forudsætter, at du har bestået 9. klasse, som svarer til G-niveau.",
+   "adgang": "Du kan starte her, hvis du har Danskuddannelse 3 modul 5 eller Danskuddannelse 2 modul 6 OG enten FVU trin 3 i dansk eller gennemført Basis-pakken på et VUC. Vi har Basis-pakken på vores skoler i Rødovre og Albertslund med start…",
+   "timer_vejledende": [
+    265,
+    265
+   ],
+   "eksamen": "Dansk som andetsprog G afsluttes med tre prøver; en sproglig, e n skriftlig fremstilling og en mundtlig prøve.",
+   "url": "https://vucv.dk/fag/dansk-andetsprog-g/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=AVU%23%23%23Dansk%20som%20andetsprog"
+  },
+  {
+   "id": "dansk-fed",
+   "titel": "Dansk F-E-D",
+   "familie": "dansk-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "G",
+   "til_niveau": "FED",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Du kan bruge dansk FED-niveau til at komme videre med din uddannelse og f. eks. søge optagelse på HF.",
+   "adgang": "Du skal have bestået Dansk niveau G eller 9. klasse. Hvis du ikke har dansk som modersmål eller taler flydende dansk, skal du søge optagelse på Dansk som andetsprog . Din ansøgning vil blive individuelt behandlet. Find dit…",
+   "timer_vejledende": [
+    180,
+    180
+   ],
+   "eksamen": "Dansk FED afsluttes med tre prøver; en sproglig, en skriftlig fremstilling og en mundtlig prøve:",
+   "url": "https://vucv.dk/fag/dansk-fed/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=dansk%20fed"
+  },
+  {
+   "id": "dansk-g",
+   "titel": "Dansk G",
+   "familie": "dansk-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "basis/ingen",
+   "til_niveau": "G",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Du kan bruge dansk G-niveau til at komme videre med din uddannelse. De fleste uddannelser forudsætter, at du har bestået 9. klasse, som svarer til G-niveau.",
+   "adgang": "Du har gået i dansk folkeskole, men ikke bestået 9. klasse. Hvis du ikke har dansk som modersmål eller taler flydende dansk, skal du søge optagelse på Dansk som andetsprog . Din ansøgning vil blive individuelt behandlet. Find dit…",
+   "timer_vejledende": [
+    180,
+    180
+   ],
+   "eksamen": "Dansk G afsluttes med tre prøver; en sproglig, e n skriftlig fremstilling og en mundtlig prøve.",
+   "url": "https://vucv.dk/fag/dansk-g/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=AVU%23%23%23Dansk"
+  },
+  {
+   "id": "dansk-som-andetsprog-0-c",
+   "titel": "Dansk som andetsprog 0-C",
+   "familie": "dansk-som-andetsprog",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "bruges_til": "Du får styrket dine dansksproglige kompetencer, og så kan du bruge dansk som andetsprog på C-niveau til at gå videre på B-niveau. Du får en større viden om dansk litteratur og kultur, som du kan bruge alle steder i det danske…",
+   "adgang": "T0",
+   "eksamen": "Du skal til en mundtlig eksamen, der varer 30 min. Før eksamen har du én times forberedelsestid. I løbet af undervisningen samler du dit arbejde i en portfolio-mappe, og…",
+   "url": "https://vucv.dk/fag/dansk-som-andetsprog-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=dansk%20som%20andetsprog%200-c"
+  },
+  {
+   "id": "dansk-som-andetsprog-b-a",
+   "titel": "Dansk som andetsprog B-A",
+   "familie": "dansk-som-andetsprog",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "holdundervisning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "bruges_til": "Dansk som andetsprog på B-A-niveau giver de samme muligheder som det ordinære dansk A til videregående uddannelser.",
+   "adgang": "TB",
+   "eksamen": "Dansk som andetsprog A afsluttes med en mundtlig eksamen, der varer 30 min., med én times forberedelsestid. Derudover er der en skriftlig eksamen, der varer 5 timer.",
+   "url": "https://vucv.dk/fag/dansk-som-andetsprog-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=dansk%20som%20andetsprog%20b-a&SelectedSubjects%5B0%5D=Gym%23%23%23Dansk%20som%20andetsprog"
+  },
+  {
+   "id": "engelsk-0-b",
+   "titel": "Engelsk 0-B",
+   "familie": "engelsk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er helårsligt og starter i august med eksamen i maj/juni året efter. Du kan tilmelde dig faget fra februar.",
+   "bruges_til": "Engelsk 0-B giver dig gode muligheder for fremtiden. Om du er fx pædagog, sygeplejerske, soldat eller socialrådgiver vil der være situationer i din hverdag hvor du får glæde af at kunne verdens mest udbredte andetsprog, nemlig…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    265,
+    265
+   ],
+   "eksamen": "Engelsk 0-B afsluttes med to eksaminer, både en mundtlig og en skriftlig. Den mundtlige prøve består af ca. 60 minutters forberedelsestid efterfulgt af ca. 30 minutters…",
+   "url": "https://vucv.dk/fag/engelsk-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=engelsk%200-b"
+  },
+  {
+   "id": "engelsk-0-c",
+   "titel": "Engelsk 0-C",
+   "familie": "engelsk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Rødovre"
+   ],
+   "bruges_til": "Engelsk 0-C træner dine lytte- og læsefærdigheder på engelsk og du lærer også grundlæggende tekstanalyse. Målet er at du bliver bedre til at samtale på engelsk om almene og faglige emner, og du bliver klædt bedre på til at…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    90,
+    90
+   ],
+   "eksamen": "Engelsk 0-C afsluttes med en mundtlig eksamen. Prøven består af ca. 48 minutters forberedelsestid efterfulgt af ca. 24 minutters eksamination.",
+   "url": "https://vucv.dk/fag/engelsk-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=engelsk%200-c"
+  },
+  {
+   "id": "engelsk-b-a",
+   "titel": "Engelsk B-A",
+   "familie": "engelsk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Engelsk B-A kan bruges til optag på engelskstudiet samt andre studier der kræver engelsk på højniveau. Med en uddannelse i engelsk kan du fx få job inden for undervisning, på forlag samt private virksomheder hvor sprog og…",
+   "adgang": "TB",
+   "timer_vejledende": [
+    230,
+    230
+   ],
+   "eksamen": "Engelsk B-A afsluttes med to eksaminer, både en mundtlig og en skriftlig. Den mundtlige prøve består af ca. 60 minutters forberedelsestid efterfulgt af ca. 30 minutters…",
+   "url": "https://vucv.dk/fag/engelsk-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=engelsk%20B-a"
+  },
+  {
+   "id": "engelsk-f-e-d",
+   "titel": "Engelsk F-E-D",
+   "familie": "engelsk-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "G",
+   "til_niveau": "FED",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Engelsk er et internationalt sprog, du vil kunne bruge både privat og arbejdsmæssigt resten af livet. På engelsk FED får du lært at diskutere, debattere og opdage dine holdninger til forskellige aktuelle samfundsforhold. Det et…",
+   "adgang": "For at tilmelde dig engelsk FED skal du have bestået engelsk i 9. klasse eller på G niveau eller have lært engelsk i dit eget hjemland i mindst 4 år. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU…",
+   "timer_vejledende": [
+    135,
+    135
+   ],
+   "eksamen": "Engelsk D afsluttes med en skriftlig og mundtlig eksamen.",
+   "url": "https://vucv.dk/fag/engelsk-f-e-d/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=engelsk%20fed"
+  },
+  {
+   "id": "engelsk-g",
+   "titel": "Engelsk G",
+   "familie": "engelsk-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "basis/ingen",
+   "til_niveau": "G",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Du vil få glæde af at kunne forstå og tale på engelsk privat, men også uddannelsesmæssigt. En bestået Engelsk G (9. klasse) er et krav til mange uddannelser, og også for at komme på engelsk FED.",
+   "adgang": "For at følge engelsk G skal du kunne forstå en smule engelsk svarende til engelsk basis. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU Måske er Engelsk G det rigtige niveau til dig? Måske ligger du…",
+   "timer_vejledende": [
+    165,
+    165
+   ],
+   "eksamen": "Engelsk G afsluttes med en skriftlig og mundtlig eksamen.",
+   "url": "https://vucv.dk/fag/engelsk-g/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=AVU%23%23%23Engelsk"
+  },
+  {
+   "id": "erhvervsoekonomi-0-c",
+   "titel": "Erhvervsøkonomi 0-C",
+   "familie": "erhvervsoekonomi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Erhvervsøkonomi 0-C giver dig grundlæggende redskaber til at forstå, hvordan offentlige og private virksomheder fungerer. Du kan bruge din viden på alle dele af arbejdsmarkedet og som afsæt til de merkantile uddannelser.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    75,
+    75
+   ],
+   "eksamen": "Der afholdes en mundtlig prøve, der består af en ukendt opgave og et projekt, som du allerede har arbejdet med i undervisningen.Eksamen varer ca. 30 minutter, og du har…",
+   "url": "https://vucv.dk/fag/erhvervsoekonomi-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=erhvervs%C3%B8konomi%200-c"
+  },
+  {
+   "id": "filosofi-0-c",
+   "titel": "Filosofi 0-C",
+   "familie": "filosofi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Filosofi behandler spørgsmål, som er grundlæggende for den menneskelige tilværelse og for alle fag og videnskaber. Derfor er Filosofi godt at have med i din videre uddannelse.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    76,
+    76
+   ],
+   "eksamen": "Filosofi 0-C afsluttes med en mundtlig prøve. Her trækker du noget filosofitekst, som du kender fra vores forløb. Det bruger du så på en case eller problemstilling, som…",
+   "url": "https://vucv.dk/fag/filosofi-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=filosofi%200-c"
+  },
+  {
+   "id": "filosofi-c-b",
+   "titel": "Filosofi C-B",
+   "familie": "filosofi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Filosofi behandler spørgsmål, som er grundlæggende for den menneskelige tilværelse og for alle fag og videnskaber. Derfor er Filosofi godt at have med i din videre uddannelse.",
+   "adgang": "TC",
+   "timer_vejledende": [
+    125,
+    125
+   ],
+   "eksamen": "Filosofi C-B afsluttes med en mundtlig prøve. Her trækker du noget filosofitekst, som du ikke kender fra vores forløb. Det bruger du så på en case eller problemstilling,…",
+   "url": "https://vucv.dk/fag/filosofi-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=filosofi%20c-b"
+  },
+  {
+   "id": "fransk-begyndersprog-0-b",
+   "titel": "Fransk begyndersprog 0-B",
+   "familie": "fransk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kun": [
+    "Vi udbyder kun dette fag på e-learning."
+   ],
+   "bruges_til": "Brug dine franskkundskaber hvis du vil arbejde med handel og eksport, eller i rejsebranchen. Du kan også få brug for fransk hvis du vil læse et fag på universitetet, hvor meget litteratur er på fransk.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    255,
+    255
+   ],
+   "eksamen": "I fransk begyndersprog 0-B skal du til en mundtlig eksamen, der varer ca. 30 minutter. Du præsenterer et billede og en kort tekst på fransk med efterfølgende samtale på…",
+   "note": "Vi udbyder kun dette fag på e-learning. Det er en fordel, hvis du allerede kender sproget og kan tale det lidt, da det er meget svært at lære et nyt sprog kun via e-learning. Hvis du ikke kan sproget…",
+   "url": "https://vucv.dk/fag/fransk-begyndersprog-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=fransk%200-b"
+  },
+  {
+   "id": "fransk-begyndersprog-b-a",
+   "titel": "Fransk begyndersprog B-A",
+   "familie": "fransk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Brug dine franskkundskaber hvis du vil arbejde med handel og eksport, eller i rejsebranchen. Du kan også få brug for fransk hvis du vil læse et fag på universitetet, hvor meget litteratur er på fransk.",
+   "adgang": "TB",
+   "timer_vejledende": [
+    162,
+    162
+   ],
+   "eksamen": "I fransk begyndersprog B-A skal du til skriftlig eksamen. Den varer fire timer og består af to delprøver. Delprøve 1 er uden hjælpemidler og varer 1 time. Delprøve 2 er…",
+   "url": "https://vucv.dk/fag/fransk-begyndersprog-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=fransk%20b-a"
+  },
+  {
+   "id": "fysik-0-b",
+   "titel": "Fysik 0-B",
+   "familie": "fysik",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kursusdage": true,
+   "bruges_til": "Gennem Fysik 0-B får du en bedre forståelse for nogle af de fysiske størrelse og love der får verden til at hænge sammen. Mere praktisk er Fysik B et krav til en lang række uddannelser så som medicin-, ingeniør- og…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    200,
+    200
+   ],
+   "eksamen": "Fysik 0-B afsluttes med en mundtlig prøve. Prøven er 2-delt. Første del er eksperimentel, som varer ca. 90 minutter, hvor du sammen med en til to medkursister skal…",
+   "url": "https://vucv.dk/fag/fysik-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=fysik%200-b"
+  },
+  {
+   "id": "fysik-0-c",
+   "titel": "Fysik 0-C",
+   "familie": "fysik",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "kursusdage": true,
+   "bruges_til": "I Fysik 0-C lærer bedre at forstå de fysiske fænomener du møder i dagligdagen. Fysik C danner også grundlag for Fysik B, der kræves på flere videregående uddannelser såsom medicin-, ingeniør- og fysikuddannelsen samt øvrige…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    75,
+    75
+   ],
+   "eksamen": "Fysik 0-C afsluttes med en mundtlig prøve, hvor du trækker et spørgsmål inden for de områder, du har arbejdet med. Der vil også indgå et bilag i spørgsmålet.…",
+   "url": "https://vucv.dk/fag/fysik-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=fysik%200-c"
+  },
+  {
+   "id": "fysik-c-b",
+   "titel": "Fysik C-B",
+   "familie": "fysik",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kursusdage": true,
+   "bruges_til": "På flere videregående uddannelser såsom medicin-, ingeniør- og fysikuddannelsen samt øvrige naturvidenskabelige uddannelser kræves fysik C-B. Fysik C-B danner også grundlag for fysik A.",
+   "adgang": "TC",
+   "timer_vejledende": [
+    125,
+    125
+   ],
+   "eksamen": "Fysik C-B afsluttes med en mundtlig prøve. Prøven er 2-delt. Første del er eksperimentel, som varer ca. 90 minutter, hvor du sammen med en til to medkursister skal…",
+   "url": "https://vucv.dk/fag/fysik-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=fysik%20c-b"
+  },
+  {
+   "id": "geografi-0-c",
+   "titel": "Geografi 0-C",
+   "familie": "geografi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "kursusdage": true,
+   "bruges_til": "Geografi er på nuværende tidspunkt ikke adgangsgivende til nogen fag på de videregående uddannelser, men du skal have faget for at få en fuld HF.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    80,
+    80
+   ],
+   "eksamen": "Eksamen består af en mundtlig prøve på grundlag af en opgave, som indeholder en overskrift og underspørgsmål samt kendt og ukendt materiale. Eksamen varer ca. 24…",
+   "url": "https://vucv.dk/fag/geografi-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=geografi%200-c"
+  },
+  {
+   "id": "historie-0-b",
+   "titel": "Historie 0-B",
+   "familie": "historie",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er helårsligt og starter i august med eksamen i maj/juni året efter. Du kan tilmelde dig faget fra februar.",
+   "bruges_til": "Historie 0-B er et fag, der hjælper dig til at forstå årsagerne til hvorfor verden ser ud som den gør. Faget beskæftiger sig med alle andre fag både samfundsfag, naturvidenskabelige fag, kunstneriske fag og sprogfag. Historisk…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    150,
+    150
+   ],
+   "eksamen": "Eksamen er mundtlig. 90 minutters forberedelse til at bearbejde ukendte bilag på 3-4 normalsider. Du skal formulere og besvare 2-3 relevante problemstillinger, som du…",
+   "url": "https://vucv.dk/fag/historie-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=historie%200-b"
+  },
+  {
+   "id": "historie-b-a",
+   "titel": "Historie B-A",
+   "familie": "historie",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Historiefaget er relevant i mange sammenhænge, og historie B-A kan hjælpe dig med at opnå et højere karaktergennemsnit.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    50,
+    50
+   ],
+   "eksamen": "Historie B-A afsluttes med en mundtlig eksamen, der varer ca. 30 minutter. Før den mundtlige eksamen har du 90 minutters forberedelse.",
+   "url": "https://vucv.dk/fag/historie-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=Gym%23%23%23Historie"
+  },
+  {
+   "id": "idraet-0-b",
+   "titel": "Idræt 0-B",
+   "familie": "idraet",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kursusdage": true,
+   "bruges_til": "Idræt 0-B giver et godt fundament hvis du ønsker at videreuddanne dig til eksempelvis idrætslærer, fysioterapeut eller sygeplejerske. Fysisk aktiv Idræt handler om at være fysisk aktiv, derfor kan det godt blive hårdt og du…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    145,
+    145
+   ],
+   "eksamen": "Idræt 0-B afsluttes med en praktisk og en mundtlig prøve hvor der gives en samlet karakter. I den praktiske del skal du op i tre af de tematiske forløb du er blevet…",
+   "url": "https://vucv.dk/fag/idraet-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=idr%C3%A6t%200-b"
+  },
+  {
+   "id": "idraet-0-c",
+   "titel": "Idræt 0-C",
+   "familie": "idraet",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er halvårligt og starter til august. Du kan tilmelde dig faget fra februar.",
+   "bruges_til": "Idræt 0-C giver et godt fundament hvis du ønsker at videreuddanne dig til eksempelvis idrætslærer, fysioterapeut eller sygeplejerske. Du kan også vælge faget hvis du kan lide at være aktiv og gerne vil lære mere om kroppen og…",
+   "adgang": "Du kan læse faget hvis du har afsluttet folkeskolens afgangsprøve. Din ansøgning vil blive individuelt behandlet.",
+   "eksamen": "Idræt C afsluttes med en praktisk og mundtlig prøve hvor der gives en samlet karakter. Du skal i en gruppe op, først i den praktiske prøve. Den praktiske prøve består af…",
+   "url": "https://vucv.dk/fag/idraet-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=idr%C3%A6t"
+  },
+  {
+   "id": "italiensk-0-b",
+   "titel": "Italiensk 0-B",
+   "familie": "italiensk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kun": [
+    "Vi udbyder kun dette fag på e-learning."
+   ],
+   "bruges_til": "Hvad kan du bruge faget til? Du kan tage italiensk som enkeltfag, og til at sammenstykke en samlet HF. Du kan anvende dine sproglige kompetencer i privat- og arbejdslivet. Du kan fortsætte på A-niveau, der giver adgang til mange…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    245,
+    245
+   ],
+   "eksamen": "På italiensk 0-B afholdes der en mundtlig prøve. Du skal på italiensk redegøre for en ukendt italiensksproget tekst, der har tilknytning til et af de studerede emner.…",
+   "note": "Vi udbyder kun dette fag på e-learning. Det er en fordel, hvis du allerede kender sproget og kan tale det lidt, da det er meget svært at lære et nyt sprog kun via e-learning. Hvis du ikke kan sproget…",
+   "url": "https://vucv.dk/fag/italiensk-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=italiensk%200-b"
+  },
+  {
+   "id": "kemi-0-c",
+   "titel": "Kemi 0-C",
+   "familie": "kemi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "kursusdage": true,
+   "bruges_til": "Du kan bruge det til at finde ud af om naturvidenskab tankegang er noget der fanger din interesse. Du kan bruge det til at få en sundhedsfaglig uddannelse, f.eks. laborant.",
+   "adgang": "T0",
+   "eksamen": "Kemi 0-C afsluttes med en mundtlig eksamen, der varer 24 minutter. Før den mundtlige eksamen har du 24 minutters forberedelse.",
+   "url": "https://vucv.dk/fag/kemi-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=kemi%200-c"
+  },
+  {
+   "id": "kemi-c-b",
+   "titel": "Kemi C-B",
+   "familie": "kemi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er halvårligt og starter til januar. Du kan tilmelde dig faget fra september.",
+   "kursusdage": true,
+   "bruges_til": "Du kan bruge det til at blive sygeplejerske, laborant, ingeniør eller for at søge ind på videregående naurvidenskabelige fag.",
+   "adgang": "TC",
+   "eksamen": "Kemi C-B afsluttes med en mundtlig eksamen, der varer 30 minutter. Før den mundtlige eksamen har du 30 minutters forberedelse.",
+   "url": "https://vucv.dk/fag/kemi-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=kemi%20c-b"
+  },
+  {
+   "id": "klimafilosofi",
+   "titel": "Klimafilosofi 0-C",
+   "familie": "klimafilosofi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Filosofi behandler spørgsmål, der er relevante for alle fag og videnskaber. Derfor er Filosofi godt at have med i din videre uddannelse.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    76,
+    76
+   ],
+   "eksamen": "Filosofi 0-C afsluttes med en mundtlig prøve. Her trækker du noget filosofitekst, som du kender fra vores forløb. Det bruger du så på en case eller problemstilling, som…",
+   "url": "https://vucv.dk/fag/klimafilosofi/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=klima"
+  },
+  {
+   "id": "matematik-0-c",
+   "titel": "Matematik 0-C",
+   "familie": "matematik",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Matematik bruges i mange andre fag, herunder særligt som et værktøj i de naturvidenskabelige fag, hvor man bruger formler og laver simple udregninger. I psykologi og samfundsfag bruges faget også til at aflæse og forstå…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    145,
+    210
+   ],
+   "eksamen": "I matematik er der en skriftlig og en mundtlig eksamen. Den skriftlige eksamen varer 3 timer. Til den mundtlige eksamen kender man spørgsmålene på forhånd, som man kan…",
+   "url": "https://vucv.dk/fag/matematik-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=matematik%200-c"
+  },
+  {
+   "id": "matematik-b-a",
+   "titel": "Matematik B-A",
+   "familie": "matematik",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er halvårligt og starter i januar. Du kan tilmelde dig faget fra september.",
+   "bruges_til": "De fleste videregående studieretninger på de naturvidenskabelige fag såsom matematik, fysik og kemi kræver du som minimum har afsluttet matematik på A-niveau.",
+   "adgang": "TB",
+   "timer_vejledende": [
+    520,
+    565
+   ],
+   "eksamen": "Den skriftlige prøve er todelt. Prøvens varighed er fem timer. Ved første delprøve må der ikke benyttes andre hjælpemidler end en centralt udmeldt formelsamling.…",
+   "url": "https://vucv.dk/fag/matematik-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=matematik%20b-a"
+  },
+  {
+   "id": "matematik-c-b",
+   "titel": "Matematik C-B",
+   "familie": "matematik",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Flere fag på de videregående uddannelse kræver i dag matematik på B-niveau bl.a. på grund af matematikkens logiske tankegang og ræsonnement, som er almendannende kompetencer der er gavnlige også for andre fagområder.",
+   "adgang": "TC",
+   "timer_vejledende": [
+    330,
+    390
+   ],
+   "eksamen": "Den skriftlige prøve er todelt. Prøvens varighed er fire timer. Ved første delprøve må der ikke benyttes andre hjælpemidler end en centralt udmeldt formelsamling.…",
+   "url": "https://vucv.dk/fag/matematik-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=matematik%20c-b"
+  },
+  {
+   "id": "matematik-f-e-d",
+   "titel": "Matematik F-E-D",
+   "familie": "matematik-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "G",
+   "til_niveau": "FED",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Matematik er et kernefag i det danske uddannelsessystem. Det betyder, at de fleste uddannelser kræver, at du som minimum har bestået G eksamen i matematik. Skal du fx videre på en erhvervsskole, skal du som minimum have afsluttet…",
+   "adgang": "For at starte på FED matematik kræver det, at du har bestået matematik på 9. klasses niveau. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU Måske er Matematik FED det rigtige niveau til dig? Måske…",
+   "timer_vejledende": [
+    135,
+    135
+   ],
+   "eksamen": "Faget afsluttes med en skriftlig og mundtlig eksamen.",
+   "url": "https://vucv.dk/fag/matematik-f-e-d/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=matematik%20fed"
+  },
+  {
+   "id": "matematik-g",
+   "titel": "Matematik G",
+   "familie": "matematik-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "basis/ingen",
+   "til_niveau": "G",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Matematik er et kernefag i det danske uddannelsessystem. Det betyder, at de fleste uddannelser kræver, at du som minimum har bestået G eksamen i matematik. Skal du fx videre på en erhvervsskole, skal du have afsluttet faget med…",
+   "adgang": "Du behøver ikke at have nogle særlige forudsætninger for at starte på HG matematik. Det skal dog være muligt at kommunikere med dig på dansk. Du skal være indstillet på, at du måske skal bruge den dobbelte tid, hvis du er helt…",
+   "timer_vejledende": [
+    165,
+    165
+   ],
+   "eksamen": "Målet for kurset er at du udvikler matematikkompetencer (problembehandling, ræsonnement, modellering, symbolbehandling og kommunikation) og at øge din mulighed for at…",
+   "url": "https://vucv.dk/fag/matematik-g/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=AVU%23%23%23Matematik"
+  },
+  {
+   "id": "mediefag-0-c",
+   "titel": "Mediefag 0-C",
+   "familie": "mediefag",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er halvårligt og starter til august. Du kan tilmelde dig fra februar.",
+   "kursusdage": true,
+   "bruges_til": "Mediefag 0-C er en god optakt for dig som gerne vil studere mediefag på universitetet eller læse på Journalisthøjskolen. Det er også en optakt til Filmskolen, Super 16, Journalisthøjskolen, eller livet som Influencer/Youtuber,…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    100,
+    100
+   ],
+   "eksamen": "Eksamen består af to dele. I undervisningen har du produceret en film, som er omdrejningspunkt for gruppeeksamen. Først kommer du til en gruppeeksamen bagefter kommer du…",
+   "url": "https://vucv.dk/fag/mediefag-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=mediefag%200-c"
+  },
+  {
+   "id": "musik-0-c",
+   "titel": "Musik 0-C",
+   "familie": "musik",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er halvårligt og starter i august. Du kan tilmelde dig faget i februar.",
+   "bruges_til": "Musikfaget kan bl.a. bruges, hvis du ønsker at læse videre til pædagog, folkeskolelærer eller være musiker.",
+   "adgang": "T0",
+   "eksamen": "Musik afsluttes med en teoretisk og praktisk prøve. Du skal til eksamen i et eksamensemne og før eller efter skal du spille/synge et stykke musik i en gruppe med andre…",
+   "url": "https://vucv.dk/fag/musik-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=musik%200-c"
+  },
+  {
+   "id": "musik-og-lydproduktion-0-c",
+   "titel": "Musik- og lydproduktion 0-C",
+   "familie": "musik-og-lydproduktion",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Musik- og lydproduktion udvikler din kreativitet og tekniske kunnen. Det er et godt fag at tage hvis du vil arbejde med elektroniske medier eller være musiker. NB: Musik- og lydproduktion er et valgfag på C-niveau hf, men det er…",
+   "adgang": "T0",
+   "eksamen": "Inden eksamen skal du færdiggøre en eksamensproduktion, det vil sige et stykke musik/lyd af maks. fire minutters varighed.Eksamen er mundtlig og tager udgangspunkt i din…",
+   "url": "https://vucv.dk/fag/musik-og-lydproduktion-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=musik%20og%20lyd"
+  },
+  {
+   "id": "naturvidenskab-f-e-d",
+   "titel": "Naturvidenskab F-E-D",
+   "familie": "naturvidenskab-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "G",
+   "til_niveau": "FED",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Du bliver bedre til at forstå de naturvidenskabelige problemstillinger, der påvirker din hverdag.",
+   "adgang": "Du skal til en mundtlig eksamen, hvor du selv vælger emnet og laver et oplæg til, hvad du vil snakke om. Eksamen tager 25 minutter. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU Måske er…",
+   "timer_vejledende": [
+    135,
+    135
+   ],
+   "eksamen": "I dette modul, skal du gøre dig klar til at gå til eksamen. Du skal også aflevere det oplæg du vil eksamineres i. Tidsforbrug: Ca. 15 timer Eksamen Du skal til en…",
+   "url": "https://vucv.dk/fag/naturvidenskab-f-e-d/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=naturvidenskab%20fed"
+  },
+  {
+   "id": "naturvidenskab-g",
+   "titel": "Naturvidenskab G",
+   "familie": "naturvidenskab-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "basis/ingen",
+   "til_niveau": "G",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Du kan bruge faget til at forstå mere om den verden der omgiver dig. Blive meget klogere på den mad du spiser og den måde du behandler din krop på, hvad er sundt og hvad er usundt. Du kommer også til at lære om jordens opbygning…",
+   "adgang": "Du skal kunne læse og forstå dansk og være interesseret i at forstå, hvordan naturens verden er opbygget. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU Måske er Naturvidenskab G det rigtige niveau…",
+   "timer_vejledende": [
+    91,
+    91
+   ],
+   "eksamen": "I dette modul, skal du gøre dig klar til at gå til eksamen. Du skal også aflevere det oplæg du vil eksamineres i. Tidsforbrug: Ca. 13 timer Eksamen Du skal til en…",
+   "url": "https://vucv.dk/fag/naturvidenskab-g/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=AVU%23%23%23Naturvidenskab"
+  },
+  {
+   "id": "psykologi-0-c",
+   "titel": "Psykologi 0-C",
+   "familie": "psykologi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Psykologi 0-C giver dig viden om menneskets kompleksitet og forankring i kulturen. Det kan du både bruge i din dagligdag og i alle uddannelser, hvor man arbejder med mennesker.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    100,
+    130
+   ],
+   "eksamen": "Faget afsluttes med en mundtlig prøve i et ukendt bilagsmateriale fra et af de kendte temaer fra undervisningen. Der gives 48 min. forberedelse og selve eksaminationen…",
+   "url": "https://vucv.dk/fag/psykologi-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=psykologi%200-c"
+  },
+  {
+   "id": "psykologi-c-b",
+   "titel": "Psykologi C-B",
+   "familie": "psykologi",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Psykologi C-B giver dig en større viden om menneskets kompleksitet og forankring i kulturen. Det kan du både bruge i din dagligdag og i alle uddannelser, hvor man arbejder med mennesker.",
+   "adgang": "TC",
+   "eksamen": "Faget afsluttes med en mundtlig synopsis prøve. Du får et ukendt bilagsmateriale fra et af de kendte temaer fra undervisningen. Der gives 24 timers forberedelse og selve…",
+   "url": "https://vucv.dk/fag/psykologi-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=psykologi%20c-b"
+  },
+  {
+   "id": "religion-0-c",
+   "titel": "Religion 0-C",
+   "familie": "religion",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Religion på 0-C-niveau giver dig et kendskab til, hvad religion er. Du vil kunne identificere forskellige religiøse kulturer i samfundet, du lever i, med en faglig tilgang. Faget kan bruges i din videre uddannelse eller på…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    78,
+    78
+   ],
+   "eksamen": "Religion 0-C afsluttes med en mundtlig prøve, hvor du skal lave en religionsfaglig analyse af en ukendt tekst eller andet religionsfagligt materiale, som du trækker…",
+   "url": "https://vucv.dk/fag/religion-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=religion%200-c"
+  },
+  {
+   "id": "religion-c-b",
+   "titel": "Religion C-B",
+   "familie": "religion",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Religion på C-B-niveau giver dig viden og kompetencer, du kan bruge på de mellemlange og videregående uddannelser. Kendskab til teori, metode, fagbegreber og modeller giver en god basis for at tilegne sig videnskabelige metoder…",
+   "adgang": "TC",
+   "timer_vejledende": [
+    128,
+    128
+   ],
+   "eksamen": "Religion C-B afsluttes med en mundtlig prøve, hvor du fremlægger et religionsfagligt projekt, du selv har lavet, samt en analyse af en ukendt tekst eller andet…",
+   "url": "https://vucv.dk/fag/religion-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=religion%20c-b"
+  },
+  {
+   "id": "samfundsfag-0-b",
+   "titel": "Samfundsfag 0-B",
+   "familie": "samfundsfag",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "adgang": "T0",
+   "timer_vejledende": [
+    185,
+    185
+   ],
+   "eksamen": "Samfundsfag 0-B afsluttes med en mundtlig eksamen med 24 timers forberedelse, hvor et ukendt bilagsmateriale i et kendt emne udleveres. Eksaminationen varer ca. 30…",
+   "url": "https://vucv.dk/fag/samfundsfag-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=samfundsfag%200-b"
+  },
+  {
+   "id": "samfundsfag-0-c",
+   "titel": "Samfundsfag 0-C",
+   "familie": "samfundsfag",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Faget vil berige dig med viden om, og mulighed for at engagere dig i samfundet. Faget giver også adgang, til at du kan læse videre på en del uddannelser indenfor blandt andet ”Samfund og forvaltning”, ”pædagogik psykologi og…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    72,
+    72
+   ],
+   "eksamen": "Samfundsfag 0-C afsluttes med en mundtlig eksamen med 48 minutters forberedelse, hvor et ukendt eksamensspørgsmål i et kendt emne udleveres. Eksaminationen varer ca. 24…",
+   "url": "https://vucv.dk/fag/samfundsfag-0-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=samfundsfag%200-c"
+  },
+  {
+   "id": "samfundsfag-c-b",
+   "titel": "Samfundsfag C-B",
+   "familie": "samfundsfag",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "C",
+   "til_niveau": "B",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er halvårligt og starter til januar. Du kan tilmelde dig faget fra september.",
+   "adgang": "TC",
+   "timer_vejledende": [
+    70,
+    70
+   ],
+   "eksamen": "Samfundsfag C-B afsluttes med en mundtlig eksamen med 24 timers forberedelse, hvor et ukendt bilagsmateriale i et kendt emne udleveres. Eksaminationen varer ca. 30…",
+   "url": "https://vucv.dk/fag/samfundsfag-c-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=samfundsfag%20c-b"
+  },
+  {
+   "id": "samfundsfag-d",
+   "titel": "Samfundsfag D",
+   "familie": "samfundsfag-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "G",
+   "til_niveau": "D",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Du kan bruge faget til at forstå, hvem der bestemmer i Danmark, hvad vi bruger pengene til, hvorfor Danmark er medlem af en række internationale organisationer og hvorfor danskerne er som de er.",
+   "adgang": "Du har bestået samfundsfag G niveau eller tilsvarende. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU Måske er Samfundsdag D det rigtige niveau til dig? Måske ligger du på et andet fagligt niveau?…",
+   "timer_vejledende": [
+    40,
+    40
+   ],
+   "eksamen": "Du trækker 24 timer før eksamen et oplæg fra din lærer (det kan være en avisartikel el.lign.), som det under eksaminationen er meningen, at du med alt den viden du har…",
+   "url": "https://vucv.dk/fag/samfundsfag-d/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=AVU%23%23%23Samfundsfag"
+  },
+  {
+   "id": "samfundsfag-g",
+   "titel": "Samfundsfag G",
+   "familie": "samfundsfag-avu",
+   "gruppe": "AVU (9./10. klasse)",
+   "fra_niveau": "basis/ingen",
+   "til_niveau": "G",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "bruges_til": "Du kan bruge faget til at blive klogere på hvordan det samfund du er en del af fungerer. Hvem bestemmer, hvem betaler og hvorfor er jeg blevet den jeg er.",
+   "adgang": "Du skal kunne læse og forstå dansk og være interesseret i at forstå det danske samfund. Din ansøgning vil blive individuelt behandlet. Find dit faglige niveau på AVU Måske er Samfundsfag G det rigtige niveau til dig? Måske ligger…",
+   "timer_vejledende": [
+    45,
+    45
+   ],
+   "eksamen": "I samfundsfag niveau G, skal du til en mundtlig prøve på 25 minutter. Du vælger selv hvilket emne du vil gå til eksamen i.",
+   "url": "https://vucv.dk/fag/samfundsfag-g/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&SelectedSubjects=AVU%23%23%23Samfundsfag"
+  },
+  {
+   "id": "spansk-begyndersprog-0-b",
+   "titel": "Spansk begyndersprog 0-B",
+   "familie": "spansk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kun": [
+    "Vi udbyder kun dette fag på e-learning."
+   ],
+   "bruges_til": "Fagets arbejdsområde er sprog, kultur og samfundsforhold i bredeste forstand i de spansktalende lande.",
+   "adgang": "T0",
+   "timer_vejledende": [
+    255,
+    255
+   ],
+   "eksamen": "Der afholdes en mundtlig prøve med eksaminationstid på ca. 30 minutter.",
+   "note": "Vi udbyder kun dette fag på e-learning. Det er en fordel, hvis du allerede kender sproget og kan tale det lidt, da det er meget svært at lære et nyt sprog kun via e-learning. Hvis du ikke kan sproget…",
+   "url": "https://vucv.dk/fag/spansk-begyndersprog-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=spansk%200-b"
+  },
+  {
+   "id": "spansk-begyndersprog-b-a",
+   "titel": "Spansk begyndersprog B-A",
+   "familie": "spansk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Fagets arbejdsområde er sprog, kultur og samfundsforhold i bredeste forstand i de spansktalende lande.",
+   "adgang": "TB",
+   "timer_vejledende": [
+    170,
+    170
+   ],
+   "eksamen": "Der afholdes en skriftlig og en mundtlig prøve.",
+   "url": "https://vucv.dk/fag/spansk-begyndersprog-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=spansk%20b-a"
+  },
+  {
+   "id": "tyrkisk-0-b",
+   "titel": "Tyrkisk 0-B",
+   "familie": "tyrkisk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "kun": [
+    "Vi udbyder kun dette fag på e-learning."
+   ],
+   "bruges_til": "I Tyrkiet bor der 80 mio. indbyggere og i Europa lever der over 3 mio. tyrkere. Der er således mange muligheder for at bruge sproget: når du er på ferie, når du ser tyrkiske tv-serier, når du får nye venner og arbejder f.eks. som…",
+   "adgang": "T0",
+   "timer_vejledende": [
+    200,
+    200
+   ],
+   "eksamen": "Eksamen består af en todelt mundtlig prøve. Første del af prøven baserer sig på en samtale på standardtyrkisk med udgangspunkt i en kendt tekst på ca. ¾ normalside, samt…",
+   "note": "Vi udbyder kun dette fag på e-learning. Det er en fordel, hvis du allerede kender sproget og kan tale det lidt, da det er meget svært at lære et nyt sprog kun via e-learning. Hvis du ikke kan sproget…",
+   "url": "https://vucv.dk/fag/tyrkisk-0-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=tyrkisk%200-b"
+  },
+  {
+   "id": "tyrkisk-b-a",
+   "titel": "Tyrkisk B-A",
+   "familie": "tyrkisk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Du kan læse Tyrkisk på universitetet. I erhvervssammenhæng kan faget være nyttigt i forhold til international handel, oversættelsesarbejde, undervisning, turisme eller som fx pædagog/sygeplejerske, hvor du kan møde tyrkisktalende…",
+   "adgang": "TB",
+   "timer_vejledende": [
+    128,
+    128
+   ],
+   "eksamen": "Tyrkisk B-A afsluttes med en skriftlig prøve, hvor du har 5 timer til at løse opgaverne. I Tyrkisk A skal du også til en mundtlig eksamen, der varer ca. 30 minutter. Før…",
+   "url": "https://vucv.dk/fag/tyrkisk-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=tyrkisk%20b-a"
+  },
+  {
+   "id": "tysk-b",
+   "titel": "Tysk fortsættersprog 0-B",
+   "familie": "tysk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "B",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Tysk er EU’s største modersmål, og uanset om du vil arbejde med handel, teknologi, historie, kultur eller bare gerne vil ud i verden, er tysk sprog et godt kort at have på hånden.",
+   "adgang": "Du skal have haft faget i folkeskolen eller have tilsvarende forudsætninger. Din ansøgning vil blive individuelt behandlet.",
+   "timer_vejledende": [
+    200,
+    200
+   ],
+   "eksamen": "Eksamen består af en mundtlig prøve. Eksaminationstiden varer ca. 30 minutter, og du har ca. 60 minutters forberedelsestid.",
+   "url": "https://vucv.dk/fag/tysk-b/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=tysk%200-b"
+  },
+  {
+   "id": "tysk-c",
+   "titel": "Tysk fortsættersprog 0-C",
+   "familie": "tysk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "ingen",
+   "til_niveau": "C",
+   "former": [
+    "holdundervisning",
+    "e-learning"
+   ],
+   "hold_sted": [
+    "Albertslund"
+   ],
+   "hold_start": "Holdundervisning på skolen. Holdet er halvårligt og starter i januar. Du kan tilmelde dig faget i september.",
+   "bruges_til": "Tysk er EU’s største modersmål, og uanset om du vil arbejde med handel, teknologi, historie, kultur eller bare gerne vil ud i verden, er tysk sprog et godt kort at have på hånden.",
+   "adgang": "Du skal have haft faget i folkeskolen eller have tilsvarende forudsætninger.",
+   "timer_vejledende": [
+    75,
+    75
+   ],
+   "eksamen": "Eksamen består af en mundtlig prøve. Eksaminationstiden varer ca. 30 minutter, og du har ca. 60 minutters forberedelsestid.",
+   "url": "https://vucv.dk/fag/tysk-c/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=tysk%200-c"
+  },
+  {
+   "id": "tysk-fortsaettersprog-b-a",
+   "titel": "Tysk fortsættersprog B-A",
+   "familie": "tysk",
+   "gruppe": "HF-enkeltfag",
+   "fra_niveau": "B",
+   "til_niveau": "A",
+   "former": [
+    "e-learning"
+   ],
+   "bruges_til": "Tysk er EU’s største modersmål, og uanset om du vil arbejde med handel, teknologi, historie, kultur eller bare gerne vil ud i verden, er det en stor fordel at være rigtig god til tysk.",
+   "adgang": "TB",
+   "timer_vejledende": [
+    125,
+    125
+   ],
+   "eksamen": "Eksamen består af en mundtlig prøve. Eksaminationstiden varer ca. 30 minutter, og du har ca. 60 minutters forberedelsestid.",
+   "url": "https://vucv.dk/fag/tysk-fortsaettersprog-b-a/",
+   "tilmeld": "https://tilmeld.vucv.dk/?list=2&FreeText=tysk%20b-a"
+  }
+ ],
+ "profession_packages": [
+  {
+   "id": "bioanalytiker",
+   "title": "Bioanalytiker",
+   "kind": "profession_pack_hf",
+   "url": "https://vucv.dk/fag/bioanalytiker/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=Bioanalytiker",
+   "target_education": "Bioanalytiker",
+   "subjects": [
+    "Dansk A",
+    "Engelsk B",
+    "Matematik C",
+    "Biologi C",
+    "Kemi C"
+   ],
+   "forms": [
+    "e-learning"
+   ],
+   "locations": [
+    "Online"
+   ],
+   "weekly_hours": null,
+   "fee_dkk": null,
+   "start": "e-learning: start når det passer dig",
+   "admission": "Som udgangspunkt afsluttet 9./10. klasse og mindst ét år ude af grundskolen; individuel vurdering. Har du STX/HHX/HTX/HF/EUX første del kan du ikke optages."
+  },
+  {
+   "id": "ergoterapeut",
+   "title": "Ergoterapeut",
+   "kind": "profession_pack_hf",
+   "url": "https://vucv.dk/fag/ergoterapeut/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=Ergoterapeut",
+   "target_education": "Ergoterapeut",
+   "subjects": [
+    "Dansk A",
+    "Engelsk B",
+    "Biologi C",
+    "Biologi B",
+    "Samfundsfag C"
+   ],
+   "forms": [
+    "e-learning"
+   ],
+   "locations": [
+    "Online"
+   ],
+   "weekly_hours": null,
+   "fee_dkk": null,
+   "start": "e-learning: start når det passer dig",
+   "admission": "Som udgangspunkt afsluttet 9./10. klasse og mindst ét år ude af grundskolen; individuel vurdering. Har du STX/HHX/HTX/HF/EUX første del kan du ikke optages."
+  },
+  {
+   "id": "ernaering-og-sundhed",
+   "title": "Ernæring og sundhed",
+   "kind": "adgangspakke_ea_eller_andet",
+   "url": "https://vucv.dk/fag/ernaering-og-sundhed/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=profession",
+   "target_education": "Erhvervsakademi: Ernæring og sundhed",
+   "subjects": [
+    "Dansk C",
+    "Engelsk C",
+    "Kemi C",
+    "Samfundsfag C"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)"
+   ],
+   "locations": [
+    "Albertslund"
+   ],
+   "weekly_hours": 33,
+   "fee_dkk": 2200,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Gode karakterer i 9. klasse eller pæne karakterer svarende til 10. klasse (kan også være 1.g, grundforløb el. lign.). Har du en gymnasial eksamen skal du bruge den i stedet."
+  },
+  {
+   "id": "ernaeringsteknolog",
+   "title": "Ernæringsteknolog",
+   "kind": "adgangspakke_ea_eller_andet",
+   "url": "https://vucv.dk/fag/ernaeringsteknolog/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=profession",
+   "target_education": "Erhvervsakademi: Ernæringsteknolog",
+   "subjects": [
+    "Dansk C",
+    "Engelsk C",
+    "Kemi C",
+    "Matematik C"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)"
+   ],
+   "locations": [
+    "Albertslund"
+   ],
+   "weekly_hours": 33,
+   "fee_dkk": 2200,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Gode karakterer i 9. klasse eller pæne karakterer svarende til 10. klasse (kan også være 1.g, grundforløb el. lign.). Har du en gymnasial eksamen skal du bruge den i stedet."
+  },
+  {
+   "id": "faengselsbetjent",
+   "title": "Fængselsbetjent",
+   "kind": "adgangspakke_ea_eller_andet",
+   "url": "https://vucv.dk/fag/faengselsbetjent/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=profession",
+   "target_education": "Fængselsbetjent (Kriminalforsorgen)",
+   "subjects": [
+    "Dansk C",
+    "Engelsk C",
+    "Samfundsfag C",
+    "Idræt C ELLER Psykologi C"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)"
+   ],
+   "locations": [
+    "Albertslund"
+   ],
+   "weekly_hours": 33,
+   "fee_dkk": 2200,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Gode karakterer i 9. klasse eller pæne karakterer svarende til 10. klasse (kan også være 1.g, grundforløb el. lign.). Har du en gymnasial eksamen skal du bruge den i stedet."
+  },
+  {
+   "id": "foedevareteknolog",
+   "title": "Fødevareteknolog",
+   "kind": "adgangspakke_ea_eller_andet",
+   "url": "https://vucv.dk/fag/foedevareteknolog/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=profession",
+   "target_education": "Erhvervsakademi: Fødevareteknolog",
+   "subjects": [
+    "Dansk C",
+    "Engelsk C",
+    "Kemi C",
+    "Matematik C"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)"
+   ],
+   "locations": [
+    "Albertslund"
+   ],
+   "weekly_hours": 33,
+   "fee_dkk": 2200,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Gode karakterer i 9. klasse eller pæne karakterer svarende til 10. klasse (kan også være 1.g, grundforløb el. lign.). Har du en gymnasial eksamen skal du bruge den i stedet."
+  },
+  {
+   "id": "hf-fagpakke-paedagog",
+   "title": "Pædagog",
+   "kind": "profession_pack_hf",
+   "url": "https://vucv.dk/fag/hf-fagpakke-paedagog/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=P%C3%A6dagog",
+   "target_education": "Pædagog (professionsbachelor)",
+   "subjects": [
+    "Dansk A (i stamklasse)",
+    "Engelsk B (i stamklasse)",
+    "Samfundsfag C",
+    "Psykologi C"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)",
+    "e-learning"
+   ],
+   "locations": [
+    "Albertslund (hold)",
+    "Online"
+   ],
+   "weekly_hours": null,
+   "fee_dkk": null,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Som udgangspunkt afsluttet 9./10. klasse og mindst ét år ude af grundskolen; individuel vurdering. Har du STX/HHX/HTX/HF/EUX første del kan du ikke optages."
+  },
+  {
+   "id": "hf-fagpakke-socialraadgiver",
+   "title": "Socialrådgiver",
+   "kind": "profession_pack_hf",
+   "url": "https://vucv.dk/fag/hf-fagpakke-socialraadgiver/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=Socialr%C3%A5dgiver",
+   "target_education": "Socialrådgiver (professionsbachelor)",
+   "subjects": [
+    "Dansk A (i stamklasse)",
+    "Engelsk B (i stamklasse)",
+    "Psykologi C",
+    "Samfundsfag C",
+    "Samfundsfag B (C-B)"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)",
+    "e-learning"
+   ],
+   "locations": [
+    "Albertslund (hold)",
+    "Online"
+   ],
+   "weekly_hours": null,
+   "fee_dkk": null,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Som udgangspunkt afsluttet 9./10. klasse og mindst ét år ude af grundskolen; individuel vurdering. Har du STX/HHX/HTX/HF/EUX første del kan du ikke optages."
+  },
+  {
+   "id": "hf-fagpakke-sygeplejerske",
+   "title": "Sygeplejerske",
+   "kind": "profession_pack_hf",
+   "url": "https://vucv.dk/fag/hf-fagpakke-sygeplejerske/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=Sygeplejerske",
+   "target_education": "Sygeplejerske (professionsbachelor)",
+   "subjects": [
+    "Dansk A (i stamklasse)",
+    "Engelsk B (i stamklasse)",
+    "Samfundsfag C",
+    "Biologi C",
+    "Biologi B"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund)",
+    "e-learning"
+   ],
+   "locations": [
+    "Albertslund (hold)",
+    "Online"
+   ],
+   "weekly_hours": null,
+   "fee_dkk": null,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Som udgangspunkt afsluttet 9./10. klasse og mindst ét år ude af grundskolen; individuel vurdering. Har du STX/HHX/HTX/HF/EUX første del kan du ikke optages."
+  },
+  {
+   "id": "procesteknolog",
+   "title": "Procesteknolog",
+   "kind": "adgangspakke_ea_eller_andet",
+   "url": "https://vucv.dk/fag/procesteknolog/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=profession",
+   "target_education": "Erhvervsakademi: Procesteknolog",
+   "subjects": [
+    "Dansk C",
+    "Engelsk C",
+    "Kemi C",
+    "Matematik C"
+   ],
+   "forms": [
+    "holdundervisning (Albertslund eller Rødovre)"
+   ],
+   "locations": [
+    "Albertslund",
+    "Rødovre"
+   ],
+   "weekly_hours": 26,
+   "fee_dkk": 2200,
+   "start": "Holdstart i midten af august, slut i juni året efter",
+   "admission": "Gode karakterer i 9. klasse eller pæne karakterer svarende til 10. klasse (kan også være 1.g, grundforløb el. lign.). Har du en gymnasial eksamen skal du bruge den i stedet."
+  },
+  {
+   "id": "radiograf",
+   "title": "Radiograf",
+   "kind": "profession_pack_hf",
+   "url": "https://vucv.dk/fag/radiograf/",
+   "signup_url": "https://tilmeld.vucv.dk/?list=2&FreeText=radiograf",
+   "target_education": "Radiograf",
+   "subjects": [
+    "Dansk A",
+    "Engelsk C",
+    "Matematik C og Matematik B",
+    "Biologi C og Biologi B"
+   ],
+   "forms": [
+    "e-learning (udbydes KUN som e-learning)"
+   ],
+   "locations": [
+    "Online"
+   ],
+   "weekly_hours": null,
+   "fee_dkk": null,
+   "start": "e-learning: start når det passer dig",
+   "admission": "Som udgangspunkt afsluttet 9./10. klasse og mindst ét år ude af grundskolen; individuel vurdering. Har du STX/HHX/HTX/HF/EUX første del kan du ikke optages."
+  }
+ ],
+ "two_year_hf_packages": [
+  {
+   "id": "hf-teknologi-og-planlaegning",
+   "name": "HF-teknologi og planlægning",
+   "for_interest": "Naturvidenskab, planlægning, processer, teknologi",
+   "subjects": [
+    "Matematik C-B",
+    "Kemi C-B"
+   ],
+   "careers": [
+    "bygningskonstruktør",
+    "landskabsingeniør",
+    "softwareudvikler",
+    "økonomi- og informationsteknolog"
+   ],
+   "url": "https://vucv.dk/uddannelse/hf/2-aarig-hf/hf-teknologi-og-planlaegning/",
+   "adgangskort": "https://www.ug.dk/adgangskortet/hf?Kemi=B&Matematik=B"
+  },
+  {
+   "id": "hf-sundhed-og-natur",
+   "name": "HF-sundhed og natur I eller II",
+   "for_interest": "Krop, sundhed, ernæring, miljø; 'kittelfag' i laboratorier/hospitaler",
+   "subjects": [
+    "I: Biologi C-B + Kemi C-B",
+    "II: Biologi C-B + Samfundsfag C-B"
+   ],
+   "careers": [
+    "fysioterapeut",
+    "sygeplejerske",
+    "tandplejer",
+    "farmakonom",
+    "bioanalytiker"
+   ],
+   "url": "https://vucv.dk/uddannelse/hf/2-aarig-hf/hf-sundhed-og-natur/",
+   "adgangskort": "https://www.ug.dk/adgangskortet/hf?Biologi=B&Idr%C3%A6t=B"
+  },
+  {
+   "id": "hf-menneske-og-paedagogik",
+   "name": "HF-menneske og pædagogik",
+   "for_interest": "Pædagogik, psykologi, samfundsforhold",
+   "subjects": [
+    "Psykologi C-B (kræver at man har haft Psykologi C)",
+    "Samfundsfag C-B"
+   ],
+   "careers": [
+    "lærer",
+    "pædagog",
+    "tegnsprogstolk",
+    "politibetjent"
+   ],
+   "url": "https://vucv.dk/uddannelse/hf/2-aarig-hf/hf-mennekse-paedagogik/",
+   "adgangskort": "https://www.ug.dk/adgangskortet/hf?Samfundsfag=B&Psykologi=B"
+  },
+  {
+   "id": "hf-samfund-og-raadgivning",
+   "name": "HF-samfund og rådgivning",
+   "for_interest": "Samfundets indretning og styring; planlægning, sagsbehandling, rådgivning",
+   "subjects": [
+    "Matematik C-B",
+    "Samfundsfag C-B"
+   ],
+   "careers": [
+    "socialrådgiver",
+    "handelsøkonom",
+    "administrationsøkonom",
+    "SKAT"
+   ],
+   "url": "https://vucv.dk/uddannelse/hf/2-aarig-hf/hf-samfund-og-raadgivning/",
+   "adgangskort": "https://www.ug.dk/adgangskortet/hf?Samfundsfag=B&Matematik=B"
+  }
+ ],
+ "full_hf_rules": {
+  "source": [
+   "https://vucv.dk/uddannelse/hf/en-fuld-hf-som-enkeltfag/",
+   "https://vucv.dk/wp-content/uploads/2022/04/FULD-HF-OVERSIGT.pdf",
+   "https://vucv.dk/wp-content/uploads/2021/03/Fuld-HF-som-enkeltfag-1.pdf"
+  ],
+  "mandatory_10": [
+   "Dansk A",
+   "Engelsk B",
+   "Matematik C",
+   "Historie B",
+   "Religion C",
+   "Samfundsfag C",
+   "Biologi C",
+   "Geografi C",
+   "Kemi C",
+   "Idræt C ELLER kunstnerisk fag C (hos VUCV: Musik, Billedkunst eller Mediefag – PDF'en nævner også design/arkitektur og drama, men 'ikke nødvendigvis alle tilbydes')"
+  ],
+  "elective_note": "Obligatoriske fag kan ikke bruges som valgfag på samme niveau. '0-B' = valgfag taget fra start til B-niveau (ikke et obligatorisk fag, fx Psykologi 0-B, Arabisk 0-B); 'C-B' = et obligatorisk fag løftet fra C til B; '0-C' = valgfag på C-niveau (fx Psykologi, Fysik).",
+  "elective_combinations": [
+   {
+    "id": 1,
+    "rule": "1 × 0-B + 2 × C-B"
+   },
+   {
+    "id": 2,
+    "rule": "2 × 0-B + 1 × 0-C"
+   },
+   {
+    "id": 3,
+    "rule": "1 × 0-B + 1 × C-B + 2 × 0-C"
+   },
+   {
+    "id": 4,
+    "rule": "3 × C-B + 1 × 0-C"
+   },
+   {
+    "id": 5,
+    "rule": "2 × C-B + 3 × 0-C"
+   }
+  ],
+  "note_on_2021_vs_2022": "2021-PDF'en viser kombinationerne: K1 1×0-B+2×C-B; K2 2×0-B+1×0-C; K3 1×0-B+1×C-B+2×0-C; K4 3×C-B+1×0-C; K5 2×C-B+3×0-C. 2022-PDF'en viser K2 som '1 valgfag 0-C + 2 valgfag 0-B' og K3 som '2×0-C + 1×0-B + 1×C-B' (samme) – altså konsistent. Siden nævner '3–5 valgfag'.",
+  "special_exams": [
+   "Større skriftlig opgave (SSO): skrives sidste/næstsidste termin, arbejde jan–mar, emne i ét fag (mindst B) eller to fag; mundtlig eksamen maj/juni. Maks. to gange på tværs af skoler.",
+   "Flerfagligt eksamensprojekt (EP): to fag, synopsis ca. 3 sider, mundtlig individuel eksamen; fag på C/B/A; fagene skal være afsluttet senest samme termin eller taget inden for de sidste 3 år. Maks. to gange på tværs af skoler."
+  ],
+  "university_pack": "Udvidet fagpakke (universitet): ud over ovenstående mindst ét fag C→B og ét fag B→A (2022-PDF: 1 valgfag C-B + 1 valgfag B-A). 'Hæve mindst ét fag til A-niveau og ét fag til B-niveau' (2021-PDF).",
+  "credits": "Karakterer kan overføres fra andre HF-kurser, STX, HHX, HTX.",
+  "after": "HF-bevis bestilles via https://tilmeld.vucv.dk/bestil-eksamensbevis-fuld-hf-v23; man kan søge refusion af deltagergebyr samtidig."
+ },
+ "economy": {
+  "hf_per_subject": {
+   "standard": "550–1.400 kr pr. fag/niveau (de fleste 550; enkelte 1.400)",
+   "source": "https://vucv.dk/su-betaling-og-it/deltagerbetaling/"
+  },
+  "avu_per_level": {
+   "standard": "150 kr pr. niveau/fag (evt. rabat ved flere niveauer i sammenhæng)",
+   "basis_pakken": "600 kr"
+  },
+  "free": [
+   "FVU",
+   "Ordblindeundervisning",
+   "IKV (kompetencevurdering)",
+   "HF for ordblinde og HFx: undervisning gratis/deltagergebyr pr. fag (HFx: 550 pr. fag, refusion ved hel eksamen)"
+  ],
+  "higher_education_holders": {
+   "rule": "Har du en videregående uddannelse (inkl. korte/mellemlange som pædagog), betales fuld pris: AVU ca. 6.000–30.000 kr; HF ca. 8.000–30.000 kr. Spørges ved tilmelding.",
+   "selvstuderende": "Betaler kun grundtakst"
+  },
+  "pensioners": {
+   "rule": "Alderspension/efterløn og fyldt 60: ekstra gebyr 750 kr, medmindre arbejde >8 timer/uge i gennemsnit de seneste 12 uger. AVU 150→900 kr; HF 550→1.200; 1.400→2.150."
+  },
+  "refund": {
+   "rule": "Frameldt før holdstart: betaling retur. Efter holdstart: ingen refusion. Fuld HF eller visse professionsfagpakker: deltagergebyr kan søges tilbage efter lukket bevis/bestået eksamen (https://tilmeld.vucv.dk/formular/refusion-af-deltagerbetaling)."
+  },
+  "su": {
+   "source": "https://vucv.dk/su-betaling-og-it/su/",
+   "rules": [
+    "Skal være optaget (og have betalt hvis deltagerbetaling) før SU kan søges; SU gives ikke med tilbagevirkende kraft",
+    "Mindst 18 år (SU fra kvartalet efter 18-årsdagen)",
+    "Mindst 23 SU-timers undervisning pr. uge (17 hvis hjemmeboende barn under 7 år)",
+    "Når et fuldt gymnasialt bevis er lukket, kan man kun få SU på GSK",
+    "Kun SU til fag man ikke har bestået på samme eller højere niveau",
+    "Hjemmeboende: sats afhænger af forældres indkomst; 18–19-årige har særlige regler",
+    "SU på e-learning kræver studieaktivitet (aflever til tiden, deltag i eksamen)",
+    "Ingen SU på FVU og selvstudie; 18–24-årige der optages på AVU/Basis-pakken pga. beskæftigelse (min. 20 t/uge) eller selvforsørgelse kan ikke få SU",
+    "Ungdomskort kræver SU-godkendt ungdomsuddannelse"
+   ],
+   "search_at": "https://www.su.dk"
+  },
+  "it": {
+   "rule": "HF: medbring egen computer (PC/Mac). AVU: kan låne mod 700 kr depositum. Bøger lånes gratis. Gratis Office365. Ordblinde-tilmeldte kan låne IT-rygsæk gratis.",
+   "source": "https://vucv.dk/su-betaling-og-it/it/"
+  },
+  "study_trip": {
+   "rule": "Studietur til Berlin (4 dage i november) for 1. års daghold på HF/AVU: ca. 2.000 kr (ikke refunderbart)",
+   "source": "https://vucv.dk/su-betaling-og-it/studieture/"
+  }
+ },
+ "calendar_2026_27": {
+  "school_year": "2026/2027",
+  "source": "https://vucv.dk/kalender/",
+  "items": [
+   [
+    "2026-08-10",
+    "Undervisningsstart AVU, FVU, HFE, HF2, OBU"
+   ],
+   [
+    "2026-10-12/2026-10-16",
+    "Efterårsferie (uge 42)"
+   ],
+   [
+    "2026-11-30/2026-12-03",
+    "Skriftlig AVU-eksamen"
+   ],
+   [
+    "2026-12-01/2026-12-10",
+    "Skriftlig HF-eksamen"
+   ],
+   [
+    "2026-12-07/2026-12-22",
+    "Vintereksamen AVU, HF2 og HFE"
+   ],
+   [
+    "2026-12-23/2026-12-31",
+    "Juleferie"
+   ],
+   [
+    "2027-01-04/2027-01-08",
+    "Vintereksamen HF og AVU"
+   ],
+   [
+    "2027-01-11",
+    "Undervisningsstart AVU, FVU, HFE, HF2, OBU (forårshold)"
+   ],
+   [
+    "2027-02-22/2027-02-26",
+    "Vinterferie"
+   ],
+   [
+    "2027-03-10/2027-03-17",
+    "SSO skrivedage HF"
+   ],
+   [
+    "2027-03-22/2027-03-24",
+    "Påske (undervisningsfri)"
+   ],
+   [
+    "2027-05-19",
+    "Sidste undervisningsdag HF"
+   ],
+   [
+    "2027-05-21/2027-06-23",
+    "Eksamensperiode HF"
+   ],
+   [
+    "2027-05-26",
+    "Sidste undervisningsdag AVU"
+   ],
+   [
+    "2027-06-04",
+    "Sidste undervisningsdag helårshold AVU (G og FED)"
+   ],
+   [
+    "2027-06-18",
+    "Sidste undervisningsdag FVU + OBU"
+   ],
+   [
+    "2027-07-02",
+    "Studievejledning lukker for sommer"
+   ],
+   [
+    "2027-07-19",
+    "Studievejledning åbner efter sommer"
+   ],
+   [
+    "2027-08-04/2027-08-31",
+    "Sygeeksamen"
+   ]
+  ],
+  "note": "Datoer med '?' og 'AVU eksamensperiode' er ikke endelige på sitet. Studievejledningen var åben via mail/telefon 20. og 27. juli 2026."
+ },
+ "application_deadlines": [
+  {
+   "what": "Hold-fag HF/AVU august-start: tilmelding åbner fra februar (fag med halvårshold til januar: fra september)",
+   "source": "Fagsider"
+  },
+  {
+   "what": "Fag på fuld HF som enkeltfag / SSO/EP for eksterne: 10. januar",
+   "source": "https://vucv.dk/uddannelse/hf/en-fuld-hf-som-enkeltfag/"
+  },
+  {
+   "what": "3-årig HF for ordblinde: optagelse.dk senest 1. marts kl. 12",
+   "source": "https://vucv.dk/uddannelse/hf/hf-for-ordblinde/"
+  },
+  {
+   "what": "Selvstuderende: 1. marts (sommereksamen) / 1. oktober (vintereksamen)",
+   "source": "https://vucv.dk/uddannelse/selvstuderende/"
+  },
+  {
+   "what": "Kvote 2 til videregående uddannelse med professionsfagpakke: 15. marts kl. 12.00",
+   "source": "https://vucv.dk/uddannelse/hf-professionsrettet-fagpakker/"
+  },
+  {
+   "what": "HFx: optagelse frem til studiestart august (ansøgningsskema → samtale)",
+   "source": "https://vucv.dk/uddannelse/hf/hfx/"
+  },
+  {
+   "what": "E-learning/FVU: løbende optag",
+   "source": "https://vucv.dk/uddannelse/e-learning/"
+  }
+ ],
+ "kursusdage_e_learning": [
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Biologi 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "26.09.26 – 27.09.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Biologi C-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "03.10.26 – 04.10.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Fysik 0- C",
+   "Vestegnen HF & VUC – Albertslund",
+   "23.10.26 – 24.10.26",
+   "16.30-19.30",
+   "09.00-16.00",
+   "Nej"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Fysik 0-B C-delen",
+   "Vestegnen HF & VUC – Albertslund",
+   "23.10.26 – 24.10.26",
+   "16.30-19.30",
+   "09.00-16.00",
+   "Nej"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Fysik 0-B B-delen",
+   "Vestegnen HF & VUC – Albertslund",
+   "07.11.26 – 08.11.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Fysik C-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "06.11.26 – 08.11.26",
+   "16.30-19.30",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Geografi 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "14.11.26 – 15.11.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Idræt 0-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "12.09.26 – 13.09.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Idræt 0-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "31.10.26 – 01.11.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Idræt 0-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "14.11.26 – 15.11.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Idræt 0-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "21.11.26",
+   "Nej",
+   "09.00-16.00",
+   "Nej"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Kemi 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "31.10.26 – 01.11.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Kemi C-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "21.11.26 – 22.11.26",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Mediefag 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "30.10.26",
+   "09.00-16.00",
+   "Nej",
+   "Nej"
+  ],
+  [
+   "Efterår 2026 (hold med vintereksamen 2026)",
+   "Mediefag 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "20.11.26",
+   "09.00-16.00",
+   "Nej",
+   "Nej"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Biologi 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "19.02.27 – 21.02.27",
+   "16.30-19.30",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Biologi C-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "16.04.27 – 18.04.27",
+   "16.30-19.30",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Fysik 0- C",
+   "Vestegnen HF & VUC – Albertslund",
+   "05.03.27 – 06.03.27",
+   "16.30-19.30",
+   "09.00-16.00",
+   "Nej"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Fysik 0-B C-delen",
+   "Vestegnen HF & VUC – Albertslund",
+   "05.03.27 – 06.03.27",
+   "16.30-19.30",
+   "09.00-16.00",
+   "Nej"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Fysik 0-B B-delen",
+   "Vestegnen HF & VUC – Albertslund",
+   "03.04.27 – 04.04.27",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Fysik C-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "02.04.27 – 04.04.27",
+   "16.30-19.30",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Geografi 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "06.02.27 – 07.02.27",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Idræt 0-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "20.02.27 – 21.02.27",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Idræt 0-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "03.04.27 – 04.04.27",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Idræt 0-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "24.04.27 – 25.04.27",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Idræt 0-B opsamlingsdag",
+   "Vestegnen HF & VUC – Albertslund",
+   "01.05.27",
+   "Nej",
+   "09.00-16.00",
+   "Nej"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Kemi 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "10.04.27 – 11.04.27",
+   "Nej",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Kemi C-B",
+   "Vestegnen HF & VUC – Albertslund",
+   "23.04.27 – 25.04.27",
+   "16.30-19.30",
+   "09.00-16.00",
+   "09.00-16.00"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Mediefag 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "05.03.27",
+   "09.00-16.00",
+   "Nej",
+   "Nej"
+  ],
+  [
+   "Forår 2027 (hold med sommereksamen 2027)",
+   "Mediefag 0-C",
+   "Vestegnen HF & VUC – Albertslund",
+   "09.04.27",
+   "09.00-16.00",
+   "Nej",
+   "Nej"
+  ]
+ ],
+ "goal_map": [
+  {
+   "goal": "Pædagog",
+   "routes": [
+    [
+     "hf-professionsfagpakke",
+     "hf-fagpakke-paedagog"
+    ],
+    [
+     "fuld-hf-enkeltfag",
+     null
+    ],
+    [
+     "hf-2aarig",
+     "hf-menneske-og-paedagogik (udbydes ikke 2026)"
+    ]
+   ],
+   "ext": "Pædagog"
+  },
+  {
+   "goal": "Sygeplejerske",
+   "routes": [
+    [
+     "hf-professionsfagpakke",
+     "hf-fagpakke-sygeplejerske"
+    ],
+    [
+     "fuld-hf-enkeltfag",
+     null
+    ],
+    [
+     "hf-2aarig",
+     "hf-sundhed-og-natur (udbydes ikke 2026)"
+    ]
+   ],
+   "ext": "Sygeplejerske"
+  },
+  {
+   "goal": "Socialrådgiver",
+   "routes": [
+    [
+     "hf-professionsfagpakke",
+     "hf-fagpakke-socialraadgiver"
+    ],
+    [
+     "fuld-hf-enkeltfag",
+     null
+    ]
+   ]
+  },
+  {
+   "goal": "Bioanalytiker",
+   "routes": [
+    [
+     "hf-professionsfagpakke",
+     "bioanalytiker (e-learning)"
+    ]
+   ]
+  },
+  {
+   "goal": "Radiograf",
+   "routes": [
+    [
+     "hf-professionsfagpakke",
+     "radiograf (kun e-learning)"
+    ]
+   ]
+  },
+  {
+   "goal": "Ergoterapeut",
+   "routes": [
+    [
+     "hf-professionsfagpakke",
+     "ergoterapeut (e-learning)"
+    ]
+   ]
+  },
+  {
+   "goal": "Lærer (folkeskole)",
+   "routes": [
+    [
+     "fuld-hf-enkeltfag",
+     null
+    ]
+   ],
+   "ext": "Folkeskolelærer"
+  },
+  {
+   "goal": "Fængselsbetjent",
+   "routes": [
+    [
+     "forkursus-eux-faengsel",
+     null
+    ],
+    [
+     "erhvervsakademi-pakker",
+     "faengselsbetjent (hold Albertslund)"
+    ]
+   ]
+  },
+  {
+   "goal": "EUX / erhvervsuddannelse",
+   "routes": [
+    [
+     "forkursus-eux-faengsel",
+     null
+    ],
+    [
+     "avu",
+     "dansk og matematik G (9. kl.) kræves af alle erhvervsuddannelser"
+    ]
+   ]
+  },
+  {
+   "goal": "Erhvervsakademi (har erhvervsuddannelse)",
+   "routes": [
+    [
+     "erhvervsakademi-pakker",
+     "ernaering-og-sundhed / ernaeringsteknolog / foedevareteknolog / procesteknolog + 21 øvrige pakker via vejleder"
+    ]
+   ]
+  },
+  {
+   "goal": "Universitet",
+   "routes": [
+    [
+     "fuld-hf-enkeltfag",
+     "+ udvidet fagpakke (C-B og B-A)"
+    ],
+    [
+     "sof-overbygning",
+     "SOF hos KVUC eller 2–3 løft via HF-enkeltfag"
+    ]
+   ]
+  },
+  {
+   "goal": "Politi",
+   "routes": [
+    [
+     "fuld-hf-enkeltfag",
+     "Dansk A er nævnt som krav af en kursist på sitet – IKKE verificeret; tjek politi.dk/ug.dk"
+    ]
+   ]
+  },
+  {
+   "goal": "Kom i gang efter pause / usikker",
+   "routes": [
+    [
+     "hf-enkeltfag",
+     "vælg 1–2 fag, fx Dansk/Engelsk/Matematik"
+    ],
+    [
+     "ikv",
+     null
+    ],
+    [
+     "avu",
+     "hvis du mangler 9./10. klasse"
+    ]
+   ]
+  },
+  {
+   "goal": "Mangler 9./10. klasse",
+   "routes": [
+    [
+     "avu",
+     null
+    ],
+    [
+     "basispakken",
+     "hvis dansk som andetsprog"
+    ]
+   ]
+  },
+  {
+   "goal": "Forbedre dansk/regning/engelsk uden eksamen",
+   "routes": [
+    [
+     "fvu",
+     null
+    ]
+   ]
+  },
+  {
+   "goal": "Ordblind",
+   "routes": [
+    [
+     "hf-ordblinde-3aarig",
+     null
+    ],
+    [
+     "obu",
+     null
+    ]
+   ]
+  },
+  {
+   "goal": "Psykisk sårbar",
+   "routes": [
+    [
+     "hfx-3aarig",
+     null
+    ],
+    [
+     "sps",
+     null
+    ]
+   ]
+  },
+  {
+   "goal": "Dansk som andetsprog / nyt i Danmark",
+   "routes": [
+    [
+     "basispakken",
+     null
+    ],
+    [
+     "fvu",
+     "FVU-Start"
+    ],
+    [
+     "avu",
+     "Dansk som andetsprog G / FED"
+    ]
+   ]
+  }
+ ],
+ "external_requirements": {
+  "caveat": "UDEN FOR vucv.dk. Hentet 8. dec. 2026 fra uddrag af Adgangsbekendtgørelsen (BEK nr. 310 af 18/02/2026, bilag 1) og ug.dk's side om sygeplejerske. ug.dk blokerede automatisk læsning af flere sider (robot-check) – derfor er kun disse få uddannelser verificeret. Matchmakeren SKAL vise 'tjek ug.dk' og må ikke præsentere dette som endeligt.",
+  "source_urls": [
+   "https://www.retsinformation.dk/eli/accn/B20260031005",
+   "https://www.ug.dk/videregaaende-uddannelser/professionsbacheloruddannelser/sygeplejerske",
+   "https://www.ug.dk/videregaaende-uddannelser/professionsbacheloruddannelser/paedagog",
+   "https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/uddannelser/hoejere-forberedelseseksamen-hf/"
+  ],
+  "programmes": [
+   {
+    "name": "Pædagog (professionsbachelor)",
+    "via_gymnasial_exam": "Ingen specifikke adgangskrav",
+    "other_access": "4 beståede gymnasiale enkeltfag: Dansk A, Engelsk B, Samfundsfag C og et valgfrit fag på C-niveau (SSA-trin 2: dansk C, naturfag C, engelsk D; PAU/PGU: dansk C, samfundsfag C, engelsk E)",
+    "vucv_match": "Professionsfagpakke Pædagog (Dansk A, Engelsk B, Samfundsfag C, Psykologi C) eller fuld HF"
+   },
+   {
+    "name": "Sygeplejerske (professionsbachelor)",
+    "via_gymnasial_exam": "Ingen specifikke adgangskrav",
+    "other_access": "9 måneders erhvervserfaring + 4 beståede gymnasiale enkeltfag: Dansk A, Engelsk B, ét af Matematik B/Fysik B/Kemi B/Biologi B, og Samfundsfag C eller Psykologi C. (Fra erhvervsuddannelse: ambulancebehandler/SSA: Dansk C, Naturfag C, Engelsk D)",
+    "vucv_match": "Professionsfagpakke Sygeplejerske (Dansk A, Engelsk B, Samfundsfag C, Biologi C→B) eller fuld HF. OBS: kravet om 9 måneders erhvervserfaring nævnes IKKE på vucv.dk-siderne."
+   },
+   {
+    "name": "Folkeskolelærer (professionsbachelor)",
+    "via_gymnasial_exam": "Karaktergennemsnit mindst 7,0 – ellers optagelse på baggrund af adgangsgivende samtale; efter optag er der specifikke krav til valg af undervisningsfag",
+    "vucv_match": "Fuld HF (HF2-fagpakken 'HF-menneske og pædagogik' nævner lærer). Ingen enkeltfags-pakke til lærer fundet på vucv.dk."
+   }
+  ],
+  "not_verified": [
+   "Politibetjent (vucv.dk-sitet citerer kun en ordblind kursist: 'adgangskravene … gymnasial uddannelse med dansk på A-niveau' – IKKE verificeret)",
+   "Socialrådgiver, bioanalytiker, radiograf, ergoterapeut, fysioterapeut m.fl. – brug vucv.dk's fagpakker og ug.dk",
+   "Universitetsuddannelser (kræver udvidet fagpakke/overbygning + specifikke fag – tjek ug.dk)"
+  ],
+  "hf_general": {
+   "source": "https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/uddannelser/hoejere-forberedelseseksamen-hf/",
+   "text": "HF uden overbygning (ordinær fagpakke) giver adgang til erhvervsakademi og professionsbachelor; med overbygning (udvidet fagpakke) også universitetsbachelor – hvis specifikke adgangskrav opfyldes. Obligatoriske fag: Dansk A, Engelsk B, Matematik C, idræt eller kunstnerisk fag C + naturfaggruppe (Biologi, Geografi, Kemi C) + kultur-/samfundsfaggruppe (Historie B, Religion C, Samfundsfag C)."
+  }
+ },
+ "gaps_and_unverified": [
+  "Priser pr. fag (550 vs 1.400 kr), konkrete holdtider (dag/aften), pladser, og startdatoer pr. fag står i det dynamiske tilmeldingssystem tilmeld.vucv.dk – kunne ikke læses maskinelt. Fagsiderne oplyser kun halvårligt/helårligt hold og start (januar/august) for 15 fag; resten er ikke angivet pr. fag.",
+  "HF-fag er IKKE angivet med aftenhold: siderne nævner 'dagtimer'/'8.15–15.30' for pakker, men ingen aften-HF. FVU har aftenhold (Albertslund man, Rødovre tir). Flex/aften for HF/AVU: IKKE FUNDET.",
+  "Holdundervisning mangler for mange fag på fagsiden (fx Engelsk B-A, Historie B-A, Religion C-B, Filosofi, alle sprog undtagen Tysk C). Det er ikke afklaret om 'ikke nævnt' = 'ikke udbudt'; flere sprog står eksplicit som 'kun e-learning'.",
+  "2-årig HF 'udbydes ikke i år' (sommer 2026). Status for 2027 er ikke oplyst. Studieforløbsteksten er mærket 2024/25 og studieplaner er for X22–X24.",
+  "Brobygning: dato 13.–14. nov. 2025 (forældet).",
+  "Fagpakke-priser: kun 2.200 kr for Ernæring og sundhed, Ernæringsteknolog, Fødevareteknolog, Procesteknolog og Fængselsbetjent (5 pakker; 'samlet deltagergebyr') – for pædagog, sygeplejerske, socialrådgiver, bioanalytiker, radiograf, ergoterapeut er beløbet IKKE angivet.",
+  "Erhvervsakademi-pakker: kun 4 (+ fængselsbetjent) har egne sider; 21 uddannelser nævnes på samlesiden uden fagindhold ('læs på ug.dk').",
+  "Hold til professionsfagpakker: samleside siger Albertslund; fagsiderne for Pædagog/Sygeplejerske/Socialrådgiver siger under 'Undervisningsform' både Albertslund og Rødovre, men intro siger Albertslund. Tjek med vejleder.",
+  "HFx: sted er Albertslund + Rødovre på HFx-siden, men 'Sådan tilmelder du dig' nævner kun Rødovre.",
+  "FVU-Start adgangskrav-PDF er et scannet billede (ikke læst). FVU-prøvedatoer: 'afventer'. FVU-Start starttidspunkt: 'januar 2027, mere info kommer'.",
+  "Nationale adgangskrav (ug.dk) er kun verificeret for pædagog, sygeplejerske og folkeskolelærer (via søgeuddrag af BEK 310/2026). Politi, socialrådgiver m.fl.: ikke verificeret – ug.dk giver robot-check ved automatisk hentning. Brug 'tjek ug.dk'-link i løsningen.",
+  "Brand: farver/skrift udtrukket fra stylesheet (mest brugte værdier); ingen officiel designguide fundet.",
+  "Åbningstider/telefontider kan ændres ('bemærk flere funktioner og afdelinger vil være lukket i perioder').",
+  "Taxonomi-fejl på sitet: Geografi 0-C er tagget niveau B i sitets filter (titel siger 0-C).",
+  "Siden 'Fag og niveauer' bruger tags A–G og 'Helårlig' (kun ét fag har længde-tag) – længde pr. fag er ikke systematisk angivet.",
+  "Kontakt-/tilmeldingsformularer indeholder personoplysninger – matchmakeren må ikke indsamle eller sende dem.",
+  "Indhold på /for-virksomheder/ (FVU erhverv, AKT, jobcentre, referencer) er ikke krydsrefereret i detaljer – kun summeret."
+ ],
+ "adgang_koder": {
+  "T0": "Du kan blive optaget et år efter, at du har afsluttet folkeskolens 9. eller 10. klasse. Ansøgningen behandles individuelt.",
+  "TB": "Du kan blive optaget, hvis du har forudsætninger svarende til faget på B-niveau. Individuel behandling.",
+  "TC": "Du kan blive optaget, hvis du har forudsætninger svarende til faget på C-niveau. Individuel behandling."
+ },
+ "kursusdage_kolonner": [
+  "termin",
+  "fag_niveau",
+  "sted",
+  "datoer",
+  "fredag",
+  "loerdag",
+  "soendag"
+ ]
+}
