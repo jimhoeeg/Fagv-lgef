@@ -1,5 +1,6 @@
 /* Formularfelter: radiogrupper og afkrydsningsgrupper med fieldset/legend. */
 import { h, nextId } from './dom';
+import { icon } from './icons';
 import * as da from '../i18n/da.json';
 
 export interface Option {
@@ -22,6 +23,11 @@ interface GroupOpts {
   optional?: boolean;
   columns?: boolean;
   hideLegend?: boolean;
+  /** Del svarmulighederne op i afsnit (fx fliser til drømmejob). Samme radiogruppe. */
+  sections?: { title?: string; values: string[]; tiles?: boolean }[];
+  icons?: boolean;
+  subs?: Record<string, string>;
+  feature?: string[];
   onChange: (value: string | string[] | undefined) => void;
 }
 
@@ -39,9 +45,10 @@ export function choiceGroup(o: GroupOpts): HTMLFieldSetElement {
   );
   if (o.help) fs.appendChild(h('p', { class: 'help', id: helpId }, o.help));
   fs.appendChild(h('p', { class: 'error', id: errId, hidden: true }));
-  const list = h('div', { class: 'options' });
+  const list = h('div', { class: 'options-all' });
   const groupName = nextId(o.name);
   const current = Array.isArray(o.value) ? o.value : o.value !== undefined ? [o.value] : [];
+  const items = new Map<string, HTMLDivElement>();
   for (const opt of o.options) {
     const id = nextId(`${o.name}-${opt.value}`);
     const input = h('input', {
@@ -67,8 +74,16 @@ export function choiceGroup(o: GroupOpts): HTMLFieldSetElement {
         o.onChange(opt.value);
       }
     });
-    list.appendChild(h('div', { class: 'option' }, input, h('label', { for: id }, opt.label)));
+    items.set(opt.value, h('div', { class: `option${o.feature?.includes(opt.value) ? ' option--feature' : ''}` }, input,
+      h('label', { for: id }, o.icons ? icon(opt.value) : null,
+        h('span', { class: 'option__text' }, opt.label, o.subs?.[opt.value] ? h('span', { class: 'option__sub' }, o.subs[opt.value]) : null))));
   }
+  const sections = o.sections ?? [{ values: o.options.map((x) => x.value) }];
+  sections.forEach((sec, i) => {
+    if (sec.title) list.appendChild(h('p', { class: `options-title${i === 0 ? ' options-title--first' : ''}` }, sec.title));
+    list.appendChild(h('div', { class: `options${sec.tiles ? ' options--tiles' : ''}` },
+      ...sec.values.map((v) => items.get(v)).filter((x): x is HTMLDivElement => !!x)));
+  });
   fs.appendChild(list);
   return fs;
 }

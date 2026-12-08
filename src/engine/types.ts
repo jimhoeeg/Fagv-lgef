@@ -225,6 +225,7 @@ export interface MatchingConfig {
   };
   interest_to_subject_families: Record<string, string[]>;
   interest_to_programs: Record<string, string[]>;
+  interest_to_goals?: Record<string, string[] | string>;
   su_hours_guess: Record<string, string | number>;
   staleness_warning_days: number;
   ai: { enabled: boolean; endpoint: string; timeout_ms: number; max_freetext_chars: number };

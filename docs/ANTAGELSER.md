@@ -87,9 +87,32 @@ Alle 21 testcases er implementeret som automatiske tests og består (`npm test` 
 - **Reservekopi af data**: Data er bygget ind i scriptet (ca. 29 KB gzip), så widgetten virker, selvom `data-src` ikke kan hentes. Selve koden er ca. 28 KB gzip og dermed under grænsen på 60 KB.
 - **AI**: Er fuldstændig fraværende i den normale bundle (det tjekkes ved build). `npm run build:ai` laver en separat `vucv-matchmaker.ai.js`.
 - **AI og helbred**: Er det øverste forslag HFx, HF for ordblinde, OBU, SPS eller tilbud til døve, bruges AI **ikke**. Selve forslaget afslører nemlig helbredsoplysninger. Disse forløb fjernes også fra listen over forløb, der sendes til AI.
-- **Fonte**: Inter (latin, vægt 300/500/700) er selvhostet fra npm-pakken `@fontsource/inter` og kopieres til `dist/fonts/`.
+- **Fonte**: Inter (latin, vægt 400/500/600/700) er selvhostet fra npm-pakken `@fontsource/inter` og kopieres til `dist/fonts/`.
 - **Iframe**: `embed.html` sender kun `{type, height}` til forældresiden.
 - **Vejledertilstand**: `?advisor=1` eller `data-advisor="1"`.
+
+## 6b. Design og motivation (version 2)
+
+- **Stil** er lavet efter skærmbilleder fra vucv.dk:
+  - Mørk teal top med hvid lodret streg ved overskriften.
+  - Blå kort med hvid tekst og gule «Læs mere →»-links.
+  - Lysegrå lister, Inter og firkantede hjørner.
+- **Billeder**: Widgetten bruger ingen fotos fra vucv.dk. Vi har ikke rettighederne, og widgetten må ikke hente noget udefra. I stedet bruger den egne streg-ikoner i samme stil som sitets ikoner.
+- **Målvalg**: Målene er delt op i fire grupper:
+  - drømmejob (fliser med ikoner)
+  - videre uddannelse
+  - en eksamen eller et fag
+  - «Ved ikke endnu» (fremhævet med gult)
+
+  Vælger man «Ved ikke endnu», bliver man spurgt om interesser med det samme.
+- **«Måske noget for dig?»** (`interest_to_goals` i `matching-config.json`) er tilføjet af os. Koblingen fra interesse til mål påvirker ikke scoren. Den viser kun knapper, der skifter resultatet til et andet mål. **Vejlederne bør godkende koblingerne.**
+- **«Dine næste skridt»** bygges kun af data (booking, rundvisning, ordblindekontakt, SPS, SU-vejledning og tilmelding). Trinnene om ordblind og SPS vises kun på skærmen ud fra svaret om støtte. De kommer ikke med i kopieret tekst.
+- **Vejlederbåndet** anbefaler en samtale, før man tilmelder sig, når mindst én af disse gælder:
+  - der er intet sikkert match
+  - målet er «ved ikke»
+  - et hovedforslag har en betingelse
+  - man har svaret, at man har brug for støtte
+- **Tonen**: Teksterne er skrevet til unge og opmuntrende. De lover ikke optagelse og indeholder ingen tal, der ikke står i data.
 
 ## 7. Åbne spørgsmål til skolen
 
@@ -105,3 +128,6 @@ Alle 21 testcases er implementeret som automatiske tests og består (`npm test` 
 10. Skal FVU-Start have sin egen indgang til folk med dansk som andetsprog på lavere niveau? Adgangskravs-PDF'en er et scannet billede og er ikke læst.
 11. Vægte og tærskler i `matching-config.json` bør justeres, efter at studievejlederne har prøvet widgetten på 10–15 testpersoner.
 12. Vil skolen bruge AI-laget? Det kræver en databehandleraftale, EU-region og en DPIA (se `docs/GDPR.md`).
+13. Må vi bruge skolens egne fotos (fx som i «Tag din uddannelse online»-båndet) og logoet i widgetten? Så kan vi lægge dem ind som filer ved siden af scriptet.
+14. Er koblingerne i `interest_to_goals` (interesse → forslag til mål) i orden?
+15. Har skolen citater fra nuværende kursister (med samtykke), som vi må vise? De vil gøre widgetten mere motiverende.

@@ -2,6 +2,10 @@
 
 Skriv nyeste ændring øverst: dato, hvem, hvad og hvorfor.
 
+## 2026-12-08 – design version 2
+
+- `matching-config.json`: `interest_to_goals` er tilføjet. Den bruges kun til «Måske noget for dig?» og påvirker ikke scoren. Se `docs/ANTAGELSER.md` §6b.
+
 ## 2026-12-08 – første version
 
 - `vestegnen.json`: Data hentet fra https://vucv.dk/ den 8. december 2026 (datablokken i prompten, afsnit 17). Indholdet er uændret, men filen er formateret med indrykning.

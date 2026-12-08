@@ -4,7 +4,7 @@ import { axeCheck, noHorizontalScroll, w } from './helpers';
 test.describe('Tilgængelighed (axe) på alle trin og resultat', () => {
   test('alle trin + resultat uden alvorlige fund, ingen vandret scroll', async ({ page }) => {
     await page.goto('/index.html');
-    await expect(w(page).locator('.step-heading')).toHaveText('Hvad er dit mål?');
+    await expect(w(page).locator('.step-heading')).toHaveText('Hvad drømmer du om?');
     // Fejlbesked uden valg
     await w(page).getByRole('button', { name: 'Næste' }).click();
     await expect(w(page).locator('.error').first()).toBeVisible();
@@ -53,7 +53,7 @@ test('hele forløbet kan klares kun med tastatur, og fokus flyttes til overskrif
   await page.goto('/index.html');
   await expect(w(page).locator('.step-heading')).toBeVisible();
   // Tab til første radioknap og vælg med pil/mellemrum
-  const tabUntil = async (pred: () => Promise<boolean>, max = 80) => {
+  const tabUntil = async (pred: () => Promise<boolean>, max = 250) => {
     for (let i = 0; i < max; i++) {
       if (await pred()) return;
       await page.keyboard.press('Tab');
@@ -81,7 +81,7 @@ test('hele forløbet kan klares kun med tastatur, og fokus flyttes til overskrif
   // Ret svar via tastatur
   await tabUntil(activeIs('.summary button'));
   await page.keyboard.press('Enter');
-  await expect(w(page).locator('.step-heading')).toHaveText('Hvad er dit mål?');
+  await expect(w(page).locator('.step-heading')).toHaveText('Hvad drømmer du om?');
 });
 
 test('værtssidens CSS påvirker ikke widgetten', async ({ page }) => {

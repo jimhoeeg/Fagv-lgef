@@ -4,7 +4,7 @@ En lille guide, der kan sættes ind på en hjemmeside. Voksne svarer på 7 korte
 
 > **Matchmakeren er vejledende** og erstatter ikke studievejledning. Endelig optagelse vurderes altid individuelt af skolens studievejledere.
 
-![Skærmbillede af et resultatkort](docs/screenshot.png)
+![Skærmbillede af første trin](docs/screenshot.png)
 
 ## Indhold
 

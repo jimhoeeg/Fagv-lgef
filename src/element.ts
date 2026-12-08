@@ -22,7 +22,7 @@ function injectFonts() {
     `@font-face{font-family:'Inter';font-style:normal;font-weight:${w};font-display:swap;src:url('${base}inter-latin-${w}-normal.woff2') format('woff2');}`;
   const style = document.createElement('style');
   style.id = 'vucv-fonts';
-  style.textContent = [300, 500, 700].map(face).join('');
+  style.textContent = [400, 500, 600, 700].map(face).join('');
   document.head.appendChild(style);
 }
 

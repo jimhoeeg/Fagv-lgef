@@ -27,6 +27,12 @@ describe('Kontrast (WCAG AA)', () => {
     ['advarselstekst på hvid', v('warn-text'), v('bg')],
     ['fejltekst på hvid', '#8a1c1c', v('bg')],
     ['tekst på vejlederlag', v('text'), '#fffbe6'],
+    ['hvid tekst på blå kort og valgte svar', '#ffffff', v('link')],
+    ['gul tekst på blå kort', v('accent'), v('link')],
+    ['gul tekst på mørkt bånd', v('accent'), v('primary')],
+    ['tekst på grå svarmuligheder', v('text'), v('grey')],
+    ['tekst på grå svarmulighed (hover)', v('text'), '#d3d9d3'],
+    ['advarselstekst på lysegrå', v('warn-text'), v('bg-soft')],
   ];
   for (const [name, a, b] of text) {
     it(`${name} ≥ 4,5:1`, () => expect(contrast(a, b)).toBeGreaterThanOrEqual(4.5));
@@ -35,6 +41,9 @@ describe('Kontrast (WCAG AA)', () => {
     ['fokusring mod hvid', v('focus'), v('bg')],
     ['fokusring mod lime', v('focus'), v('accent')],
     ['formularkant mod hvid', v('border-strong'), v('bg')],
+    ['afkrydsningsfelt mod grå', v('border-strong'), v('grey')],
+    ['gul fokusring mod blå', v('accent'), v('link')],
+    ['gul fokusring mod mørkt bånd', v('accent'), v('primary')],
   ];
   for (const [name, a, b] of ui) {
     it(`${name} ≥ 3:1`, () => expect(contrast(a, b)).toBeGreaterThanOrEqual(3));

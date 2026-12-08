@@ -123,6 +123,51 @@
    "hf-professionsfagpakke"
   ]
  },
+ "interest_to_goals": {
+  "_note": "Tilføjet: idéer til mål ud fra interesser. Bruges kun til «Måske noget for dig?» – påvirker ikke scoren. Skal godkendes af vejlederne.",
+  "mennesker_og_paedagogik": [
+   "paedagog",
+   "laerer",
+   "socialraadgiver"
+  ],
+  "sundhed_og_krop": [
+   "sygeplejerske",
+   "ergoterapeut",
+   "bioanalytiker",
+   "radiograf"
+  ],
+  "samfund_og_raadgivning": [
+   "socialraadgiver",
+   "politi",
+   "faengselsbetjent"
+  ],
+  "natur_og_teknologi": [
+   "bioanalytiker",
+   "radiograf",
+   "universitet"
+  ],
+  "sprog_og_kultur": [
+   "laerer",
+   "universitet"
+  ],
+  "medier_og_kreativt": [
+   "hf_eksamen",
+   "universitet"
+  ],
+  "oekonomi_og_virksomhed": [
+   "eux_erhvervsuddannelse",
+   "universitet"
+  ],
+  "idraet": [
+   "paedagog",
+   "ergoterapeut",
+   "politi"
+  ],
+  "filosofi_og_religion": [
+   "laerer",
+   "universitet"
+  ]
+ },
  "su_hours_guess": {
   "lt10": "sandsynligvis_ikke",
   "10_20": "sandsynligvis_ikke",

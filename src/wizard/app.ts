@@ -2,6 +2,7 @@
 import type { Answers, MatchingConfig, Recommendation, Rule, VucvData } from '../engine/types';
 import { recommend } from '../engine/recommend';
 import { append, fill, h } from './dom';
+import { icon } from './icons';
 import { STEPS, type Step, type StepCtx } from './steps';
 import { renderResult } from './result';
 import * as da from '../i18n/da.json';
@@ -83,10 +84,16 @@ export class App {
       const el = renderResult({
         rec,
         data,
+        config,
         steps: this.steps.filter((s) => s.summary !== undefined),
         advisor: this.opts.advisor,
         onEdit: (i) => this.go(i),
         onRestart: () => this.restart(),
+        onExplore: (goal) => {
+          this.answers.goal = goal as Answers['goal'];
+          delete this.answers.ea_education;
+          this.render(true);
+        },
         aiSlot: this.opts.ai ? (r) => this.opts.ai!.resultSlot(r, this.answers) : undefined,
       });
       this.main.replaceChildren(el);
@@ -119,19 +126,39 @@ export class App {
         e.preventDefault();
         this.next(stepEl);
       });
-      const pct = Math.round(((this.index + 1) / total) * 100);
+      const first = this.index === 0;
+      const progress = h('div', { class: 'progress' },
+        h('p', { class: 'progress__text' }, progressText),
+        h('div', { class: 'progress__bar', 'aria-hidden': 'true' },
+          ...this.steps.map((_, i) => h('span', { class: i < this.index ? 'done' : i === this.index ? 'now' : undefined }))));
+      const contact = h('a', { class: 'topbar__contact', href: data.institution.counselling.page, target: '_blank', rel: 'noopener' },
+        icon('chat'), da.app.contact, h('span', { class: 'sr-only' }, ' (åbner i nyt vindue)'));
+      const top = first
+        ? h('div', { class: 'dark' },
+            h('div', { class: 'topbar' }, h('span'), contact),
+            h('header', { class: 'hero' },
+              h('div', { class: 'hero__inner' },
+                h('div', { class: 'hero__head' },
+                  h('p', { class: 'hero__title' }, da.app.hero_title),
+                  h('p', { class: 'hero__text' }, da.app.hero_text),
+                  h('ul', { class: 'promises' },
+                    ...da.app.promises.map((t, i) => h('li', {}, icon(['clock', 'user', 'lock'][i]), t)))),
+                progress)))
+        : h('div', { class: 'dark' },
+            h('div', { class: 'topbar' }, h('div', { class: 'topbar__brand' }, h('p', { class: 'topbar__name' }, da.app.title)), contact),
+            progress);
+      const kicker = (da.steps.kicker as Record<string, string>)[step.id];
       this.main.replaceChildren();
       append(this.main, [
-        this.index === 0 ? h('div', { class: 'intro' }, h('p', { class: 'title' }, da.app.title), h('p', {}, da.app.intro), h('p', { class: 'help' }, da.app.privacy)) : null,
-        h('div', { class: 'progress' },
-          h('p', { class: 'progress__text' }, progressText),
-          h('div', { class: 'progress__bar', 'aria-hidden': 'true' }, h('span', { style: `width:${pct}%` }))),
-        heading,
-        stepEl,
-        h('details', { class: 'glossary' },
-          h('summary', {}, da.glossary.title),
-          h('dl', {}, ...da.glossary.items.flatMap(([t, d]) => [h('dt', {}, t), h('dd', {}, d)]))),
-        h('p', { class: 'disclaimer' }, da.app.disclaimer),
+        top,
+        h('div', { class: 'wrap' },
+          heading,
+          kicker ? h('p', { class: 'kicker' }, kicker) : null,
+          stepEl,
+          h('details', { class: 'glossary' },
+            h('summary', {}, da.glossary.title),
+            h('dl', {}, ...da.glossary.items.flatMap(([t, d]) => [h('dt', {}, t), h('dd', {}, d)]))),
+          h('p', { class: 'disclaimer' }, da.app.disclaimer)),
       ]);
       this.live.textContent = `${progressText}: ${step.title}`;
     }

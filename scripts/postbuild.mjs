@@ -8,7 +8,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = resolve(root, 'dist');
 const ai = process.argv[2] === 'ai';
 mkdirSync(resolve(dist, 'fonts'), { recursive: true });
-for (const w of [300, 500, 700]) {
+for (const w of [400, 500, 600, 700]) {
   cpSync(
     resolve(root, `node_modules/@fontsource/inter/files/inter-latin-${w}-normal.woff2`),
     resolve(dist, `fonts/inter-latin-${w}-normal.woff2`),

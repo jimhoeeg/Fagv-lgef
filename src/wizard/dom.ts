@@ -1,4 +1,5 @@
 /* Små DOM-hjælpere (ingen framework). */
+import { icon } from './icons';
 
 type Child = Node | string | number | false | null | undefined | Child[];
 type Attrs = Record<string, string | number | boolean | EventListener | undefined | null>;
@@ -46,4 +47,11 @@ export function fill(tpl: string, vars: Record<string, string | number>): string
 /** Åbent link i ny fane med tydelig tekst for skærmlæsere. */
 export function extLink(url: string, text: string, cls = 'link'): HTMLAnchorElement {
   return h('a', { href: url, target: '_blank', rel: 'noopener', class: cls }, text, h('span', { class: 'sr-only' }, ' (åbner i nyt vindue)'));
+}
+
+/** Link i vucv.dk-stil: fed tekst med pil. Åbner i ny fane. */
+export function arrowLink(url: string, text: string, srExtra = ''): HTMLAnchorElement {
+  return h('a', { href: url, target: '_blank', rel: 'noopener', class: 'arrow-link' },
+    text, srExtra ? h('span', { class: 'sr-only' }, ` ${srExtra}`) : null,
+    h('span', { class: 'sr-only' }, ' (åbner i nyt vindue)'), icon('arrow'));
 }

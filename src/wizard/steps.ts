@@ -83,11 +83,23 @@ function wantedPicker(ctx: StepCtx): HTMLElement {
     h('summary', {}, S.goal.wanted_legend), fs);
 }
 
+const GOAL_SECTIONS = [
+  ['paedagog', 'sygeplejerske', 'socialraadgiver', 'bioanalytiker', 'radiograf', 'ergoterapeut', 'laerer', 'politi', 'faengselsbetjent'],
+  ['universitet', 'erhvervsakademi', 'eux_erhvervsuddannelse'],
+  ['hf_eksamen', 'faa_9_10_klasse', 'et_fag', 'forbedre_basis'],
+  ['ved_ikke'],
+];
+
 const goalStep: Step = {
   id: 'goal',
   title: S.goal.title,
   render(ctx) {
     const extra = slot(() => [
+      ctx.answers.goal === 'ved_ikke'
+        ? choiceGroup({ name: 'interests', legend: S.goal.interests_legend, help: S.goal.interests_help,
+            options: optionsFrom(A.interests), multiple: true, value: ctx.answers.interests, columns: true,
+            onChange: (v) => ctx.set('interests', v as string[]) })
+        : null,
       ctx.answers.goal === 'erhvervsakademi'
         ? selectField({
             label: S.goal.ea_label,
@@ -101,7 +113,10 @@ const goalStep: Step = {
     return h('div', {},
       choiceGroup({
         name: 'goal', legend: S.goal.title, hideLegend: true, help: S.goal.help, options: optionsFrom(A.goal), value: ctx.answers.goal,
-        columns: true,
+        icons: true,
+        sections: GOAL_SECTIONS.map((values, i) => ({ title: S.goal.sections[i], values, tiles: i === 0 })),
+        subs: { ved_ikke: S.goal.ved_ikke_sub },
+        feature: ['ved_ikke'],
         onChange: (v) => { ctx.set('goal', v as Answers['goal']); if (v !== 'erhvervsakademi') ctx.set('ea_education', undefined); extra.refresh(); },
       }),
       extra.el,

@@ -30,7 +30,7 @@ test('privatliv: kun script, data og selvhostede fonte hentes; intet gemmes', as
 test('data-reservekopi: virker selvom data-src ikke kan hentes', async ({ page }) => {
   await page.route('**/vestegnen.json', (r) => r.abort());
   await page.goto('/index.html');
-  await expect(w(page).locator('.step-heading')).toHaveText('Hvad er dit mål?');
+  await expect(w(page).locator('.step-heading')).toHaveText('Hvad drømmer du om?');
 });
 
 test('iframe-indlejring sender kun højde', async ({ page }) => {

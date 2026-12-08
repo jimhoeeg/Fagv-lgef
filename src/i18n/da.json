@@ -9,7 +9,15 @@
     "load_error_title": "Vi kunne ikke hente oplysningerne",
     "load_error_text": "Prøv igen senere – eller tal med en studievejleder.",
     "data_updated": "Data sidst opdateret: {date}",
-    "stale_warning": "Bemærk: Oplysningerne er mere end {days} dage gamle. Tjek altid de nyeste oplysninger på vucv.dk eller hos en studievejleder."
+    "stale_warning": "Bemærk: Oplysningerne er mere end {days} dage gamle. Tjek altid de nyeste oplysninger på vucv.dk eller hos en studievejleder.",
+    "hero_title": "Find dit forløb",
+    "hero_text": "Uanset hvor du står nu, er der en vej videre. Svar på nogle hurtige spørgsmål – så viser vi dig, hvad du kan tage hos Vestegnen HF & VUC, og hvad det kræver.",
+    "promises": [
+      "2–4 minutter",
+      "Ingen login",
+      "Vi gemmer intet"
+    ],
+    "contact": "Kontakt vejledningen"
   },
   "nav": {
     "step_of": "Trin {n} af {total}",
@@ -64,9 +72,9 @@
   },
   "steps": {
     "goal": {
-      "title": "Hvad er dit mål?",
-      "help": "Vælg det, der passer bedst. Du kan altid vælge «Ved ikke».",
-      "error": "Vælg et mål – eller vælg «Ved ikke».",
+      "title": "Hvad drømmer du om?",
+      "help": "Vælg det, der passer bedst. Det er helt okay ikke at vide det endnu.",
+      "error": "Vælg det, der passer bedst – eller «Ved ikke endnu».",
       "ea_label": "Hvilken erhvervsakademiuddannelse? (valgfrit)",
       "ea_unknown": "Ved ikke",
       "wanted_legend": "Ved du allerede, hvilke fag du vil tage? (valgfrit)",
@@ -77,7 +85,16 @@
       "wanted_add": "Tilføj et fag mere",
       "wanted_remove": "Fjern",
       "wanted_error": "Vælg et niveau for faget.",
-      "footnote": "Andet? Fortæl vejlederen om det."
+      "footnote": "Andet? Fortæl vejlederen om det.",
+      "sections": [
+        "Et drømmejob",
+        "Videre uddannelse",
+        "En eksamen eller et fag",
+        "Ikke helt sikker?"
+      ],
+      "ved_ikke_sub": "Helt okay – vi hjælper dig med at finde en retning.",
+      "interests_legend": "Hvad kunne du godt tænke dig at arbejde med? (valgfrit – vælg alt, der passer)",
+      "interests_help": "Så kan vi give dig idéer til, hvor du kan ende."
     },
     "education": {
       "title": "Din uddannelse indtil nu",
@@ -120,6 +137,16 @@
       "interests_legend": "Hvad interesserer dig? (valgfrit – vælg alt, der passer)",
       "support_legend": "Har du brug for særlig støtte? (valgfrit)",
       "support_help": "Det bruger vi kun til at vise dig de rigtige tilbud. Det gemmes ikke."
+    },
+    "kicker": {
+      "goal": "Start med drømmen – så finder vi vejen dertil bagefter.",
+      "education": "Alt, hvad du allerede har lært, tæller. Det kan gøre din vej kortere.",
+      "age": "Din alder har betydning for, hvad du kan søge ind på og få SU til.",
+      "time": "Uddannelse skal passe ind i dit liv – ikke omvendt.",
+      "form": "Nogle lærer bedst på hold, andre hjemme ved computeren. Hvad passer til dig?",
+      "location": "Du er næsten i mål!",
+      "interests": "Sidste trin. Dine interesser hjælper os med at foreslå fag, du får lyst til at gå til.",
+      "ai": "Helt valgfrit."
     }
   },
   "answers": {
@@ -133,14 +160,14 @@
       "laerer": "Lærer",
       "faengselsbetjent": "Fængselsbetjent",
       "politi": "Politibetjent",
-      "erhvervsakademi": "Jeg har en erhvervsuddannelse og vil læse videre på erhvervsakademi",
+      "erhvervsakademi": "Erhvervsakademi (jeg har en erhvervsuddannelse)",
       "universitet": "Universitet",
-      "eux_erhvervsuddannelse": "Jeg vil i gang med en erhvervsuddannelse/EUX",
-      "hf_eksamen": "Jeg vil have en gymnasial eksamen (HF), men ved ikke hvad jeg vil bagefter",
-      "forbedre_basis": "Jeg vil blive bedre til at læse, skrive eller regne – uden eksamen",
-      "faa_9_10_klasse": "Jeg mangler 9./10. klasse",
-      "et_fag": "Jeg vil bare tage et fag eller to",
-      "ved_ikke": "Ved ikke"
+      "eux_erhvervsuddannelse": "En erhvervsuddannelse eller EUX",
+      "hf_eksamen": "En HF-eksamen – jeg ved ikke, hvad jeg vil bagefter",
+      "forbedre_basis": "Blive bedre til at læse, skrive eller regne",
+      "faa_9_10_klasse": "Tage 9. eller 10. klasse",
+      "et_fag": "Tage et fag eller to",
+      "ved_ikke": "Ved ikke endnu"
     },
     "goal_short": {
       "erhvervsakademi": "læse videre på erhvervsakademi",
@@ -276,6 +303,25 @@
       "C": "C",
       "B": "B",
       "A": "A"
+    },
+    "goal_name": {
+      "paedagog": "Pædagog",
+      "sygeplejerske": "Sygeplejerske",
+      "socialraadgiver": "Socialrådgiver",
+      "bioanalytiker": "Bioanalytiker",
+      "radiograf": "Radiograf",
+      "ergoterapeut": "Ergoterapeut",
+      "laerer": "Lærer",
+      "faengselsbetjent": "Fængselsbetjent",
+      "politi": "Politibetjent",
+      "erhvervsakademi": "Erhvervsakademi",
+      "universitet": "Universitet",
+      "eux_erhvervsuddannelse": "Erhvervsuddannelse/EUX",
+      "hf_eksamen": "En HF-eksamen",
+      "forbedre_basis": "Bedre til dansk eller matematik",
+      "faa_9_10_klasse": "9./10. klasse",
+      "et_fag": "Et enkelt fag",
+      "ved_ikke": "Find din retning"
     }
   },
   "result": {
@@ -340,7 +386,61 @@
     "advisor_unverified": "Mangler verificering",
     "advisor_gaps": "Kendte huller i data",
     "advisor_sources": "Kilder",
-    "more_about": "Mere om"
+    "more_about": "Mere om",
+    "hero_profession": "Sådan kan du blive {goal}",
+    "hero_goal": {
+      "universitet": "Din vej mod universitetet",
+      "erhvervsakademi": "Din vej mod erhvervsakademiet",
+      "eux_erhvervsuddannelse": "Din vej mod en erhvervsuddannelse",
+      "hf_eksamen": "Din vej mod en HF-eksamen",
+      "faa_9_10_klasse": "Din vej til 9./10. klasse",
+      "et_fag": "Fag, der passer til dig",
+      "forbedre_basis": "Bliv bedre – i dit eget tempo",
+      "ved_ikke": "Her er gode steder at starte"
+    },
+    "hero_text_one": "Ud fra dine svar har vi fundet ét forløb, der passer til dig.",
+    "hero_text_many": "Ud fra dine svar har vi fundet {n} forløb, der passer til dig. Det første er dit bedste match.",
+    "route_title": "Din vej",
+    "route_now": "I dag",
+    "route_now_value": "Dig – med det, du allerede kan",
+    "route_program": "Hos Vestegnen HF & VUC",
+    "route_goal": "Bagefter",
+    "route_goal_open": "Job eller videre uddannelse",
+    "best_match": "Dit bedste match",
+    "other_match": "Også et godt bud",
+    "why_fits": "Derfor passer det til dig",
+    "signup_cta": "Tilmeld dig",
+    "read_cta": "Læs mere",
+    "next_title": "Dine næste skridt",
+    "next_lead": "Du behøver ikke gøre det hele på én gang. Start med det første.",
+    "next_talk": "Snak med en studievejleder",
+    "next_talk_text": "Det er gratis og uforpligtende. I kan sammen tjekke, om planen holder.",
+    "next_talk_link": "Book en samtale",
+    "next_tour": "Kom og se skolen",
+    "next_tour_text": "Få en gratis rundvisning med en studievejleder i Albertslund eller Rødovre.",
+    "next_tour_link": "Book en rundvisning",
+    "next_dyslexia": "Få hjælp som ordblind",
+    "next_dyslexia_text": "Skriv til {email} eller ring {phone} ({hours}). Så finder I ud af, om du skal testes, og hvilken hjælp du kan få.",
+    "next_sps": "Søg om studiestøtte (SPS)",
+    "next_sps_text": "Har du brug for ekstra støtte, kan du søge om SPS. Tal med SPS-koordinatoren.",
+    "next_sps_link": "Læs om SPS",
+    "next_su": "Tjek din SU",
+    "next_su_text": "SU-vejledningen kan svare på, hvad du kan få. Ring {phone} ({hours}).",
+    "next_su_link": "Svar på de mest stillede SU-spørgsmål",
+    "next_signup": "Tilmeld dig {program}",
+    "next_signup_text": "Når du er klar, kan du tilmelde dig online.",
+    "counsel_title": "I tvivl? Det er vejlederne her for",
+    "counsel_text": "Studievejlederne hjælper dig gratis med at lægge en plan, der passer til dit liv.",
+    "counsel_why": "Vi anbefaler, at du tager en snak med en studievejleder, før du tilmelder dig – der er ting i dit svar, de skal kigge på sammen med dig.",
+    "counsel_phone": "Ring",
+    "counsel_dropin": "Kom forbi",
+    "counsel_mail": "Skriv",
+    "counsel_book": "Book en studievejleder",
+    "explore_title": "Måske noget for dig?",
+    "explore_lead": "Ud fra det, du interesserer dig for, kan du også undersøge disse veje. Tryk for at se vejen dertil.",
+    "explore_btn": "Se vejen til {goal}",
+    "explore_announce": "Viser vejen til {goal}.",
+    "answers_title": "Dine svar – ret dem her"
   },
   "engine": {
     "or": "eller",
